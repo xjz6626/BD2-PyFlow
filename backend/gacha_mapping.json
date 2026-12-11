@@ -1,0 +1,153 @@
+{
+  "gacha_pools": [
+    {
+      "name": "自动发现_角色池_169",
+      "schedule_id": 169,
+      "gacha_id": 10100117
+    },
+    {
+      "name": "自动发现_角色池_168",
+      "schedule_id": 168,
+      "gacha_id": 10100116
+    },
+    {
+      "name": "自动发现_角色池_167",
+      "schedule_id": 167,
+      "gacha_id": 11000115
+    },
+    {
+      "name": "幽灵娘的武器",
+      "schedule_id": 164,
+      "gacha_id": 20100033
+    },
+    {
+      "name": "幽灵娘",
+      "schedule_id": 163,
+      "gacha_id": 10100111
+    },
+    {
+      "name": "大公主的武器",
+      "schedule_id": 162,
+      "gacha_id": 20100073
+    },
+    {
+      "name": "大公主",
+      "schedule_id": 161,
+      "gacha_id": 10100109
+    },
+    {
+      "name": "提尔的武器",
+      "schedule_id": 160,
+      "gacha_id": 20100072
+    },
+    {
+      "name": "提尔",
+      "schedule_id": 159,
+      "gacha_id": 10100108
+    },
+    {
+      "name": "卢班西亚的武器",
+      "schedule_id": 127,
+      "gacha_id": 20100051
+    },
+    {
+      "name": "自动发现_角色池_125",
+      "schedule_id": 125,
+      "gacha_id": 10100076
+    },
+    {
+      "name": "卢班西亚",
+      "schedule_id": 120,
+      "gacha_id": 10100078
+    },
+    {
+      "name": "自动发现_武器池_82",
+      "schedule_id": 82,
+      "gacha_id": 20100037
+    },
+    {
+      "name": "老登武器1",
+      "schedule_id": 75,
+      "gacha_id": 20100008
+    },
+    {
+      "name": "老登1",
+      "schedule_id": 64,
+      "gacha_id": 10100015
+    },
+    {
+      "name": "自动发现_武器池_59",
+      "schedule_id": 59,
+      "gacha_id": 20100029
+    },
+    {
+      "name": "自动发现_武器池_58",
+      "schedule_id": 58,
+      "gacha_id": 20100028
+    },
+    {
+      "name": "自动发现_角色池_57",
+      "schedule_id": 57,
+      "gacha_id": 10100029
+    },
+    {
+      "name": "自动发现_角色池_56",
+      "schedule_id": 56,
+      "gacha_id": 10100028
+    },
+    {
+      "name": "自动发现_武器池_43",
+      "schedule_id": 43,
+      "gacha_id": 20100020
+    },
+    {
+      "name": "自动发现_角色池_41",
+      "schedule_id": 41,
+      "gacha_id": 10100021
+    },
+    {
+      "name": "老登武器2",
+      "schedule_id": 30,
+      "gacha_id": 20100035
+    },
+    {
+      "name": "自动发现_武器池_29",
+      "schedule_id": 29,
+      "gacha_id": 20100013
+    },
+    {
+      "name": "老登2",
+      "schedule_id": 18,
+      "gacha_id": 10100110
+    },
+    {
+      "name": "自动发现_武器池_9",
+      "schedule_id": 9,
+      "gacha_id": 20100003
+    },
+    {
+      "name": "当前卡池 28",
+      "schedule_id": 28,
+      "gacha_id": 20100012,
+      "ten_gacha_id": 21000012
+    },
+    {
+      "name": "当前卡池 67",
+      "schedule_id": 67,
+      "gacha_id": 10100036,
+      "ten_gacha_id": 11000036
+    },
+    {
+      "name": "当前卡池 211",
+      "schedule_id": 211,
+      "gacha_id": 10100151,
+      "ten_gacha_id": 11000151
+    },
+    {
+      "name": "当前卡池 212",
+      "schedule_id": 212,
+      "gacha_id": 20100084,
+      "ten_gacha_id": 21000084
+    }
+  ]
+}

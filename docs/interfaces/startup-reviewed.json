@@ -1,0 +1,2976 @@
+{
+  "/PackInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὣὯὦὢὠὯὮὡὨὫὨ",
+        "token": "0x0601928C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὪὤὢὫὦὠὣὩὯὦ",
+          "token": "0x0601928D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0601928C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 107
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 107"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/QuestMaxClearInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὣὮὨὡὥὥὡὮὯὥὮ",
+        "method": "ὠὧὣὠὬὤὢὩὧὠὦ",
+        "token": "0x06007C7B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὮὨὡὥὥὡὮὯὥὮ/<>c",
+          "method": "ὤὪὩὦὢὪὢὥὤὪὫ",
+          "token": "0x06007CBA"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007C7B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 112
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 112"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/PassInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+        "method": "ὮὥὦὥὡὨὬὦὭὩὠ",
+        "token": "0x060079F1"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+          "method": "ὩὥὤὧὬὡὦὡὩὤὣ",
+          "token": "0x060079F2"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060079F1",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 117
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 117"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/PvpBattleUserInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+        "method": "ὪὨὩὪὭὪὢὩὫὤὮ",
+        "token": "0x06007BC3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+          "method": "ὠὥὨὪὯὠὨὪὪὤὡ",
+          "token": "0x06007BC4"
+        },
+        {
+          "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+          "method": "ὠὥὨὪὯὠὨὪὪὤὡ",
+          "token": "0x06007BC5"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007BC3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 124
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 124"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/ColosseumUserInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+        "method": "ὠὭὡὤὫὮὧὪὭὪὣ",
+        "token": "0x06006D49"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+          "method": "ὢὦὯὢὠὦὤὦὨὪὭ",
+          "token": "0x06006D4A"
+        },
+        {
+          "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+          "method": "ὢὦὯὢὠὦὤὦὨὪὭ",
+          "token": "0x06006D4B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006D49",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 131
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 131"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CashShopInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+        "method": "ὨὩὩὨὩὨὧὠὦὥὢ",
+        "token": "0x06006C2C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὠὡὠὫὮὠὫὫὦὩὥ",
+          "token": "0x06006C2D"
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὠὡὠὫὮὠὫὫὦὩὥ",
+          "token": "0x06006C2E"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006C2C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 153
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 153"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/TutorialInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὭὧὣὦὮὬὬὩὢὥὩ",
+        "token": "0x060193A1"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὠὩὦὦὣὧὨὢὭὫὯ",
+          "token": "0x060193A2"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193A1",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 158
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 158"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CommunityRewardInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+        "method": "ὬὦὯὦὩὯὨὫὣὤὫ",
+        "token": "0x060197ED"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EE"
+        },
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EF"
+        },
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060197ED",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 182
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 182"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/EventExchangeInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὩὮὭὭὭὨὨὩὥὩὬ",
+        "method": "ὠὢὫὤὩὩὧὢὬὬὩ",
+        "token": "0x06019626"
+      },
+      "response_callbacks": [
+        {
+          "name": "EventExchangeInfo",
+          "via": "0x06019691",
+          "method": "ὥὣὮὪὤὨὥὧὯὨὯ",
+          "token": "0x06019627"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019626",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 188
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; content availability may yield empty branch"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 188"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:21:49.570166+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-selected-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MonsterHuntScheduleInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+        "method": "ὪὠὢὪὧὨὧὬὪὯὤ",
+        "token": "0x06019769"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὤὮὠὬὠὤὤὯὯὡὫ",
+          "token": "0x0601976A"
+        },
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὤὮὠὬὠὤὤὯὯὡὫ",
+          "token": "0x0601976B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019769",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 195
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 195"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CharScoutInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+        "method": "ὡὧὡὦὠὪὪὣὯὪὠ",
+        "token": "0x06007EE6"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+          "method": "ὧὣὨὭὦὤὤὥὦὩὬ",
+          "token": "0x06007EE7"
+        },
+        {
+          "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+          "method": "ὧὣὨὭὦὤὤὥὦὩὬ",
+          "token": "0x06007EE8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007EE6",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 202
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 202"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CharPartnerInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὦὠὣὧὬὦὥὧὣὧὬ",
+        "token": "0x060192E8"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὪὢὤὫὢὦὥὫὬὥ",
+          "token": "0x060192E9"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060192E8",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 208
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 208"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MonsterHuntUserInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+        "method": "ὮὠὯὧὢὫὠὦὡὧὣ",
+        "token": "0x0601976C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὠὦὪὡὡὪὣὣὭὤὧ",
+          "token": "0x0601976D"
+        },
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὠὦὪὡὡὪὣὣὭὤὧ",
+          "token": "0x0601976E"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0601976C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 223
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 223"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/PersonalInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὨὤὦὪὠὢὠὭὨὬὧ",
+        "token": "0x060193BB"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὯὣὩὧὦὧὨὨὡὧὤ",
+          "token": "0x060193BC"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193BB",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 228
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 228"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MyLikeInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὪὫὭὮὮὤὨὡὣὨὨ",
+        "method": "ὩὨὨὭὤὩὯὠὯὫὦ",
+        "token": "0x0600808B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὪὫὭὮὮὤὨὡὣὨὨ",
+          "method": "ὪὩὨὠὨὨὩὤὣὣὯ",
+          "token": "0x0600808C"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600808B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 233
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 233"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/EventHubInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+        "method": "ὮὫὤὬὠὠὥὫὠὤὤ",
+        "token": "0x060195B6"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+          "method": "ὡὮὯὬὣὢὬὩὣὧὭ",
+          "token": "0x060195B7"
+        },
+        {
+          "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+          "method": "ὡὮὯὬὣὢὬὩὣὧὭ",
+          "token": "0x060195B8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060195B6",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 248
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 248"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MiniGameHubInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+        "method": "ὤὭὪὤὣὫὧὩὭὢὩ",
+        "token": "0x06007967"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+          "method": "ὧὠὮὩὡὠὥὧὤὪὢ",
+          "token": "0x06007968"
+        },
+        {
+          "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+          "method": "ὧὠὮὩὡὠὥὧὤὪὢ",
+          "token": "0x06007969"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007967",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 255
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 255"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/EquipPresetInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+        "method": "ὫὬὣὧὦὠὠὤὡὠὨ",
+        "token": "0x060070A3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+          "method": "ὣὣὮὠὨὩὯὪὠὪὣ",
+          "token": "0x060070A4"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060070A3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 260
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 260"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MyRoomItemInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+        "method": "ὫὠὢὥὪὤὦὤὩὩὫ",
+        "token": "0x06007A99"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὯὤὫὩὠὫὯὡὢὩὮ",
+          "token": "0x06007A9B"
+        },
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὯὤὫὩὠὫὯὡὢὩὮ",
+          "token": "0x06007A9A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007A99",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 267
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 267"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/SeasonRewardInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὥὣὦὥὥὨὦὣὡὤὮ",
+        "token": "0x060193AA"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὭὢὬὩὬὣὦὣὭὧὢ",
+          "token": "0x060193AB"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193AA",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 272
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 272"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/GuildInitInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+        "method": "ὣὢὮὠὯὠὠὡὡὪὤ",
+        "token": "0x06007581"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+          "method": "ὬὨὡὬὩὤὭὪὢὠὪ",
+          "token": "0x06007582"
+        },
+        {
+          "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+          "method": "ὬὨὡὬὩὤὭὪὢὠὪ",
+          "token": "0x06007583"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007581",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 279
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 279"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CharAwakeInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὭὪὪὥὬὧὨὫὣὧὢ",
+        "method": "ὭὫὭὦὮὢὯὯὦὧὥ",
+        "token": "0x06006CBC"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὪὪὥὬὧὨὫὣὧὢ",
+          "method": "ὯὢὧὬὣὣὬὨὮὭὢ",
+          "token": "0x06006CBE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006CBC",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 286
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 286"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/RootSortIdInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὯὯὫὮὯὮὦὪὧὣὯ",
+        "token": "0x060193AE"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὦὩὨὥὥὠὮὯὤὫ",
+          "token": "0x060193B0"
+        },
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὦὩὨὥὥὠὮὯὤὫ",
+          "token": "0x060193AF"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193AE",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 291
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 291"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/DatingInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+        "method": "ὣὭὤὪὤὬὤὧὮὦὮ",
+        "token": "0x0600704F"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὠὫὪὨὣὨὦὯὭὯὠ",
+          "token": "0x06007050"
+        },
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὠὫὪὨὣὨὦὯὭὯὠ",
+          "token": "0x06007051"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600704F",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 298
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 298"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/EvilCastleTowerInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+        "method": "ὬὡὧὯὣὠὧὣὠὣὬ",
+        "token": "0x06007171"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+          "method": "ὠὥὪὩὭὭὢὯὪὤὨ",
+          "token": "0x06007172"
+        },
+        {
+          "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+          "method": "ὠὥὪὩὭὭὢὯὪὤὨ",
+          "token": "0x06007173"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007171",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 312
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 312"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CafeteriaInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+        "method": "ὬὠὠὡὡὤὫὠὠὨὦ",
+        "token": "0x06006BD7"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+          "method": "ὯὨὥὠὥὭὧὡὠὩὥ",
+          "token": "0x06006BD8"
+        },
+        {
+          "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+          "method": "ὯὨὥὠὥὭὧὡὠὩὥ",
+          "token": "0x06006BD9"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006BD7",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 319
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 319"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MiniGameDefenseInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+        "method": "ὥὤὠὨὪὩὦὤὦὬὭ",
+        "token": "0x06007957"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+          "method": "ὠὡὧὧὨὢὥὩὬὫὭ",
+          "token": "0x06007958"
+        },
+        {
+          "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+          "method": "ὠὡὧὧὨὢὥὩὬὫὭ",
+          "token": "0x06007959"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007957",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 326
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 326"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/DeckCostumeSettingInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὪὨὨὮὨὯὪὧὡὮὬ",
+        "method": "ὠὫὪὦὯὡὯὭὥὢὧ",
+        "token": "0x06019142"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὪὨὨὮὨὯὪὧὡὮὬ",
+          "method": "ὨὬὦὠὯὮὨὩὣὣὦ",
+          "token": "0x06019144"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019142",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 332
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 332"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/PrestigeSkinInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὯὠὡὯὦὤὠὭὫὥὦ",
+        "method": "ὩὯὯὭὮὧὡὤὤὯὣ",
+        "token": "0x06007B7A"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὯὠὡὯὦὤὠὭὫὥὦ",
+          "method": "ὬὦὭὥὩὩὧὨὩὡὫ",
+          "token": "0x06007B7B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007B7A",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 337
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 337"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/IdCardPresetInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὩὩὣὠὫὣὪὨὭὠὫ",
+        "method": "ὥὬὬὪὡὥὩὥὢὥὫ",
+        "token": "0x060077A3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὩὣὠὫὣὪὨὭὠὫ/ὨὬὠὦὡὭὧὢὣὨὤ",
+          "method": "ὮὤὤὦὣὢὤὫὥὬὣ",
+          "token": "0x060077AD"
+        },
+        {
+          "type": "ὩὩὣὠὫὣὪὨὭὠὫ/ὨὬὠὦὡὭὧὢὣὨὤ",
+          "method": "ὠὣὫὡὮὤὢὢὫὧὥ",
+          "token": "0x060077AE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060077A3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 351
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 351"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/AvatarInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+        "method": "ὪὯὥὨὫὢὦὥὧὫὡ",
+        "token": "0x06006B80"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὢὢὦὣὮὡὨὪὤὡὥ",
+          "token": "0x06006B82"
+        },
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὢὢὦὣὮὡὨὪὤὡὥ",
+          "token": "0x06006B81"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B80",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 357
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 357"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/AvatarShopWishListInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+        "method": "ὪὤὣὤὭὩὢὫὩὭὥ",
+        "token": "0x06006B83"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὯὧὡὠὤὮὡὪὨὩὬ",
+          "token": "0x06006B85"
+        },
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὯὧὡὠὤὮὡὪὨὩὬ",
+          "token": "0x06006B84"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B83",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 363
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 363"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FishingInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὤὤὢὯὠὬὬὨὯὪὨ",
+        "token": "0x0600733A"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὮὡὦὤὡὡὭὮὡὪὫ",
+          "token": "0x0600733C"
+        },
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὮὡὦὤὡὡὭὮὡὪὫ",
+          "token": "0x0600733B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600733A",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 370
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 370"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FishingCollectionInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὮὨὬὢὨὢὭὣὠὯὮ",
+        "token": "0x06007340"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὩὧὣὬὬὯὧὣὫὩὠ",
+          "token": "0x06007342"
+        },
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὩὧὣὬὬὯὧὣὫὩὠ",
+          "token": "0x06007341"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007340",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 376
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 376"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FishingTrapInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὫὧὤὦὪὦὯὧὥὧὫ",
+        "token": "0x06007348"
+      },
+      "response_callbacks": [
+        {
+          "name": "FishingTrapInfo",
+          "via": "0x0600739C",
+          "method": "ὡὫὭὧὪὣὦὫὪὢὭ",
+          "token": "0x06007349"
+        },
+        {
+          "name": "FishingTrapInfo",
+          "via": "0x0600739D",
+          "method": "ὡὫὭὧὪὣὦὫὪὢὭ",
+          "token": "0x0600734A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007348",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 383
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; content availability may yield empty branch"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 383"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:21:49.570166+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-selected-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/RoomChatReportAndBlockInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+        "method": "ὬὩὩὠὩὨὤὦὬὢὫ",
+        "token": "0x06006CEC"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+          "method": "ὨὥὣὬὫὡὧὥὡὧὨ",
+          "token": "0x06006CEE"
+        },
+        {
+          "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+          "method": "ὨὥὣὬὫὡὧὥὡὧὨ",
+          "token": "0x06006CED"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006CEC",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 389
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 389"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MiniEventHubInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὡὦὮὭὦὮὫὡὮὬὨ",
+        "method": "ὡὦὦὮὩὨὯὣὠὫὫ",
+        "token": "0x06007910"
+      },
+      "response_callbacks": [
+        {
+          "name": "MiniEventHubInfo",
+          "via": "0x06007924",
+          "method": "ὩὠὨὤὥὯὣὮὪὪὬ",
+          "token": "0x06007911"
+        },
+        {
+          "name": "MiniEventHubInfo",
+          "via": "0x06007925",
+          "method": "ὩὠὨὤὥὯὣὮὪὪὬ",
+          "token": "0x06007912"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007910",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 396
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; content availability may yield empty branch"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 396"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:21:49.570166+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-selected-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/DailyStoryInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὧὬὯὧὮὠὥὠὥὤὮ",
+        "method": "ὤὩὪὮὤὯὨὩὯὥὭ",
+        "token": "0x06019598"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὧὬὯὧὮὠὥὠὥὤὮ",
+          "method": "ὦὭὦὥὧὫὥὫὥὯὦ",
+          "token": "0x0601959A"
+        },
+        {
+          "type": "ὧὬὯὧὮὠὥὠὥὤὮ/ὣὨὩὢὤὡὥὡὦὤὬ",
+          "method": "ὥὡὭὯὥὣὤὮὬὡὢ",
+          "token": "0x060195A5"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019598",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 403
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 403"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FireWorksInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+        "method": "ὬὮὬὧὨὦὡὬὢὡὬ",
+        "token": "0x06007FE7"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+          "method": "ὭὮὯὦὯὨὣὡὧὮὤ",
+          "token": "0x06007FE9"
+        },
+        {
+          "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+          "method": "ὭὮὯὦὯὨὣὡὧὮὤ",
+          "token": "0x06007FE8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007FE7",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 409
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 409"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/SpineInteractionAchievementInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+        "method": "ὮὯὥὤὠὢὤὢὦὨὠ",
+        "token": "0x06007F89"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+          "method": "ὧὦὥὣὤὡὪὥὮὧὯ",
+          "token": "0x06007F8B"
+        },
+        {
+          "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+          "method": "ὧὦὥὣὤὡὪὥὮὧὯ",
+          "token": "0x06007F8A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007F89",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 415
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 415"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/CashBonusInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+        "method": "ὢὪὨὬὤὢὪὨὦὯὯ",
+        "token": "0x06006C3F"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ/ὣὮὪὣὫὨὤὠὢὨὫ",
+          "method": "ὠὪὯὠὦὠὬὤὬὭὤ",
+          "token": "0x06006CA9"
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ/ὣὮὪὣὫὨὤὠὢὨὫ",
+          "method": "ὭὬὭὠὭὠὩὥὥὯὡ",
+          "token": "0x06006CAA"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006C3F",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 422
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 422"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/LifeUserInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+        "method": "ὡὯὪὪὡὫὫὥὢὠὫ",
+        "token": "0x0600780B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+          "method": "ὥὭὠὧὭὤὦὩὥὧὣ",
+          "token": "0x0600780D"
+        },
+        {
+          "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+          "method": "ὥὭὠὧὭὤὦὩὥὧὣ",
+          "token": "0x0600780C"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600780B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 429
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 429"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": false,
+      "business_data_condition_unmet": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-empty-branch",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/MasterTitleInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὦὥὣὭὥὦὠὤὫὪὧ",
+        "token": "0x060193C2"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ/<>c",
+          "method": "ὫὩὪὬὫὤὯὭὯὬὫ",
+          "token": "0x0601942D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193C2",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 434
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 434"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FriendshipInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+        "method": "ὭὫὡὭὤὬὦὦὭὠὠ",
+        "token": "0x0600742C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὡὨὬὯὬὩὮὨὣὩὪ",
+          "token": "0x0600742D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600742C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 439
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 439"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/FriendshipSpecialEpisodeInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+        "method": "ὪὬὤὨὮὢὪὮὠὬὮ",
+        "token": "0x06007433"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὬὮὭὢὤὫὯὦὭὠὣ",
+          "token": "0x06007434"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007433",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 444
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session; account/content conditions may yield empty branches"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: initial-data",
+      "subset order IL offset: 444"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  },
+  "/AchievementInfo": {
+    "review_evidence": {
+      "builder": {
+        "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+        "method": "ὧὤὦὣὭὢὩὬὨὯὥ",
+        "token": "0x06006B49"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+          "method": "ὢὧὮὨὢὨὠὧὧὠὨ",
+          "token": "0x06006B4B"
+        },
+        {
+          "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+          "method": "ὢὧὮὨὢὨὠὧὧὠὨ",
+          "token": "0x06006B4A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B49",
+          "type": "IntroUI",
+          "method": "ὮὦὩὫὫὮὢὩὦὩὮ",
+          "token": "0x0601086F",
+          "il_offset": 13
+        },
+        {
+          "builder_token": "0x06006B49",
+          "type": "IntroUI",
+          "method": "ὭὮὪὫὤὩὭὫὩὫὤ",
+          "token": "0x06010872",
+          "il_offset": 13
+        }
+      ],
+      "directory": "local-validation/2026-11-15/startup-validation"
+    },
+    "response_mapping": "confirmed by actual client callbacks, including delegated callbacks where needed",
+    "preconditions": [
+      "valid LoginUser session",
+      "EquipInfo success in IntroUI callback chain"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+      "phase: after-equipment",
+      "subset order IL offset: 99999"
+    ],
+    "resource_effect": "information query; no asset-removal fields",
+    "implementation_scope": "whitelisted callable query + startup subset workflow; excludes claim/buy/change handlers",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_query_accepted": true,
+      "online_success_this_run": true,
+      "business_data_condition_unmet": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "schema compatibility and workflow checks passed",
+        "evidence": "backend/tests/test_startup.py; tools/verify_protocol_schema.py"
+      },
+      {
+        "kind": "online",
+        "checked_at": "2026-11-15T10:18:57.424867+08:00",
+        "error_type": 0,
+        "result": "online-query-data",
+        "evidence": "local-validation/2026-11-15/startup-validation/startup-results.json",
+        "scope": "query only; empty branches do not prove data-bearing or mutation flows"
+      }
+    ]
+  }
+}

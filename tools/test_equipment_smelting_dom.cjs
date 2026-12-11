@@ -1,0 +1,52 @@
+'use strict';
+// Offline DOM only; fetch is prohibited and prepare is an in-memory recorder.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),{JSDOM,VirtualConsole}=require(path.join(root,'local-validation/2026-11-16/ui-test/node_modules/jsdom'));
+const checks=[],errors=[],sink=new VirtualConsole();sink.on('jsdomError',e=>errors.push(e.message));
+const dom=new JSDOM(fs.readFileSync(path.join(root,'backend/templates/index.html'),'utf8'),{url:'http://127.0.0.1:8772/',runScripts:'outside-only',virtualConsole:sink});
+const w=dom.window,ctx=dom.getInternalVMContext(),run=s=>vm.runInContext(s,ctx),tick=()=>new Promise(r=>setImmediate(r));
+w.fetch=async()=>{throw Error('Unexpected HTTP request');};
+w.HTMLDialogElement.prototype.showModal=function(){this.open=true;};w.HTMLDialogElement.prototype.close=function(){this.open=false;};
+run(fs.readFileSync(path.join(root,'backend/static/app.js'),'utf8').replace(/^init\(\)\.catch\(e=>notice\(e\.message\)\);\s*$/m,''));
+for(const file of ['assistant.js','shop-refinement.js'])run(fs.readFileSync(path.join(root,'backend/static',file),'utf8'));
+run("state.login={authenticated:true};state.settings={routine_steps:['mail'],daily:{steps:['mail']}};state.meta={features:[],operations:{}};state.page='equipment';state.panels={};state.syncStatus={};state.active=null;state.reconciliation=false;state.submitting=false;state.submissionUnknown=false;var sent=[];prepare=async(kind,name,parameters={})=>{sent.push({kind,name,parameters});};gameIcon=()=>node('span');");
+const gear={inven_index:'9007199254740993',name:'离线精炼装备',base_info:{id:100,level:9},_equipment:{rarity:'UR',slot_name:'武器',score_complete:true,score:12,max_level:9},
+ _smelting:{available:true,equipment:'9007199254740993',expected:'a'.repeat(64),score:12,maximum_score:24,unit_cost:{'4:0':80,'8:10':30},costs:[{type:4,id:0,count:80,name:'金币'},{type:8,id:10,count:30,name:'精炼矿石'}]}};
+run('var gear='+JSON.stringify(gear)+';var initialSettings=JSON.stringify(state.settings);equipmentDetailDialog(gear,{characters:[]});');
+const get=s=>w.document.querySelector(s),captured=()=>JSON.parse(run('JSON.stringify(sent)')),check=(name,fn)=>{fn();checks.push(name);};
+const set=(s,value)=>{const e=get(s);e.value=value;e.dispatchEvent(new w.Event('input',{bubbles:true}));};
+(async()=>{
+check('Equipment details expose the current quoted refinement action',()=>{assert(!get('[data-equipment-smelting]').disabled);assert.equal(captured().length,0);});
+get('[data-equipment-smelting]').click();
+check('Opening preserves one-attempt no-target defaults and authorizes zero spending',()=>{assert.equal(get('[data-smelting="attempts"]').value,'1');assert.equal(get('[data-smelting="target"]').value,'0');assert.equal(get('[data-smelting="target"]').max,'24');assert.equal(get('[data-smelting="gold"]').value,'0');assert.equal(get('[data-smelting-material="8:10"]').value,'0');assert(get('[data-smelting="submit"]').disabled);assert.equal(captured().length,0);});
+check('Source unit costs and current score are visible',()=>{assert(get('#operation-content').textContent.includes('当前评分 12 / 24'));const text=get('[data-smelting="cost"]').textContent;for(const word of ['金币','80','精炼矿石','30'])assert(text.includes(word));});
+set('[data-smelting="attempts"]','3');
+check('Changing attempts recomputes totals without expanding budgets',()=>{assert(get('[data-smelting="cost"]').textContent.includes('240'));assert(get('[data-smelting="cost"]').textContent.includes('90'));assert.equal(get('[data-smelting="gold"]').value,'0');assert(get('[data-smelting="submit"]').disabled);});
+get('[data-smelting="fill-budget"]').click();
+check('Explicit fill freezes a sufficient maximum budget',()=>{assert.equal(get('[data-smelting="gold"]').value,'240');assert.equal(get('[data-smelting-material="8:10"]').value,'90');assert(!get('[data-smelting="submit"]').disabled);assert.equal(captured().length,0);});
+set('[data-smelting="gold"]','239');check('Insufficient gold cannot submit',()=>assert(get('[data-smelting="submit"]').disabled));set('[data-smelting="gold"]','240');
+set('[data-smelting-material="8:10"]','89');check('Insufficient material cannot submit',()=>assert(get('[data-smelting="submit"]').disabled));set('[data-smelting-material="8:10"]','90');
+set('[data-smelting="target"]','25');check('Target above source cap is rejected',()=>assert(get('[data-smelting="submit"]').disabled));
+set('[data-smelting="target"]','12');check('Already achieved target cannot consume resources',()=>{assert(get('[data-smelting="submit"]').disabled);assert(get('[data-smelting="error"]').textContent.includes('已达到'));});
+get('[data-refine-score="18"]').click();check('Guide target only edits the stopping condition',()=>{assert.equal(get('[data-smelting="target"]').value,'18');assert(!get('[data-smelting="submit"]').disabled);assert.equal(captured().length,0);});
+for(const value of ['101','1.5','']){set('[data-smelting="attempts"]',value);check('Invalid attempt input is blocked: '+JSON.stringify(value),()=>assert(get('[data-smelting="submit"]').disabled));}
+set('[data-smelting="attempts"]','2');check('Reducing attempts preserves explicitly entered budget',()=>{assert.equal(get('[data-smelting="gold"]').value,'240');assert.equal(get('[data-smelting-material="8:10"]').value,'90');assert(!get('[data-smelting="submit"]').disabled);});
+get('[data-smelting="submit"]').click();await tick();
+check('Submit preserves int64 equipment and exact reviewed bounds',()=>{const s=captured().at(-1);assert.equal(s.kind,'workflow');assert.equal(s.name,'smelt');assert.deepEqual(s.parameters,{equipment:'9007199254740993',expected:'a'.repeat(64),attempts:'2',target_score:'18',gold_budget:'240',material_budget:{'8:10':'90'}});});
+run('gear._smelting.score=22;smeltingDialog(gear);');
+check('Reached guide scores are disabled and reopening resets payment to zero',()=>{assert(get('[data-refine-score="18"]').disabled);assert(get('[data-refine-score="22"]').disabled);assert.equal(get('[data-smelting="gold"]').value,'0');assert.equal(get('[data-smelting-material="8:10"]').value,'0');});
+run('gear._smelting.available=false;gear._smelting.reason="已满分";equipmentDetailDialog(gear,{characters:[]});');
+check('Unavailable refinement is disabled with its current reason',()=>{assert(get('[data-equipment-smelting]').disabled);assert.equal(get('[data-equipment-smelting]').title,'已满分');});
+run('smeltingDialog(gear);');check('Unavailable direct dialog cannot create a plan',()=>{assert.equal(get('#notice').textContent,'已满分');assert.equal(captured().length,1);});
+run('gear._smelting.available=true;state.panels.equipment={refinement_candidate:{available:true}};equipmentDetailDialog(gear,{characters:[]});');
+check('An existing attribute candidate blocks the rank-refinement control',()=>assert(get('[data-equipment-smelting]').disabled));
+run('smeltingDialog(gear);');check('A direct rank dialog also preserves the existing attribute candidate',()=>{assert(get('#notice').textContent.includes('候选'));assert.equal(captured().length,1);});
+run('state.panels.equipment={};');
+run('gear._smelting.available=true;state.active="another";smeltingDialog(gear);');check('An active job blocks refinement submission',()=>assert(get('[data-smelting="submit"]').disabled));
+run('state.active=null;state.reconciliation=true;state.recovery={operation:"smelting",label:"核对强化级别精炼原结果与消耗",action:"smelt_check",can_resume:false};renderRunning();');
+const recovery=[...w.document.querySelectorAll('#running-detail button')].find(e=>e.textContent.includes('核对强化级别精炼'));
+check('Interrupted refinement exposes the specific readonly recovery control',()=>assert(recovery));
+recovery.click();await tick();check('Recovery submits only smelt_check and does not repeat smelt',()=>{const s=captured().at(-1);assert.equal(s.kind,'action');assert.equal(s.name,'smelt_check');assert.equal(captured().filter(s=>s.name==='smelt').length,1);});
+check('Saved routine defaults were not changed and no DOM or network errors occurred',()=>{assert.equal(run('JSON.stringify(state.settings)'),run('initialSettings'));assert.deepEqual(errors,[]);});
+process.stdout.write(JSON.stringify({passed:checks.length,checks,http_requests_sent:0},null,2)+'\n');
+})().catch(e=>{process.stderr.write(e.stack+'\n');process.exitCode=1;});

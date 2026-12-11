@@ -1,0 +1,635 @@
+{
+  "client_version": "2.38.11",
+  "scope": "Additional older SAZ paths; distinct from the 149 current-window paths",
+  "routes": [
+    {
+      "name": "AlchemyBatch",
+      "path": "/AlchemyBatch",
+      "method": "PUT",
+      "python_method": "alchemy_batch",
+      "module": "crafting",
+      "request": "AlchemyBatchRequest",
+      "response": "AlchemyBatchResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "alchemy_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "alchemy_count",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "item_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "item_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "add_talent_exp",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "reward-57980",
+        "reward-57993",
+        "reward-57997"
+      ],
+      "builder_tokens": [
+        "0x06006FEF"
+      ],
+      "captured_versions": [
+        "2.12.46"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 3,
+        "request_parsed": 3,
+        "response_parsed": 3,
+        "business_codes": {
+          "0": 3
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "EquipMaking",
+      "path": "/EquipMaking",
+      "method": "PUT",
+      "python_method": "equip_making",
+      "module": "equipment",
+      "request": "EquipMakingRequest",
+      "response": "EquipMakingResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "making_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "making_count",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "item_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "equip_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "add_talent_exp",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "reward-58003"
+      ],
+      "builder_tokens": [
+        "0x0600704A",
+        "0x060081A6"
+      ],
+      "captured_versions": [
+        "2.12.46"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 1,
+        "request_parsed": 1,
+        "response_parsed": 1,
+        "business_codes": {
+          "0": 1
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "MiniGameBingoInfo",
+      "path": "/MiniGameBingoInfo",
+      "method": "PUT",
+      "python_method": "mini_game_bingo_info",
+      "module": "minigames",
+      "request": "MiniGameBingoInfoRequest",
+      "response": "MiniGameBingoInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "mini_game_bingo_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniGameBingoDBInfo"
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "bd2login22-178"
+      ],
+      "builder_tokens": [
+        "0x0600793A"
+      ],
+      "captured_versions": [
+        "2.5.8"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 1,
+        "request_parsed": 1,
+        "response_parsed": 1,
+        "business_codes": {
+          "0": 1
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "TalentSkillUse",
+      "path": "/TalentSkillUse",
+      "method": "PUT",
+      "python_method": "talent_skill_use",
+      "module": "characters",
+      "request": "TalentSkillUseRequest",
+      "response": "TalentSkillUseResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "object_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "food_index",
+          "number": 4,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "talent_skill_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.TalentSkillDBInfo"
+        },
+        {
+          "name": "talent_npc_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.TalentNpcDBInfo"
+        },
+        {
+          "name": "item_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "equip_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "reward_char_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CharDBInfo"
+        },
+        {
+          "name": "costume_info",
+          "number": 6,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CostumeDBInfo"
+        },
+        {
+          "name": "reputation_info",
+          "number": 7,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ReputationDBInfo"
+        },
+        {
+          "name": "dispatch_info",
+          "number": 8,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.DispatchDBInfo"
+        },
+        {
+          "name": "monster_info",
+          "number": 9,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MonsterDBInfo"
+        },
+        {
+          "name": "add_talent_exp",
+          "number": 10,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "is_success",
+          "number": 11,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "mission-641",
+        "mission-689",
+        "mission-694"
+      ],
+      "builder_tokens": [
+        "0x06008022",
+        "0x060081B2"
+      ],
+      "captured_versions": [
+        "2.12.49"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 3,
+        "request_parsed": 3,
+        "response_parsed": 3,
+        "business_codes": {
+          "0": 3
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "TimePause",
+      "path": "/TimePause",
+      "method": "PUT",
+      "python_method": "time_pause",
+      "module": "session",
+      "request": "TimePauseRequest",
+      "response": "TimePauseResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "action_type",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "add_seconds",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "mission-765",
+        "mission-783",
+        "mission-790"
+      ],
+      "builder_tokens": [
+        "0x06008076"
+      ],
+      "captured_versions": [
+        "2.12.49"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 3,
+        "request_parsed": 3,
+        "response_parsed": 3,
+        "business_codes": {
+          "0": 3
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "MaintenanceInfo",
+      "path": "/MaintenanceInfo",
+      "method": "PUT",
+      "python_method": "maintenance_info",
+      "module": "session",
+      "request": "MaintenanceInfoRequest",
+      "response": "MaintenanceInfoResponse",
+      "wire": "public-base64",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "market_type",
+          "number": 2,
+          "wire_type": "TYPE_SINT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "version",
+          "number": 3,
+          "wire_type": "TYPE_STRING",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "bundle_version",
+          "number": 4,
+          "wire_type": "TYPE_STRING",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "access_token",
+          "number": 5,
+          "wire_type": "TYPE_STRING",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "language_type",
+          "number": 6,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "market_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MaintenanceInfo"
+        },
+        {
+          "name": "server_connect_info",
+          "number": 2,
+          "wire_type": "TYPE_STRING",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "connect_type",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "user_type",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "bd2login22-152",
+        "login-39",
+        "mission-20",
+        "reward-57724"
+      ],
+      "builder_tokens": [
+        "0x060081E9",
+        "0x06019273"
+      ],
+      "captured_versions": [
+        "2.12.46",
+        "2.12.49",
+        "2.5.8"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 4,
+        "request_parsed": 4,
+        "response_parsed": 4,
+        "business_codes": {
+          "0": 4
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    },
+    {
+      "name": "ServerInfo",
+      "path": "/ServerInfo",
+      "method": "PUT",
+      "python_method": "server_info",
+      "module": "session",
+      "request": "ServerInfoRequest",
+      "response": "ServerInfoResponse",
+      "wire": "public-base64",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "info_list",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ServerInfoResponse.ServerInfo"
+        }
+      ],
+      "observed_in_batch": false,
+      "captured_sessions": [
+        "bd2login22-154",
+        "login-40",
+        "mission-21",
+        "reward-57725"
+      ],
+      "builder_tokens": [
+        "0x060081EB",
+        "0x06019276"
+      ],
+      "captured_versions": [
+        "2.12.46",
+        "2.12.49",
+        "2.5.8"
+      ],
+      "evidence_kind": "archived SAZ bodies plus installed current-client descriptors/builders",
+      "current_wire_compatible": true,
+      "validation": {
+        "capture_pairs": 4,
+        "request_parsed": 4,
+        "response_parsed": 4,
+        "business_codes": {
+          "0": 4
+        },
+        "wire_issues": []
+      },
+      "preconditions": [
+        "current server/table-backed parameters; archived IDs and costs are not defaults",
+        "old capture compatibility is not current online validation; send once and verify current state"
+      ],
+      "defaults": "No archived IDs, materials, outcome or payment are reused as defaults."
+    }
+  ]
+}

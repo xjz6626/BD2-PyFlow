@@ -1,0 +1,5815 @@
+syntax = "proto3";
+
+package Proto.Net;
+
+// Extracted from the installed 2.38.11 client, Assembly-CSharp.dll.
+// Assembly SHA-256: 35d67a3f7c420d8975a49a84ab08b35ff055e91ccaec20c797d9e5eb7c4afe50
+// Selected current messages and their dependencies; explicit aliases retain project APIs.
+
+enum Define_BattleEngineType {
+  BATTLE_ENGINE_V1 = 0;
+  BATTLE_ENGINE_V2 = 1;
+}
+
+enum Define_BattleModeType {
+  NONE = 0;
+  QUEST = 1;
+  NORMAL_HUNT = 2;
+  FIELD_BOX_BATTLE = 3;
+  TODAY_QUEST = 4;
+  HUNTING_GROUND = 5;
+  PVP = 6;
+  EVIL_CASTLE = 7;
+  MONSTER_HUNT = 8;
+  SKY_WAY_GOBLIN = 9;
+  SKY_WAY_SLIME = 10;
+  SKY_WAY_CRYSTAL_FIRE = 11;
+  SKY_WAY_CRYSTAL_WATER = 12;
+  SKY_WAY_CRYSTAL_WIND = 13;
+  SKY_WAY_CRYSTAL_LIGHT = 14;
+  SKY_WAY_CRYSTAL_DARK = 15;
+  EVIL_CASTLE_GREED_TOWER = 16;
+  PACK_EVENT_BATTLE = 17;
+  TOTAL_WAR = 18;
+  EVIL_CASTLE_RAGE_TOWER = 19;
+  EVIL_CASTLE_ENVY_TOWER = 20;
+  EVIL_CASTLE_ROGUE_LIKE = 21;
+  GUILD_RAID_BOSS = 23;
+  MONSTER_HUNT_PRACTICE = 24;
+  GUILD_RAID_BOSS_PRACTICE = 26;
+  EVIL_CASTLE_ROGUE_LIKE_CRYSTAL = 27;
+  COLOSSEUM = 28;
+  TACTICS_BINGO = 29;
+  IB = 30;
+}
+
+enum Define_BuffCategory {
+  BUFF_CATEGORY_COLLECTION = 0;
+  BUFF_CATEGORY_BUFF_ITEM = 1;
+}
+
+enum Define_BundleOptionType {
+  BUNDLE_OPTION_TYPE_NONE = 0;
+  BUNDLE_OPTION_TYPE_FHD = 1;
+  BUNDLE_OPTION_TYPE_HD = 2;
+  BUNDLE_OPTION_TYPE_SD = 3;
+}
+
+enum Define_CharStatOption {
+  NONE_STAT = 0;
+  HEALTH_VALUE = 1;
+  HEALTH_PERCENT = 2;
+  ATTACK_VALUE = 3;
+  ATTACK_PERCENT = 4;
+  MAGIC_VALUE = 5;
+  MAGIC_PERCENT = 6;
+  DEFENCE_PERCENT = 7;
+  MAGIC_RESISTANCE_PERCENT = 8;
+  CRITICAL_CHANCE_PERCENT = 9;
+  CRITICAL_DAMAGE_PERCENT = 10;
+  WATER_DAMAGE = 11;
+  FIRE_DAMAGE = 12;
+  WIND_DAMAGE = 13;
+  LIGHT_DAMAGE = 14;
+  DARK_DAMAGE = 15;
+  WATER_RESISTANCE = 16;
+  FIRE_RESISTANCE = 17;
+  WIND_RESISTANCE = 18;
+  ALL_ELEMENT_DAMAGE = 19;
+  ALL_ELEMENT_RESISTANCE = 20;
+}
+
+enum Define_DelayedVisibilityFlags {
+  DV_FLAG_NONE = 0;
+  DV_FLAG_USE_DEFAULT_COSTUME_IMAGE = 1;
+}
+
+enum Define_DelayedVisibilityType {
+  DBT_None = 0;
+  CharacterPictorialBookTable = 1;
+  CostumePictorialBookTable = 2;
+  EquipmentPictorialBookTable = 3;
+  TalentPictorialBookTable = 4;
+  CostumeDesignTable = 5;
+  MercenaryScoutTable = 6;
+  CafeteriaCostumeTable = 7;
+  CostumeDesignTable_SeasonEvent = 8;
+  CostumeDesignTable_RogueLike = 9;
+  IdCardItemTable = 10;
+  AchievementTable = 11;
+  LobbySettingItemTable = 12;
+  DatingCostumeTable = 13;
+  GachaGroupTable = 14;
+  CostumeDetailIllustration = 15;
+  CostumeSDCharacter = 16;
+  CostumeProfile = 17;
+  CostumeDialogue = 18;
+  EventStory = 19;
+  AgeRestriction_iOS = 20;
+  AgeRestriction_Android = 21;
+  AgeRestriction_Windows = 22;
+  AgeRestriction_Onstore = 23;
+  Secret_Event = 24;
+  Secret_Event_Toolbar = 25;
+  CostumeDesignTable_Sound = 26;
+  LobbySettingItemTable_Sound = 27;
+}
+
+enum Define_EquipUpgradeResultType {
+  UPGRADE_SUCCESS = 0;
+  UPGRADE_FAIL = 1;
+  UPGRADE_STOP_MAX_LEVEL = 2;
+  UPGRADE_STOP_SUCCESS = 3;
+  UPGRADE_STOP_NOT_ENOUGH = 4;
+  UPGRADE_STOP_GOLD_LIMIT = 5;
+  UPGRADE_STOP_TARGET_LEVEL = 6;
+  UPGRADE_STOP_MAX_TRY_COUNT = 7;
+}
+
+enum Define_EventType {
+  EVENT_ALWAYS_ATTENDANCE = 0;
+  EVENT_LIMIT_ATTENDANCE = 1;
+  EVENT_WORLD_BUFF = 3;
+  EVENT_MISSION = 4;
+  EVENT_PASS = 5;
+  EVENT_DROP_ITEM = 6;
+  EVENT_EXCHANGE = 7;
+  EVENT_PACK = 8;
+  EVENT_BATTLE = 9;
+  EVENT_STORY = 10;
+  EVENT_MINI_GAME = 11;
+  EVENT_MINI_GAME_BOARD = 12;
+  EVENT_MINI_GAME_BINGO = 13;
+  EVENT_LOST_COIN = 14;
+  EVENT_SHOP = 15;
+  EVENT_GACHA_STEP_UP = 16;
+  EVENT_PUZZLE = 17;
+  EVENT_CHARGE_COST = 18;
+  EVENT_MINI_GAME_ROULETTE = 19;
+  EVENT_TACTICS_BINGO = 20;
+  EVENT_SPAWN = 21;
+  EVENT_FIREWORKS = 22;
+  EVENT_CHAR_VOTE = 23;
+  EVENT_FRIENDSHIP_SPECIAL_EPISODE = 24;
+  EVENT_USER_ACTIVE_CONTENTS = 25;
+}
+
+enum Define_GachaBuyType {
+  GB_FREE = 0;
+  GB_NORMAL = 1;
+  GB_CASH = 2;
+  GB_CASH_CONTENT_TICKET = 3;
+}
+
+enum Define_GachaLogType {
+  GACHA_LOG_COSTUME_PICK_UP = 0;
+  GACHA_LOG_COSTUME = 1;
+  GACHA_LOG_EQUIP_PICK_UP = 2;
+  GACHA_LOG_EQUIP = 3;
+}
+
+enum Define_GachaType {
+  GT_UNION = 0;
+  GT_COSTUME = 1;
+  GT_EQUIP = 2;
+}
+
+enum Define_GuildAction {
+  GUILD_ACTION_NONE = 0;
+  GUILD_ACTION_CREATE = 1;
+  GUILD_ACTION_JOIN = 2;
+  GUILD_ACTION_LEAVE = 3;
+  GUILD_ACTION_BAN = 4;
+  GUILD_ACTION_ACCEPT = 5;
+  GUILD_ACTION_REFUSE = 6;
+  GUILD_ACTION_INFO_EDIT = 7;
+  GUILD_ACTION_ROLE_CHANGE = 8;
+  GUILD_ACTION_ADMIN_INACTIVE = 9;
+}
+
+enum Define_GuildJoinType {
+  GUILD_TYPE_NONE = 0;
+  GUILD_TYPE_ANY = 1;
+  GUILD_TYPE_PRIVATE = 2;
+  GUILD_TYPE_NOT_ALLOWED = 3;
+  GUILD_TYPE_DELETE = 4;
+  GUILD_TYPE_DELETE_SUBMITTED = 5;
+}
+
+enum Define_GuildMemberRole {
+  GUILD_ROLE_NONE = 0;
+  GUILD_ROLE_ADMIN = 1;
+  GUILD_ROLE_SUB_ADMIN = 2;
+  GUILD_ROLE_MEMBER = 3;
+}
+
+enum Define_LanguageType {
+  LANG_NONE = 0;
+  KOREA = 1;
+  ENGLISH = 2;
+  JAPAN = 3;
+  TAIWAN = 4;
+  CHINA = 5;
+}
+
+enum Define_MiniGameBingoLineType {
+  BINGO_LINE_DIAGONAL = 0;
+  BINGO_LINE_ROW = 1;
+  BINGO_LINE_COL = 2;
+}
+
+enum Define_MiniGameRouletteDrawType {
+  MGRB_FREE = 0;
+  MGRB_NORMAL = 1;
+}
+
+enum Define_MyRoomRecommendType {
+  MRRT_RANDOM = 0;
+  MRRT_RECOMMENDED = 1;
+}
+
+enum Define_MyRoomShareScopeType {
+  MRSST_ALL = 0;
+  MRSST_FRIEND_GUILD = 1;
+  MRSST_FRIEND = 2;
+  MRSST_GUILD = 3;
+  MRSST_NOT_ALLOWED = 4;
+}
+
+enum Define_NoticeContentsType {
+  NCT_TEXT = 0;
+  NCT_IMAGE = 1;
+}
+
+enum Define_NoticeType {
+  NT_NOTICE = 0;
+  NT_EVENT = 1;
+  NT_UPDATE = 2;
+  NT_SURVEY = 3;
+  NT_EMERGENCY = 4;
+  NT_DEVELOPER_NOTE = 5;
+  NT_POPUP_EVENT = 6;
+}
+
+enum Define_PassRewardType {
+  SPR_BASIC = 0;
+  SPR_PREMIUM_1 = 1;
+  SPR_PREMIUM_2 = 2;
+}
+
+enum Define_TeamType {
+  TT_NONE = 0;
+  TT_BLUE = 1;
+  TT_RED = 2;
+}
+
+enum Define_UserBlockReason {
+  USER_BLOCK_REASON_NONE = 0;
+  USER_BLOCK_REASON_POLICY_VIOLATION = 1;
+  USER_BLOCK_REASON_ILLEGAL_PROGRAM_USE = 2;
+  USER_BLOCK_REASON_DATA_TAMPERING = 3;
+  USER_BLOCK_REASON_SYSTEM_EXPLOITATION = 4;
+  USER_BLOCK_REASON_ABNORMAL_PAYMENT = 5;
+  USER_BLOCK_REASON_ABUSING = 6;
+}
+
+message AchievementClearInfo {
+  int32 group_id = 1;
+  repeated int32 id = 2;
+}
+
+message AchievementClearRequest {
+  int32 seq = 1;
+  int32 contents_group = 2;
+  repeated .Proto.Net.AchievementClearInfo clear_info = 3;
+}
+
+message AchievementClearResponse {
+  int32 add_exp = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message AchievementDBInfo {
+  int32 group_id = 1;
+  int64 value = 2;
+  int32 max_clear_id = 3;
+  int32 contents_group = 4;
+}
+
+message AchievementInfoRequest {
+  int32 seq = 1;
+}
+
+message AchievementInfoResponse {
+  repeated .Proto.Net.AchievementDBInfo achievement_info = 1;
+}
+
+message AchievementUpdateInfo {
+  int32 group_id = 1;
+  int64 value = 2;
+  bool is_set = 3;
+}
+
+message ActiveContentsInfo {
+  int32 id = 1;
+  int64 start_time = 2;
+  int64 end_time = 3;
+}
+
+message ActiveMapRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 map_id = 3;
+  repeated string active_info = 4;
+}
+
+message ActiveMapResponse {
+}
+
+message AlchemyBatchRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 alchemy_id = 3;
+  int32 alchemy_count = 4;
+  repeated .Proto.Net.ItemDBInfo item_info = 5;
+}
+
+message AlchemyBatchResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  int32 add_talent_exp = 2;
+}
+
+message AlchemyRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 alchemy_id = 3;
+  int32 alchemy_count = 4;
+  repeated .Proto.Net.ItemDBInfo item_info = 5;
+}
+
+message AlchemyResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  int32 add_talent_exp = 2;
+}
+
+message AllCharRefreshRequest {
+  int32 seq = 1;
+}
+
+message AllCharRefreshResponse {
+  repeated .Proto.Net.PictorialBuffStatDBInfo buff_stat_info = 1;
+}
+
+message AttendanceAlwaysInfo {
+  int32 event_schedule_id = 1;
+  int32 attendance_group_id = 2;
+  int32 attendance_count = 3;
+}
+
+message AttendanceDayReward {
+  repeated int32 reward = 1;
+}
+
+message AttendanceEventRewardObtainInfo {
+  int32 event_schedule_id = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message AttendanceInfoRequest {
+  int32 seq = 1;
+  int32 start_date = 2;
+  int32 end_date = 3;
+}
+
+message AttendanceInfoResponse {
+  repeated int64 attendance_time = 1;
+}
+
+message AttendanceLimitGroup {
+  int32 limit_event_schedule_id = 1;
+  repeated .Proto.Net.AttendanceLimitInfo attendance_limit_info = 2;
+}
+
+message AttendanceLimitInfo {
+  int32 id = 1;
+  int32 reward_id = 2;
+  string reward_date = 3;
+}
+
+message AttendancePackageInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  bool is_reward = 3;
+}
+
+message AttendanceRequest {
+  int32 seq = 1;
+}
+
+message AttendanceResponse {
+  repeated .Proto.Net.AttendanceAlwaysInfo attendance_always_info = 1;
+  repeated .Proto.Net.AttendanceLimitGroup attendance_limit_info = 2;
+  repeated .Proto.Net.SubscribeAttendanceInfo subscribe_attendance_info = 3;
+  repeated .Proto.Net.AttendancePackageInfo attendance_package_info = 4;
+  repeated .Proto.Net.AttendanceEventRewardObtainInfo attendance_event_reward_obtain_info = 5;
+  repeated .Proto.Net.LoginPassPackageInfo login_pass_package_info = 6;
+  map<int32, .Proto.Net.AttendanceDayReward> attendance_info = 7;
+}
+
+message AvatarInfoRequest {
+  int32 seq = 1;
+}
+
+message AvatarInfoResponse {
+  .Proto.Net.AvatarUseDBInfo avatar_use_info = 1;
+  repeated .Proto.Net.ItemDBInfo item_info = 2;
+}
+
+message AvatarShopWishListInfoRequest {
+  int32 seq = 1;
+}
+
+message AvatarShopWishListInfoResponse {
+  repeated int32 shop_id = 1;
+}
+
+message AvatarUseDBInfo {
+  int32 use_char_id = 1;
+  int32 use_hair_id = 2;
+  int32 use_hair_accessory_id = 3;
+  int32 use_face_accessory_id = 4;
+  int32 use_costume_id = 5;
+  int32 use_body_accessory_id = 6;
+  int32 use_hand_accessory_id = 7;
+  int32 use_pet_id = 8;
+  int32 use_mount_id = 9;
+  int32 use_effect_id = 10;
+  int64 date = 11;
+}
+
+message BalanceVersionCheckRequest {
+  int32 seq = 1;
+}
+
+message BalanceVersionCheckResponse {
+}
+
+message BattleCharDBInfo {
+  int32 unique_index = 1;
+  int64 inven_index = 2;
+  int32 id = 3;
+  int64 hp = 4;
+  int32 level = 5;
+  int64 costume_inven_index = 6;
+  int32 costume_id = 7;
+  int32 costume_level = 8;
+  int32 grid_index = 9;
+  int32 reserve_costume_id = 10;
+  bool is_active_sub_skill_use = 11;
+  repeated int64 equip_index = 12;
+  repeated .Proto.Net.ServerBuffList buff_list = 13;
+  repeated .Proto.Net.ServerDodge dodge = 14;
+  repeated .Proto.Net.ServerRevival revival = 15;
+  repeated .Proto.Net.ServerBarrierBuff barrier_buff = 16;
+  repeated .Proto.Net.ServerElementBuff element_buff = 17;
+  repeated .Proto.Net.ServerEnergyGuard energy_guard = 18;
+  repeated .Proto.Net.ServerWoundedAddBuff wounded_add_buff = 19;
+  repeated .Proto.Net.ServerVulnerableBuff vulnerable_buff = 20;
+  repeated .Proto.Net.ServerAuraBuff aura = 21;
+  repeated .Proto.Net.ServerTransformation transformation = 22;
+  repeated .Proto.Net.ServerChainBuff chain_buff = 23;
+  .Proto.Net.ServerBattleCharStat buff_plus_stat = 24;
+  .Proto.Net.ServerBattleCharStat buff_multiple_stat = 25;
+  int64 attack_damage = 26;
+  int32 battle_power = 27;
+  int32 total_war_play_type = 28;
+  int32 connect_potential_costume = 29;
+  repeated int32 potential_costume_id = 30;
+  repeated .Proto.Net.BattlePrioritySkillInfo priority_skill_costume = 31;
+  map<int32, int32> skill_turn_dic = 32;
+  int32 targeting_count = 33;
+  repeated .Proto.Net.ServerChainBonusBuff chain_bonus_buff = 34;
+  repeated .Proto.Net.ServerChainLimit chain_limit = 35;
+  repeated .Proto.Net.ServerEnhancedDamage enhanced_damage = 36;
+  repeated .Proto.Net.ServerImmune immune = 37;
+  int64 supporter_owner_index = 38;
+  int32 supporter_slot_index = 39;
+  repeated .Proto.Net.ServerSpReduction sp_reduction = 40;
+  int32 costume_design_id = 41;
+  repeated .Proto.Net.ServerHitCountReactiveBuff hit_count_reactive_buff = 42;
+  .Proto.Net.ServerAttackTypeChange attack_type_change = 43;
+  int32 battle_area_buff_id = 44;
+  int32 battle_area_buff_current_turn = 45;
+  int32 battle_area_buff_ally_team = 46;
+  int32 use_sequence_slot_index = 47;
+  map<int32, int32> use_costume_burst_level_dic = 48;
+  map<int32, int32> reserve_use_costume_burst_level_dic = 49;
+  int32 char_chain_count = 50;
+  int32 summon_order = 51;
+  map<int32, int32> skill_max_cool_down_reduction_dic = 52;
+}
+
+message BattleDamageDBInfo {
+  int32 id = 1;
+  int64 value = 2;
+  int32 costume_design_id = 3;
+}
+
+message BattleEndRequest {
+  int32 seq = 1;
+  int32 battle_result = 2;
+  repeated .Proto.Net.CharDBInfo char_info = 3;
+  int32 pack_id = 4;
+  repeated int32 achieve_index = 5;
+  repeated int64 end_inven_index = 6;
+  int64 monster_hunt_hp = 7;
+  int64 total_damage = 9;
+  .Proto.Net.BattleStatisticsDBInfo battle_statistics_info = 10;
+}
+
+message BattleEndResponse {
+  int32 battle_result = 1;
+  int32 user_level_exp = 2;
+  repeated .Proto.Net.CharDBInfo char_info = 3;
+  repeated .Proto.Net.MonsterDBInfo monster_info = 4;
+  .Proto.Net.RewardDBInfoBundle reward_bundle = 5;
+  .Proto.Net.RewardDBInfoBundle bonus_reward_bundle = 6;
+  .Proto.Net.RewardDBInfoBundle monster_hunt_reward_bundle = 7;
+  .Proto.Net.RewardDBInfoBundle monster_hunt_daily_reward_bundle = 8;
+  repeated .Proto.Net.CharPartnerDBInfo char_partner_info = 9;
+  .Proto.Net.EvilCastleDBInfo evil_castle_info = 10;
+  .Proto.Net.EvilCastleTotalDBInfo evil_castle_total_info = 11;
+  int32 evaluation = 12;
+  .Proto.Net.MonsterHuntUserDBInfo monster_hunt_user_info = 13;
+  int32 rank = 14;
+  .Proto.Net.EvilCastleTowerDBInfo evil_castle_tower_info = 15;
+  .Proto.Net.PackEventBattleDBInfo pack_event_battle_info = 16;
+  .Proto.Net.EvilCastleRogueLikeStateInfo evile_castle_rogue_like_state_info = 17;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo evile_castle_rogue_like_choice_info = 18;
+  int32 evile_castle_rogue_like_re_roll = 19;
+  .Proto.Net.EvilCastleRogueLikeEventReward event_reward_info = 20;
+  int32 rogue_like_gold = 21;
+  .Proto.Net.EvilCastleRogueLikeScoreInfo evil_castle_rogue_like_score_info = 22;
+  int32 clear_floor = 23;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 24;
+  .Proto.Net.GuildRaidBattleScoreInfo guild_raid_score_info = 25;
+  double monster_hunt_rank_top_percent = 26;
+  int32 monster_hunt_clear_level = 27;
+  int64 over_kill_damage = 28;
+  repeated int32 tactics_bingo_clear_stage = 29;
+  repeated .Proto.Net.DeckDBInfo evile_castle_rogue_like_deck_info = 30;
+}
+
+message BattleEnterRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 monster_id = 3;
+  int32 battle_deck = 4;
+  int32 battle_mode = 5;
+  int32 monster_hunt_id = 6;
+  bool is_continue = 7;
+  int32 stage_magic_group_id = 8;
+  int32 stage_magic_id = 9;
+  int32 stage_magic_level = 10;
+  bool is_quest_quick_battle = 11;
+}
+
+message BattleEnterResponse {
+  .Proto.Net.MonsterDBInfo monster_info = 1;
+  int32 battle_deck = 2;
+  .Proto.Net.EventScheduleDBInfo event_schedule_info = 3;
+  repeated .Proto.Net.PictorialBuffStatDBInfo buff_stat_info = 4;
+  .Proto.Net.MonsterHuntUserDBInfo monster_hunt_user_info = 5;
+  .Proto.Net.Define_BattleEngineType engine_type = 6;
+}
+
+message BattleExitRequest {
+  int32 seq = 1;
+  bool is_resume_cancel = 2;
+}
+
+message BattleExitResponse {
+}
+
+message BattleGolemDBInfo {
+  int32 level = 1;
+  double gauge = 2;
+  int32 remain_turn = 3;
+  int32 reserve_costume_id = 4;
+  map<int32, int32> skill_turn_dic = 5;
+}
+
+message BattlePrioritySkillInfo {
+  int64 costume_inven_index = 1;
+  int32 burst_level = 2;
+}
+
+message BattleRecordCodeDBInfo {
+  string code = 1;
+  int64 create_time = 2;
+}
+
+message BattleRecordHistoryInfo {
+  repeated .Proto.Net.RecordTeamDeckInfo team_deck_info = 1;
+  map<int32, .Proto.Net.BattleRecordTurnHistoryInfo> history_info = 2;
+}
+
+message BattleRecordInfo {
+  repeated int32 character_id = 1;
+  .Proto.Net.GolemRecordInfo golem = 2;
+  .Proto.Net.TeamChangeRecordInfo team_change = 3;
+  .Proto.Net.PrioritySkillsRecordInfo priority_skill = 4;
+  .Proto.Net.CharRecordInfo char_record_info = 5;
+}
+
+message BattleRecordInfoRequest {
+  int32 seq = 1;
+  .Proto.Net.Define_BattleModeType battle_mode = 2;
+  int32 content_id = 3;
+}
+
+message BattleRecordInfoResponse {
+  .Proto.Net.Define_BattleModeType battle_mode = 1;
+  int32 content_id = 2;
+  .Proto.Net.BattleRecordHistoryInfo record_history = 3;
+  int64 highest_damage = 4;
+  string code = 5;
+  repeated .Proto.Net.BattleRecordCodeDBInfo code_info = 6;
+}
+
+message BattleRecordTurnHistoryInfo {
+  int32 battle_turn = 1;
+  repeated .Proto.Net.BattleRecordInfo record_info = 2;
+}
+
+message BattleStartRequest {
+  int32 seq = 1;
+  int32 battle_index = 2;
+  repeated .Proto.Net.DeckDBInfo battle_deck = 3;
+  repeated .Proto.Net.BattleCharDBInfo red_char_info = 4;
+  repeated .Proto.Net.BattleCharDBInfo blue_char_info = 5;
+  .Proto.Net.BattleGolemDBInfo golem_info = 6;
+  int32 rogue_like_gold = 7;
+}
+
+message BattleStartResponse {
+  repeated .Proto.Net.BattleCharDBInfo red_char_info = 1;
+  repeated .Proto.Net.BattleCharDBInfo blue_char_info = 2;
+  int32 battle_random_seed = 3;
+}
+
+message BattleStatisticsDBInfo {
+  repeated .Proto.Net.BattleDamageDBInfo attack_damage_info = 1;
+  repeated .Proto.Net.BattleDamageDBInfo received_damage_info = 2;
+  int32 level = 3;
+}
+
+message BattleVerifyStateRequest {
+  int32 seq = 1;
+}
+
+message BattleVerifyStateResponse {
+  int32 state = 1;
+  .Proto.Net.Define_TeamType team_type = 2;
+  repeated .Proto.Net.BattleCharDBInfo red_char_info = 3;
+  repeated .Proto.Net.BattleCharDBInfo blue_char_info = 4;
+}
+
+message BillingInfo {
+  string pay_id = 1;
+  string purchase_receipt = 2;
+  .Proto.Net.PriceInfo price_info = 3;
+}
+
+message CafeteriaCumulativeRewardRequest {
+  int32 seq = 1;
+}
+
+message CafeteriaCumulativeRewardResponse {
+  .Proto.Net.RewardDBInfoBundle cumulative_reward_info = 1;
+  int64 reward_receipt_time = 2;
+  int32 daily_npc_reward_currency_count = 3;
+}
+
+message CafeteriaDBInfo {
+  int32 level = 1;
+  int64 reward_receipt_time = 2;
+  int64 spawn_time = 3;
+  int32 ongoing_manage_id = 4;
+  repeated int32 daily_regular_costume_id = 5;
+  repeated int32 rewarded_daily_regular_costume_id = 6;
+  int32 daily_connection_costume_id = 7;
+  bool can_get_phone_number = 8;
+  int32 daily_npc_reward_currency_count = 9;
+}
+
+message CafeteriaFacilityDBInfo {
+  int32 facility_id = 1;
+}
+
+message CafeteriaInfoRequest {
+  int32 seq = 1;
+}
+
+message CafeteriaInfoResponse {
+  .Proto.Net.CafeteriaDBInfo cafeteria_info = 1;
+  repeated .Proto.Net.CafeteriaFacilityDBInfo facility_info = 2;
+  repeated .Proto.Net.CafeteriaPartTimeManagerDBInfo part_time_manager_info = 3;
+}
+
+message CafeteriaPartTimeManagerDBInfo {
+  int32 part_time_manager_id = 1;
+}
+
+message CafeteriaRegularCostumeInteractionAllRewardRequest {
+  int32 seq = 1;
+}
+
+message CafeteriaRegularCostumeInteractionAllRewardResponse {
+  repeated int32 rewarded_costume_id = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info = 2;
+  repeated .Proto.Net.CafeteriaRegularCostumeNoteDBInfo regular_costume_info = 3;
+}
+
+message CafeteriaRegularCostumeNoteAllRewardRequest {
+  int32 seq = 1;
+}
+
+message CafeteriaRegularCostumeNoteAllRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info = 1;
+  repeated int32 reward_received_costume_id = 2;
+}
+
+message CafeteriaRegularCostumeNoteDBInfo {
+  int32 costume_id = 1;
+  int32 serve_count = 2;
+  bool is_received_reward = 3;
+}
+
+message CafeteriaRegularCostumeNoteInfoRequest {
+  int32 seq = 1;
+}
+
+message CafeteriaRegularCostumeNoteInfoResponse {
+  repeated .Proto.Net.CafeteriaRegularCostumeNoteDBInfo regular_costume_info = 1;
+  repeated int32 delayed_visibility_costume_id = 2;
+}
+
+message CashBonusDBInfo {
+  int32 group_id = 1;
+  int32 contents_group_id = 2;
+  int32 buy_count = 3;
+  repeated int32 rewarded_id = 4;
+}
+
+message CashBonusInfoRequest {
+  int32 seq = 1;
+}
+
+message CashBonusInfoResponse {
+  repeated .Proto.Net.CashBonusDBInfo bonus_info = 1;
+}
+
+message CashMailInfoRequest {
+  int32 seq = 1;
+  int64 start_inven_index = 2;
+  int32 select_count = 3;
+}
+
+message CashMailInfoResponse {
+  repeated .Proto.Net.MailDBInfo mail_info = 1;
+  int32 total_count = 2;
+  int64 max_inven_index = 3;
+}
+
+message CashProductDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 sale_group = 3;
+  int64 start_time = 4;
+  int64 end_time = 5;
+  int32 end_delay_minutes = 6;
+  int64 event_index = 8;
+}
+
+message CashShopBuyRequest {
+  int32 seq = 1;
+  .Proto.Net.EnvInfo env_info = 2;
+  int32 group_id = 3;
+  repeated .Proto.Net.ProductBuyInfo buy_info = 4;
+  repeated .Proto.Net.ItemDBInfo use_item_info = 5;
+  int32 event_schedule_id = 6;
+  .Proto.Net.BillingInfo billing_info = 7;
+}
+
+message CashShopBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 first_auto_revive_set_char_inven_index = 2;
+}
+
+message CashShopInfoRequest {
+  int32 seq = 1;
+}
+
+message CashShopInfoResponse {
+  repeated .Proto.Net.CashProductDBInfo product_info = 1;
+  int64 daily_reset_time = 2;
+  int64 weekly_reset_time = 3;
+  int64 monthly_reset_time = 4;
+}
+
+message CashShopPurchaseCountInfoRequest {
+  int32 seq = 1;
+}
+
+message CashShopPurchaseCountInfoResponse {
+  repeated .Proto.Net.PurchaseCountDBInfo purchase_count_info = 1;
+}
+
+message CharAwakeActiveRequest {
+  int32 seq = 1;
+  int64 char_inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message CharAwakeActiveResponse {
+}
+
+message CharAwakeDBInfo {
+  int32 unique_char_id = 1;
+  int32 imprint_slot_1_level = 2;
+  int32 imprint_slot_2_level = 3;
+  int32 imprint_slot_3_level = 4;
+  bool is_awake = 5;
+  int64 owner_index = 6;
+}
+
+message CharAwakeInfoRequest {
+  int32 seq = 1;
+}
+
+message CharAwakeInfoResponse {
+  repeated .Proto.Net.CharAwakeDBInfo char_awake_info = 1;
+}
+
+message CharClassUpRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_material_info = 3;
+}
+
+message CharClassUpResponse {
+  .Proto.Net.CharDBInfo char_info = 1;
+}
+
+message CharDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int64 hp = 3;
+  int32 level = 4;
+  int32 costume_id = 5;
+  int32 exp = 6;
+  int64 use_costume = 7;
+  int32 talent_level = 8;
+  int32 talent_exp = 9;
+  int32 solidarity_reward = 10;
+  int64 expiry_time = 11;
+  repeated .Proto.Net.PictorialBookDBInfo pictorialbook_info = 12;
+  int32 connect_potential_costume = 13;
+}
+
+message CharGrowthRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message CharGrowthResponse {
+  .Proto.Net.CharDBInfo char_info = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message CharImprintLevelUpInfo {
+  int32 slot = 1;
+  int32 target_level = 2;
+}
+
+message CharImprintLevelUpRequest {
+  int32 seq = 1;
+  int64 char_inven_index = 2;
+  repeated .Proto.Net.CharImprintLevelUpInfo level_up_info = 3;
+  repeated .Proto.Net.ItemDBInfo item_info = 4;
+}
+
+message CharImprintLevelUpResponse {
+}
+
+message CharHealingRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated int64 char_inven = 3;
+  int64 food_index = 4;
+}
+
+message CharHealingResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+  int32 add_talent_exp = 2;
+}
+
+message CharInfoRequest {
+  int32 seq = 1;
+}
+
+message CharInfoResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+  int32 field_char_control_deck_type = 2;
+}
+
+message CharLevelUpRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo holy_water_info = 3;
+}
+
+message CharLevelUpResponse {
+  .Proto.Net.CharDBInfo char_info = 1;
+}
+
+message CharPartnerDBInfo {
+  int32 main_unique_id = 1;
+  int32 sub_unique_id = 2;
+  int32 point = 3;
+  int32 reward = 4;
+}
+
+message CharPartnerInfoRequest {
+  int32 seq = 1;
+}
+
+message CharPartnerInfoResponse {
+  repeated .Proto.Net.CharPartnerDBInfo char_partner_info = 1;
+}
+
+message CharPartnerRewardRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 reward_step = 3;
+}
+
+message CharPartnerRewardResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  repeated .Proto.Net.CharDBInfo reward_char_info = 2;
+  repeated .Proto.Net.EquipDBInfo equip_info = 3;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 4;
+}
+
+message CharPartnerStoryRewardRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int64 partner_char_index = 3;
+}
+
+message CharPartnerStoryRewardResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  repeated .Proto.Net.CharDBInfo reward_char_info = 2;
+  repeated .Proto.Net.EquipDBInfo equip_info = 3;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 4;
+}
+
+message CharRecordInfo {
+  repeated .Proto.Net.RecordCharActionInfo char_action = 1;
+}
+
+message CharScoutInfoRequest {
+  int32 seq = 1;
+}
+
+message CharScoutInfoResponse {
+  repeated int32 appear_char_id = 1;
+  int32 use_reset_count = 2;
+  int64 next_auto_reset_time = 3;
+  repeated int32 scout_complete_char_id = 4;
+}
+
+message CharSpecialScoutBuyRequest {
+  int32 seq = 1;
+  int32 id = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message CharSpecialScoutBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 first_auto_revive_set_char_inven_index = 2;
+}
+
+message ChargeCostEventScheduleDBInfo {
+  int32 schedule_index = 1;
+  int32 item_type = 2;
+  int32 max_count = 3;
+  int64 start_time = 4;
+  int64 end_time = 5;
+}
+
+message ChargeCostInfoRequest {
+  int32 seq = 1;
+  repeated int32 element_type = 2;
+}
+
+message ChargeCostInfoResponse {
+  repeated .Proto.Net.CostTimeDBInfo cost_time_info = 1;
+  repeated .Proto.Net.ChargeCostEventScheduleDBInfo event_schedule_info = 2;
+}
+
+message ColosseumApBuyRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.ItemMaterialInfo decrease_item_info = 2;
+}
+
+message ColosseumApBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int32 ap_buy_count = 2;
+}
+
+message ColosseumBattleCountResetRequest {
+  int32 seq = 1;
+  int32 reset_type = 2;
+}
+
+message ColosseumBattleCountResetResponse {
+  int64 reset_time = 1;
+}
+
+message ColosseumBattleEndRequest {
+  int32 seq = 1;
+  int32 battle_result = 2;
+}
+
+message ColosseumBattleEndResponse {
+  int32 battle_result = 1;
+  int32 change_vp = 2;
+  int32 continue_win_vp = 3;
+  .Proto.Net.BattleStatisticsDBInfo battle_statistics_info = 4;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 5;
+  double result_top_percent = 6;
+}
+
+message ColosseumBattleHistoryInfo {
+  int64 battle_index = 1;
+  int32 battle_result = 2;
+  int64 enemy_owner_index = 3;
+  string enemy_user_id = 4;
+  int32 enemy_vp = 5;
+  int32 enemy_rank = 6;
+  repeated int64 enemy_costume_id = 7;
+  repeated int64 enemy_costume_design_id = 8;
+  int32 change_vp = 9;
+  int64 time_value = 10;
+  double enemy_top_percent = 11;
+  repeated int32 enemy_bless_id_list = 13;
+  bool is_no_game = 12;
+}
+
+message ColosseumBattleHistoryRequest {
+  int32 seq = 1;
+}
+
+message ColosseumBattleHistoryResponse {
+  repeated .Proto.Net.ColosseumBattleHistoryInfo attack_history_info = 1;
+  repeated .Proto.Net.ColosseumBattleHistoryInfo defense_history_info = 2;
+  int32 season_win_count = 3;
+  int32 season_lose_count = 4;
+  int32 season_attack_win_count = 5;
+  int32 season_attack_lose_count = 6;
+  int32 season_defense_win_count = 7;
+  int32 season_defense_lose_count = 8;
+  int32 prev_season_attack_win_count = 9;
+  int32 prev_season_attack_lose_count = 10;
+  int32 prev_season_defense_win_count = 11;
+  int32 prev_season_defense_lose_count = 12;
+  int32 deck_season_attack_win_count = 13;
+  int32 deck_season_attack_lose_count = 14;
+  int32 deck_season_defense_win_count = 15;
+  int32 deck_season_defense_lose_count = 16;
+  int64 deck_season_attack_reset_date = 17;
+  int64 deck_season_defense_reset_date = 18;
+}
+
+message ColosseumBattleMatchingRequest {
+  int32 seq = 1;
+  bool is_reload = 2;
+}
+
+message ColosseumBattleMatchingResponse {
+  int32 user_vp = 1;
+  int32 user_rank = 2;
+  repeated .Proto.Net.ColosseumMatchEnemyInfo enemyInfo = 3;
+  int32 first_attack_team = 4;
+  int32 match_reload_count = 5;
+}
+
+message ColosseumBattleReplayInfoRequest {
+  int32 seq = 1;
+  int64 battle_inven_index = 2;
+}
+
+message ColosseumBattleReplayInfoResponse {
+  .Proto.Net.ColosseumDeckFullInfo blue_deck_full_info = 1;
+  .Proto.Net.ColosseumDeckFullInfo red_deck_full_info = 2;
+  int32 battle_random_seed = 3;
+  int32 world_buff_id = 4;
+  int32 first_attack_team = 5;
+}
+
+message ColosseumBattleStartRequest {
+  int32 seq = 1;
+  int64 enemy_owner_index = 2;
+}
+
+message ColosseumBattleStartResponse {
+  repeated .Proto.Net.PictorialBuffStatDBInfo user_buff_stat_info = 1;
+  .Proto.Net.EventScheduleDBInfo event_schedule_info = 2;
+  .Proto.Net.ColosseumMatchEnemyInfo enemy_info = 3;
+}
+
+message ColosseumBlessInfoRequest {
+  int32 seq = 1;
+}
+
+message ColosseumBlessInfoResponse {
+  repeated int32 attack_id = 1;
+  repeated int32 defense_id = 2;
+}
+
+message ColosseumBlessSaveInfo {
+  int32 deck_type = 1;
+  repeated int32 id = 2;
+}
+
+message ColosseumBlessSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.ColosseumBlessSaveInfo bless_info = 2;
+}
+
+message ColosseumBlessSaveResponse {
+}
+
+message ColosseumDeckFullInfo {
+  repeated .Proto.Net.ColosseumDeckInfo deck_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 3;
+  repeated .Proto.Net.EquipDBInfo equip_info = 4;
+  repeated .Proto.Net.PictorialBuffStatDBInfo buff_stat_info = 5;
+  repeated .Proto.Net.CharAwakeDBInfo awake_info = 6;
+  repeated int32 attack_bless_id = 7;
+  repeated int32 defense_bless_id = 8;
+}
+
+message ColosseumDeckInfo {
+  int64 char_inven_index = 1;
+  int32 position = 2;
+  int32 sequence = 3;
+  int64 costume_inven_index = 4;
+}
+
+message ColosseumDeckInfoRequest {
+  int32 seq = 1;
+}
+
+message ColosseumDeckInfoResponse {
+  repeated .Proto.Net.ColosseumDeckInfo deck_info = 1;
+  repeated .Proto.Net.ContentsCharItemInfo deck_item_info = 2;
+}
+
+message ColosseumDeckSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.ColosseumDeckInfo deck_info = 2;
+  repeated .Proto.Net.ContentsCharItemInfo contents_item_info = 3;
+  int32 battle_power = 4;
+}
+
+message ColosseumDeckSaveResponse {
+}
+
+message ColosseumMatchEnemyInfo {
+  int64 enemy_owner_index = 1;
+  string enemy_user_id = 2;
+  int32 enemy_exp = 3;
+  int32 enemy_vp = 4;
+  .Proto.Net.GuildBaseDBInfo enemy_guild_base_info = 6;
+  int32 enemy_portrait_costume_id = 7;
+  int32 enemy_portrait_costume_design_id = 8;
+  repeated .Proto.Net.ColosseumDeckInfo enemy_deck_info = 9;
+  repeated .Proto.Net.CharDBInfo enemy_char_info = 10;
+  repeated .Proto.Net.CostumeDBInfo enemy_costume_info = 11;
+  repeated .Proto.Net.PictorialBuffStatDBInfo enemy_buff_stat_info = 12;
+  repeated .Proto.Net.CharAwakeDBInfo enemy_awake_info = 13;
+  repeated int32 enemy_bless_id = 14;
+  int32 battle_random_seed = 15;
+  double enemy_top_percent = 16;
+}
+
+message ColosseumPresetDeleteRequest {
+  int32 seq = 1;
+  repeated int32 slot = 2;
+}
+
+message ColosseumPresetDeleteResponse {
+}
+
+message ColosseumPresetInfoChangeRequest {
+  int32 seq = 1;
+  string preset_name = 2;
+  int32 preset_resource_id = 3;
+  int32 preset_resource_color = 4;
+  int32 slot = 5;
+}
+
+message ColosseumPresetInfoChangeResponse {
+}
+
+message ColosseumPresetInfoRequest {
+  int32 seq = 1;
+}
+
+message ColosseumPresetInfoResponse {
+  repeated .Proto.Net.PresetDBInfo preset_info = 1;
+}
+
+message ColosseumPresetSaveRequest {
+  int32 seq = 1;
+  .Proto.Net.PresetDBInfo preset_info = 2;
+}
+
+message ColosseumPresetSaveResponse {
+}
+
+message ColosseumPresetSlotAddRequest {
+  int32 seq = 1;
+  int32 add_count = 2;
+}
+
+message ColosseumPresetSlotAddResponse {
+}
+
+message ColosseumPromotionRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message ColosseumPromotionRewardInfoResponse {
+  repeated int32 promotion_reward_id = 1;
+}
+
+message ColosseumRankDetailRequest {
+  int32 seq = 1;
+  int64 target_owner_index = 2;
+}
+
+message ColosseumRankDetailResponse {
+  int64 owner_index = 1;
+  int32 win_count = 2;
+  int32 lose_count = 3;
+  .Proto.Net.ColosseumDeckFullInfo deck_info = 4;
+}
+
+message ColosseumRankUserInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  int32 user_exp = 3;
+  int32 portrait_costume_id = 4;
+  int32 portrait_costume_design_id = 5;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 6;
+  .Proto.Net.ColosseumUserBaseInfo base_info = 7;
+  int32 title_id = 8;
+}
+
+message ColosseumRankingRequest {
+  int32 seq = 1;
+  int32 season = 2;
+}
+
+message ColosseumRankingResponse {
+  repeated .Proto.Net.ColosseumRankUserInfo user_ranking_info = 1;
+  .Proto.Net.ColosseumRankUserInfo my_ranking_info = 2;
+}
+
+message ColosseumSeasonRewardRequest {
+  int32 seq = 1;
+}
+
+message ColosseumSeasonRewardResponse {
+  double top_percent = 1;
+  int32 vp = 2;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 3;
+  int32 reward_season = 4;
+}
+
+message ColosseumUserBaseInfo {
+  int32 vp = 1;
+  int32 rank = 2;
+  int32 win_count = 3;
+  int32 lose_count = 4;
+  double top_percent = 5;
+}
+
+message ColosseumUserInfoRequest {
+  int32 seq = 1;
+}
+
+message ColosseumUserInfoResponse {
+  int32 season = 1;
+  int32 regular_season = 2;
+  int32 rank_table_change_season = 3;
+  .Proto.Net.ColosseumUserBaseInfo base_info = 4;
+  bool is_season_reward = 5;
+  int32 ap_buy_count = 6;
+}
+
+message CommunityRewardDBInfo {
+  int32 type = 1;
+  int32 sub_type = 2;
+}
+
+message CommunityRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message CommunityRewardInfoResponse {
+  repeated .Proto.Net.CommunityRewardDBInfo community_reward_info = 1;
+}
+
+message ContentRankStatueDBInfo {
+  int32 id = 1;
+  int32 season = 2;
+  bool error_flag = 3;
+  repeated .Proto.Net.StatueGroupDBInfo statue_group_info = 4;
+}
+
+message ContentsCharItemInfo {
+  int64 char_inven_index = 1;
+  repeated .Proto.Net.ContentsEquipDBInfo equip_info = 2;
+  int32 connect_potential_costume = 3;
+}
+
+message ContentsEquipDBInfo {
+  int64 equip_inven_index = 1;
+  int32 equip_type = 2;
+}
+
+message CostTimeDBInfo {
+  int64 last_charge_time = 1;
+  .Proto.Net.ItemDBInfo cost_item_info = 2;
+}
+
+message CostumeBaseDBInfo {
+  int32 id = 1;
+  int32 level = 2;
+  int32 design_id = 3;
+}
+
+message CostumeBurstRequest {
+  int32 seq = 1;
+  int32 costume_id = 2;
+  repeated .Proto.Net.ItemDBInfo use_item_info = 3;
+}
+
+message CostumeBurstResponse {
+  int32 level = 1;
+}
+
+message CostumeDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 level = 3;
+  int64 use_char = 4;
+  repeated .Proto.Net.PictorialBookDBInfo pictorialbook_info = 5;
+  int32 sort_id = 6;
+  int32 use_my_room_count = 7;
+  repeated int32 potential_id = 8;
+  int32 design_id = 9;
+  int32 burst_level = 10;
+  repeated int32 potential_lock_id = 11;
+  int64 time_value = 12;
+}
+
+message CostumeInfoRequest {
+  int32 seq = 1;
+}
+
+message CostumeInfoResponse {
+  repeated .Proto.Net.CostumeDBInfo costume_info = 1;
+}
+
+message CostumeNodeActivationRequest {
+  int32 seq = 1;
+  int64 char_inven_index = 2;
+  int64 costume_inven_index = 3;
+  repeated int32 id = 4;
+  repeated .Proto.Net.ItemDBInfo item_info = 5;
+}
+
+message CostumeNodeActivationResponse {
+}
+
+message CostumePotentialConnectInfo {
+  int64 inven_index = 1;
+  int32 costume_id = 2;
+}
+
+message CostumePotentialConnectRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.CostumePotentialConnectInfo costume_potential_connect_info = 2;
+}
+
+message CostumePotentialConnectResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+}
+
+message CostumeSkillPotentialLockRequest {
+  int32 seq = 1;
+  int64 costume_inven_index = 2;
+  int32 id = 3;
+  int32 is_lock = 4;
+}
+
+message CostumeSkillPotentialLockResponse {
+  .Proto.Net.CostumeDBInfo costume_info = 1;
+}
+
+message CostumeUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message CostumeUpgradeResponse {
+}
+
+message CounselingDBInfo {
+  int32 friendship_costume_id = 1;
+  repeated int32 counseling_session_id = 2;
+}
+
+message DailyStoryInfoRequest {
+  int32 seq = 1;
+}
+
+message DailyStoryInfoResponse {
+  repeated int32 info = 1;
+}
+
+message DatingApBuyRequest {
+  int32 seq = 1;
+  int32 buy_count = 2;
+  .Proto.Net.ItemDBInfo use_item_info = 3;
+}
+
+message DatingApBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int32 daily_purchase_count = 2;
+}
+
+message DatingEpisodeClearRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message DatingEpisodeClearResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.DatingEpisodeDBInfo episode_info = 2;
+}
+
+message DatingEpisodeDBInfo {
+  int32 group_id = 1;
+  int32 dating_point = 2;
+  int32 last_clear_id = 3;
+  int32 last_message_group_id = 4;
+  int32 last_message_id = 5;
+  int64 last_message_update_time = 6;
+}
+
+message DatingInfoRequest {
+  int32 seq = 1;
+}
+
+message DatingInfoResponse {
+  repeated .Proto.Net.DatingEpisodeDBInfo episode_info = 1;
+  repeated .Proto.Net.DatingMessageChoiceDBInfo message_choice_info = 2;
+  repeated .Proto.Net.DatingMessageRewardInfo reward_info = 3;
+  int32 daily_purchase_count = 4;
+}
+
+message DatingMessageChoiceDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 select_text_id = 3;
+}
+
+message DatingMessageRewardInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message DatingMessageRewardRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message DatingMessageRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message DatingMessageUpdateRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 select_text_id = 4;
+}
+
+message DatingMessageUpdateResponse {
+  .Proto.Net.DatingEpisodeDBInfo episode_info = 1;
+  .Proto.Net.DatingMessageChoiceDBInfo message_choice_info = 2;
+}
+
+message DeckCostumeSettingDBInfo {
+  int64 char_inven_index = 1;
+  repeated .Proto.Net.DeckCostumeSettingSeqInfo costume_seq = 2;
+  .Proto.Net.Define_BattleModeType battle_mode = 3;
+  int32 monster_id = 4;
+}
+
+message DeckCostumeSettingInfoRequest {
+  int32 seq = 1;
+}
+
+message DeckCostumeSettingInfoResponse {
+  repeated .Proto.Net.DeckCostumeSettingDBInfo costume_setting_info = 1;
+}
+
+message DeckCostumeSettingSeqInfo {
+  int64 costume_inven_index = 1;
+  int32 burst_level = 2;
+}
+
+message DeckDBInfo {
+  int64 char_inven_index = 1;
+  int32 position = 2;
+  int32 sequence = 3;
+}
+
+message DeckInfoRequest {
+  int32 seq = 1;
+}
+
+message DeckInfoResponse {
+  repeated .Proto.Net.DeckDBInfo deck_info = 1;
+  repeated int32 talent_slot_info = 2;
+}
+
+message DeckSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.DeckDBInfo deck_info = 2;
+  int32 deck_power = 3;
+}
+
+message DeckSaveResponse {
+  .Proto.Net.DeckDBInfo deck_info = 1;
+  .Proto.Net.CharDBInfo char_info = 2;
+  int64 forced_revive_char_inven_index = 3;
+}
+
+message DelayedVisibilityScheduleDBInfo {
+  .Proto.Net.Define_DelayedVisibilityType type = 1;
+  int32 id = 2;
+  int32 table_id = 3;
+  int64 open_date = 4;
+  repeated string country_code = 5;
+  .Proto.Net.Define_DelayedVisibilityFlags flags = 6;
+  bool skip_design_data = 7;
+  repeated int32 market_type = 8;
+}
+
+message DispatchDBInfo {
+  int32 id = 1;
+  int64 server_now_time = 2;
+  int64 end_time = 3;
+}
+
+message DispatchInfoRequest {
+  int32 seq = 1;
+}
+
+message DispatchInfoResponse {
+  repeated .Proto.Net.DispatchDBInfo dispatch_info = 1;
+}
+
+message DispatchRewardRequest {
+  int32 seq = 1;
+  repeated int32 dispatch_id = 2;
+}
+
+message DispatchRewardResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+}
+
+message EnvInfo {
+  bool is_live = 1;
+  bool use_sdk = 2;
+}
+
+message EquipBaseInfo {
+  int32 id = 1;
+  int32 level = 2;
+  repeated .Proto.Net.EquipOptionInfo main_option = 3;
+  repeated .Proto.Net.EquipOptionInfo sub_option = 4;
+  .Proto.Net.EquipOptionInfo private_option = 5;
+  repeated int32 rank = 6;
+}
+
+message EquipBatchUseInfo {
+  int64 char_inven_index = 1;
+  repeated int64 equip_inven_index = 2;
+}
+
+message EquipBatchUseRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.EquipBatchUseInfo equip_batch_info = 2;
+}
+
+message EquipBatchUseResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+}
+
+message EquipBreakRequest {
+  int32 seq = 1;
+  repeated int64 inven_index = 2;
+}
+
+message EquipBreakResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message EquipDBInfo {
+  int64 inven_index = 1;
+  int64 use_char = 2;
+  int32 keep_flag = 3;
+  int32 lock_flag = 4;
+  .Proto.Net.EquipBaseInfo base_info = 5;
+  .Proto.Net.PictorialBookDBInfo pictorialbook_info = 6;
+  int32 sort_id = 7;
+  string mark = 8;
+}
+
+message EquipInfoRequest {
+  int32 seq = 1;
+}
+
+message EquipInfoResponse {
+  repeated .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.EquipDBInfo equip_option_re_roll_info = 2;
+}
+
+message EquipLockRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 lock_flag = 3;
+}
+
+message EquipLockResponse {
+}
+
+message EquipMainOptChangeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 group_id = 3;
+  int32 id = 4;
+}
+
+message EquipMainOptChangeResponse {
+  .Proto.Net.CharDBInfo char_info = 1;
+}
+
+message EquipMakingRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 making_id = 3;
+  int32 making_count = 4;
+  repeated .Proto.Net.ItemDBInfo item_info = 5;
+}
+
+message EquipMakingResponse {
+  repeated .Proto.Net.EquipDBInfo equip_info = 1;
+  int32 add_talent_exp = 2;
+}
+
+message EquipOptionInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message EquipOptionReRollConfirmRequest {
+  int32 seq = 1;
+  int64 equip_inven_index = 2;
+  bool is_confirm = 3;
+}
+
+message EquipOptionReRollConfirmResponse {
+  .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.CharDBInfo char_info = 2;
+}
+
+message EquipOptionReRollRequest {
+  int32 seq = 1;
+  int64 equip_inven_index = 2;
+  repeated bool main_opt_lock = 3;
+  repeated bool sub_opt_lock = 4;
+  repeated .Proto.Net.ItemDBInfo consume_item = 5;
+  int32 reroll_type = 6;
+}
+
+message EquipOptionReRollResponse {
+  repeated .Proto.Net.EquipOptionInfo main_option = 1;
+  repeated .Proto.Net.EquipOptionInfo sub_option = 2;
+}
+
+message EquipPresetCharInfo {
+  int64 char_inven_index = 1;
+  repeated .Proto.Net.EquipPresetDBInfo preset_info = 2;
+}
+
+message EquipPresetDBInfo {
+  string preset_name = 1;
+  int32 slot = 2;
+  int32 preset_resource_id = 3;
+  int32 preset_resource_color = 4;
+  repeated .Proto.Net.EquipPresetItemInfo item_info = 5;
+}
+
+message EquipPresetInfoRequest {
+  int32 seq = 1;
+}
+
+message EquipPresetInfoResponse {
+  repeated .Proto.Net.EquipPresetCharInfo char_info = 1;
+}
+
+message EquipPresetItemInfo {
+  int32 equip_type = 1;
+  int64 equip_inven_index = 2;
+}
+
+message EquipSequenceSmeltingRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 smelting_count = 3;
+  int32 target_score = 4;
+}
+
+message EquipSequenceSmeltingResponse {
+  .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.CharDBInfo char_info = 2;
+  .Proto.Net.Define_EquipUpgradeResultType result_type = 3;
+  int32 try_count = 4;
+  repeated .Proto.Net.ItemDBInfo consume_item_info = 5;
+  repeated .Proto.Net.ItemDBInfo lack_item_info = 6;
+  int32 equip_mileage_exchange_gage = 7;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 8;
+  int32 success_count = 9;
+}
+
+message EquipSequenceUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 upgrade_count = 3;
+  int32 upgrade_seq = 4;
+  int32 upgrade_gold_limit = 5;
+  int32 upgrade_target_level = 6;
+}
+
+message EquipSequenceUpgradeResponse {
+  .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.CharDBInfo char_info = 2;
+  .Proto.Net.Define_EquipUpgradeResultType result_type = 3;
+  int32 try_count = 4;
+  repeated .Proto.Net.ItemDBInfo consume_item_info = 5;
+  repeated .Proto.Net.ItemDBInfo lack_item_info = 6;
+  int32 upgrade_used_gold = 7;
+}
+
+message EquipUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message EquipUpgradeResponse {
+  .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.Define_EquipUpgradeResultType result_type = 2;
+  .Proto.Net.CharDBInfo char_info = 3;
+}
+
+message EquipUpgradeToBreakAutoRequest {
+  int32 seq = 1;
+  repeated int64 equip_inven_index = 2;
+  int32 upgrade_target_level = 3;
+}
+
+message EquipUpgradeToBreakAutoResponse {
+  repeated .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.Define_EquipUpgradeResultType result_type = 2;
+  int32 try_count = 3;
+  repeated .Proto.Net.ItemDBInfo consume_item_info = 4;
+  repeated .Proto.Net.ItemDBInfo lack_item_info = 5;
+  int32 upgrade_used_gold = 6;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 7;
+}
+
+message EventExchangeDBInfo {
+  int32 event_uid = 1;
+  int32 group_id = 2;
+  int32 page = 3;
+  int32 key_count = 4;
+  int32 free_remain_count = 5;
+  int64 free_reset_time = 6;
+}
+
+message EventExchangeInfoRequest {
+  int32 seq = 1;
+}
+
+message EventExchangeInfoResponse {
+  repeated .Proto.Net.EventExchangeDBInfo event_exchange_info = 1;
+  repeated .Proto.Net.EventExchangeRewardDBInfo event_exchange_reward_info = 2;
+}
+
+message EventExchangeRewardDBInfo {
+  int32 event_uid = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 count = 4;
+}
+
+message EventHubDBInfo {
+  int32 uid = 1;
+  int32 hub_id = 2;
+  int64 start_time = 3;
+  int64 play_end_time = 4;
+  int64 end_time = 5;
+  repeated .Proto.Net.EventHubSettingDBInfo setting_info = 6;
+}
+
+message EventHubInfoRequest {
+  int32 seq = 1;
+}
+
+message EventHubInfoResponse {
+  repeated .Proto.Net.EventHubDBInfo event_hub_info = 1;
+}
+
+message EventHubSettingDBInfo {
+  int32 slot = 1;
+  int32 hub_content_type = 2;
+  repeated int32 event_uid = 3;
+}
+
+message EventMissionDBInfo {
+  int64 event_id = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 value = 4;
+  bool is_complete = 5;
+}
+
+message EventMissionInfoMap {
+  map<int32, .Proto.Net.MissionUpdateInfoMap> mission_group_info = 1;
+}
+
+message EventMissionInfoRequest {
+  int32 seq = 1;
+}
+
+message EventMissionInfoResponse {
+  // Client field: mission_info; wire number retained.
+  repeated .Proto.Net.EventMissionDBInfo event_mission_info = 1;
+}
+
+message EventRewardHistoryDBInfo {
+  int32 event_schedule_id = 1;
+  int32 event_group_id = 2;
+  repeated int32 reward_id = 3;
+}
+
+message EventRewardHistoryRequest {
+  int32 seq = 1;
+}
+
+message EventRewardHistoryResponse {
+  repeated .Proto.Net.EventRewardHistoryDBInfo history_info = 1;
+}
+
+message EventRewardRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  int32 reward_group_id = 3;
+  int32 reward_id = 4;
+}
+
+message EventRewardResponse {
+}
+
+message EventScheduleDBInfo {
+  int32 id = 1;
+  .Proto.Net.Define_EventType event_type = 2;
+  int32 event_id = 3;
+  int32 event_sub_id = 4;
+  int64 start_date = 5;
+  int64 end_date = 6;
+  bool is_active = 7;
+}
+
+message EventScheduleInfoRequest {
+  int32 seq = 1;
+}
+
+message EventScheduleInfoResponse {
+  repeated .Proto.Net.EventScheduleDBInfo event_schedule_info = 1;
+  repeated .Proto.Net.DelayedVisibilityScheduleDBInfo delayed_visibility_schedule_info = 2;
+}
+
+message EvilCastleClearRewardDBInfo {
+  int32 group_id = 1;
+  int32 ticket_id = 2;
+  int32 tower_type = 3;
+  int32 tower_magic_id = 4;
+}
+
+message EvilCastleDBInfo {
+  int32 rank = 1;
+  int32 stage_index = 2;
+  int32 retry = 3;
+  int32 point = 4;
+  int32 season_highest_point = 5;
+  bool is_rewarded = 6;
+  int32 stage_clear_time = 7;
+}
+
+message EvilCastleDailyRewardRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleDailyRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message EvilCastleDailyRewardStateRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleDailyRewardStateResponse {
+  bool is_obtainable_daily_reward = 1;
+}
+
+message EvilCastleEndSeasonDBInfo {
+  int32 rank = 1;
+  int32 stage_index = 2;
+  int32 point = 3;
+  bool is_rewarded = 4;
+  repeated .Proto.Net.RewardDBInfo reward_info = 5;
+}
+
+message EvilCastleEndSeasonTotalDBInfo {
+  int32 rank = 1;
+  int32 point = 2;
+  bool is_rewarded = 3;
+  repeated .Proto.Net.RewardDBInfo reward_info = 4;
+}
+
+message EvilCastleEnterRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 stage_index = 3;
+  bool is_retry = 4;
+}
+
+message EvilCastleEnterResponse {
+  repeated .Proto.Net.MonsterDBInfo monster_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.DeckDBInfo deck_info = 3;
+}
+
+message EvilCastleGiveUpRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleGiveUpResponse {
+}
+
+message EvilCastleInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message EvilCastleInfoResponse {
+  repeated .Proto.Net.EvilCastleDBInfo evil_castle_info = 1;
+  .Proto.Net.EvilCastleTotalDBInfo evil_castle_total_info = 2;
+  int32 season = 3;
+  int32 regular_season = 4;
+}
+
+message EvilCastlePingRequest {
+  int32 seq = 1;
+  int32 stage_index = 2;
+}
+
+message EvilCastlePingResponse {
+  int32 point = 1;
+}
+
+message EvilCastleRankUserInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  int32 user_exp = 3;
+  int32 portrait_costume_id = 4;
+  int32 portrait_costume_design_id = 5;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 6;
+  int32 rank = 7;
+  int32 point = 8;
+  int32 title_id = 9;
+  int64 date = 10;
+}
+
+message EvilCastleRankingInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 season = 3;
+  int32 stage_index = 4;
+}
+
+message EvilCastleRankingInfoResponse {
+  repeated .Proto.Net.EvilCastleRankUserInfo user_ranking_info = 1;
+  .Proto.Net.EvilCastleRankUserInfo my_ranking_info = 2;
+}
+
+message EvilCastleRewardInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message EvilCastleRewardInfoResponse {
+  repeated .Proto.Net.EvilCastleEndSeasonDBInfo end_season_info = 1;
+  .Proto.Net.EvilCastleEndSeasonTotalDBInfo end_season_total_info = 2;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 3;
+}
+
+message EvilCastleRogueLikeAllUserScoreInfoRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeAllUserScoreInfoResponse {
+  int64 all_user_total_score = 1;
+}
+
+message EvilCastleRogueLikeBattleCharChangeRequest {
+  int32 seq = 1;
+  int64 deck_in_char_index = 2;
+  int64 deck_out_char_index = 3;
+}
+
+message EvilCastleRogueLikeBattleCharChangeResponse {
+}
+
+message EvilCastleRogueLikeBattleEndPreviewRequest {
+  int32 seq = 1;
+  int32 battle_result = 2;
+  int64 total_damage = 3;
+}
+
+message EvilCastleRogueLikeBattleEndPreviewResponse {
+  int32 battle_result = 1;
+  repeated .Proto.Net.ItemDBInfo reward_item_preview = 2;
+  int32 rogue_like_gold_preview = 3;
+  int64 crystal_damage = 4;
+}
+
+message EvilCastleRogueLikeChoiceInfo {
+  int32 type = 1;
+  repeated int32 id = 2;
+}
+
+message EvilCastleRogueLikeCostumeBurstUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 upgrade_count = 3;
+}
+
+message EvilCastleRogueLikeCostumeBurstUpgradeResponse {
+  .Proto.Net.CostumeDBInfo costume_info = 1;
+  int32 used_gold = 2;
+}
+
+message EvilCastleRogueLikeCostumeUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 upgrade_count = 3;
+}
+
+message EvilCastleRogueLikeCostumeUpgradeResponse {
+  .Proto.Net.CostumeDBInfo costume_info = 1;
+  int32 used_gold = 2;
+}
+
+message EvilCastleRogueLikeDeckSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.DeckDBInfo deck_info = 2;
+}
+
+message EvilCastleRogueLikeDeckSaveResponse {
+  repeated .Proto.Net.DeckDBInfo deck_info = 1;
+}
+
+message EvilCastleRogueLikeEnterRequest {
+  int32 seq = 1;
+  int32 level = 2;
+}
+
+message EvilCastleRogueLikeEnterResponse {
+  repeated .Proto.Net.EvilCastleRogueLikeFloorInfo floor_info = 1;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 2;
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 3;
+  int32 rogue_like_gold = 4;
+  int32 re_roll = 5;
+}
+
+message EvilCastleRogueLikeEventChoiceRequest {
+  int32 seq = 1;
+  int32 type = 2;
+  int32 id = 3;
+}
+
+message EvilCastleRogueLikeEventChoiceResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  int32 event_result = 2;
+  int32 clear_floor = 3;
+  .Proto.Net.EvilCastleRogueLikeEventReward event_reward_info = 4;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 5;
+  int32 re_roll = 6;
+  repeated .Proto.Net.DeckDBInfo deck_info = 7;
+}
+
+message EvilCastleRogueLikeEventInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message EvilCastleRogueLikeEventReward {
+  int32 rogue_like_gold = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.RelicDBInfo add_relic_info = 3;
+  repeated .Proto.Net.RelicDBInfo remove_relic_info = 4;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 5;
+  int32 battle_level = 6;
+  int32 heal_rate = 7;
+}
+
+message EvilCastleRogueLikeEventSelectRequest {
+  int32 seq = 1;
+  int32 choice_id = 2;
+}
+
+message EvilCastleRogueLikeEventSelectResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  int32 event_result = 2;
+  int32 clear_floor = 3;
+  .Proto.Net.EvilCastleRogueLikeEventReward event_reward_info = 4;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 5;
+  int32 re_roll = 6;
+  repeated .Proto.Net.DeckDBInfo deck_info = 7;
+}
+
+message EvilCastleRogueLikeFloorInfo {
+  int32 number = 1;
+  repeated .Proto.Net.EvilCastleRogueLikeRoomInfo room_info = 2;
+}
+
+message EvilCastleRogueLikeGiveUpInfoRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeGiveUpInfoResponse {
+  int32 obsidian = 1;
+}
+
+message EvilCastleRogueLikeGiveUpRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeGiveUpResponse {
+  .Proto.Net.EvilCastleRogueLikeScoreInfo score_info = 1;
+}
+
+message EvilCastleRogueLikeGrowthDBInfo {
+  int32 type = 1;
+  int32 level = 2;
+}
+
+message EvilCastleRogueLikeGrowthRequest {
+  int32 seq = 1;
+  .Proto.Net.EvilCastleRogueLikeGrowthDBInfo growth_info = 2;
+}
+
+message EvilCastleRogueLikeGrowthResponse {
+  int32 level = 1;
+  int32 obsidian = 2;
+}
+
+message EvilCastleRogueLikeInfoRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeInfoResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  int32 level = 2;
+  repeated .Proto.Net.EvilCastleRogueLikeFloorInfo floor_info = 3;
+  repeated .Proto.Net.DeckDBInfo deck_info = 4;
+  repeated .Proto.Net.CharDBInfo char_info = 5;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 6;
+  repeated .Proto.Net.RelicDBInfo relic_info = 7;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 8;
+  int32 re_roll = 9;
+  int32 group_id = 10;
+  int32 id = 11;
+  repeated .Proto.Net.EvilCastleRogueLikeGrowthDBInfo growth_info = 12;
+  .Proto.Net.EvilCastleRogueLikeEventInfo event_info = 13;
+  .Proto.Net.EvilCastleRogueLikeShopDBInfo shop_info = 14;
+  int32 battle_level = 15;
+  int32 max_try_level = 16;
+  int32 obsidian = 17;
+  int32 rogue_like_gold = 18;
+  int32 season = 19;
+  int32 regular_season = 20;
+  bool season_reward = 21;
+  int32 max_reward_level = 22;
+  int64 highest_crystal_damage = 23;
+}
+
+message EvilCastleRogueLikeQuickBattleRequest {
+  int32 seq = 1;
+  int32 level = 2;
+  int32 clear_count = 3;
+}
+
+message EvilCastleRogueLikeQuickBattleResponse {
+  .Proto.Net.EvilCastleRogueLikeScoreInfo score_info = 1;
+}
+
+message EvilCastleRogueLikeRankInfoRequest {
+  int32 seq = 1;
+  int32 season = 2;
+}
+
+message EvilCastleRogueLikeRankInfoResponse {
+  repeated .Proto.Net.EvilCastleRogueLikeRankUserInfo user_rank_info = 1;
+  .Proto.Net.EvilCastleRogueLikeRankUserInfo my_rank_info = 2;
+}
+
+message EvilCastleRogueLikeRankUserInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  int32 user_exp = 3;
+  int32 portrait_costume_id = 4;
+  int32 portrait_costume_design_id = 5;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 6;
+  int32 rank = 7;
+  int32 score = 8;
+  int32 title_id = 9;
+  int64 crystal_damage = 10;
+}
+
+message EvilCastleRogueLikeRelicMixRequest {
+  int32 seq = 1;
+  repeated int64 inven_index = 2;
+}
+
+message EvilCastleRogueLikeRelicMixResponse {
+  repeated .Proto.Net.RelicDBInfo add_relic_info = 1;
+  repeated .Proto.Net.RelicDBInfo remove_relic_info = 2;
+  int32 re_roll = 3;
+  repeated .Proto.Net.DeckDBInfo deck_info = 4;
+}
+
+message EvilCastleRogueLikeRewardReRollRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeRewardReRollResponse {
+  int32 count = 1;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 2;
+}
+
+message EvilCastleRogueLikeRoomEnterRequest {
+  int32 seq = 1;
+  int32 room_number = 2;
+}
+
+message EvilCastleRogueLikeRoomEnterResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 2;
+  .Proto.Net.EvilCastleRogueLikeEventInfo event_info = 3;
+  .Proto.Net.EvilCastleRogueLikeShopDBInfo shop_info = 4;
+  int32 battle_level = 5;
+  int32 rogue_like_gold = 6;
+  int32 clear_floor = 7;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 8;
+}
+
+message EvilCastleRogueLikeRoomInfo {
+  int32 number = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 is_clear = 4;
+}
+
+message EvilCastleRogueLikeScoreInfo {
+  repeated .Proto.Net.EvilCastleRogueLikeScoreItem score_item_info = 1;
+  int32 total_score = 2;
+  int32 obsidian = 3;
+  int64 all_user_total_score = 4;
+  int32 max_try_level = 5;
+  int32 max_reward_level = 6;
+  int64 crystal_damage = 7;
+}
+
+message EvilCastleRogueLikeScoreItem {
+  int32 id = 1;
+  int32 score = 2;
+  int32 count = 3;
+}
+
+message EvilCastleRogueLikeSeasonRewardRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeSeasonRewardResponse {
+  int32 rank = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message EvilCastleRogueLikeSelectRewardRequest {
+  int32 seq = 1;
+  int32 type = 2;
+  int32 number = 3;
+  int32 id = 4;
+}
+
+message EvilCastleRogueLikeSelectRewardResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  .Proto.Net.EvilCastleRogueLikeChoiceInfo choice_info = 2;
+  repeated .Proto.Net.CharDBInfo char_info = 3;
+  .Proto.Net.CostumeDBInfo costume_info = 4;
+  .Proto.Net.RelicDBInfo relic_info = 5;
+  int32 clear_floor = 6;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 7;
+  int32 rogue_like_gold = 8;
+  int32 re_roll = 9;
+  repeated .Proto.Net.DeckDBInfo deck_info = 10;
+}
+
+message EvilCastleRogueLikeShopBuyRequest {
+  int32 seq = 1;
+  int32 type = 2;
+  int32 id = 3;
+}
+
+message EvilCastleRogueLikeShopBuyResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+  .Proto.Net.CostumeDBInfo costume_info = 2;
+  .Proto.Net.RelicDBInfo relic_info = 3;
+  int32 used_gold = 4;
+  int32 re_roll = 5;
+  repeated .Proto.Net.DeckDBInfo deck_info = 6;
+}
+
+message EvilCastleRogueLikeShopDBInfo {
+  repeated .Proto.Net.EvilCastleRogueLikeShopItemInfo item_info = 1;
+  int32 re_roll_price = 2;
+}
+
+message EvilCastleRogueLikeShopExitRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeShopExitResponse {
+  .Proto.Net.EvilCastleRogueLikeStateInfo state_info = 1;
+  int32 clear_floor = 2;
+  .Proto.Net.EvilCastleRogueLikeRoomInfo clear_room_info = 3;
+}
+
+message EvilCastleRogueLikeShopItemInfo {
+  int32 type = 1;
+  int32 id = 2;
+  int32 price = 3;
+  int32 sold_out = 4;
+}
+
+message EvilCastleRogueLikeShopReRollRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleRogueLikeShopReRollResponse {
+  .Proto.Net.EvilCastleRogueLikeShopDBInfo shop_info = 1;
+  int32 used_gold = 2;
+}
+
+message EvilCastleRogueLikeStateInfo {
+  int32 floor = 1;
+  int32 room = 2;
+  int32 state = 3;
+}
+
+message EvilCastleStageClearRewardRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 stage_index = 3;
+}
+
+message EvilCastleStageClearRewardResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.EquipDBInfo equip_info = 3;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 4;
+}
+
+message EvilCastleStageRankingInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 season = 3;
+  int32 stage_index = 4;
+}
+
+message EvilCastleStageRankingInfoResponse {
+  int32 rank = 1;
+  int32 point = 2;
+  int32 total_rank = 3;
+  int32 total_point = 4;
+}
+
+message EvilCastleTotalDBInfo {
+  int32 rank = 1;
+  int32 point = 2;
+  bool is_rewarded = 3;
+}
+
+message EvilCastleTowerDBInfo {
+  int32 id = 1;
+  repeated int32 battle_challenge_index = 2;
+  int32 battle_mode = 3;
+}
+
+message EvilCastleTowerInfoRequest {
+  int32 seq = 1;
+}
+
+message EvilCastleTowerInfoResponse {
+  repeated .Proto.Net.EvilCastleTowerDBInfo info = 1;
+}
+
+message FieldBuffDBInfo {
+  int32 buff_id = 1;
+  int32 buff_count = 2;
+  int64 end_time = 3;
+}
+
+message FieldDeckDBInfo {
+  int32 sequence = 1;
+  int64 char_inven_index = 2;
+  int64 costume_inven_index = 3;
+}
+
+message FieldDeckInfoRequest {
+  int32 seq = 1;
+}
+
+message FieldDeckInfoResponse {
+  repeated .Proto.Net.FieldDeckDBInfo field_deck_info = 1;
+}
+
+message FieldObjectBaseInfo {
+  int32 group_id = 3;
+  int32 id = 4;
+}
+
+message FieldObjectDBInfo {
+  int32 id = 1;
+  .Proto.Net.FieldObjectPositionDBInfo position = 2;
+}
+
+message FieldObjectInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message FieldObjectInfoResponse {
+  repeated .Proto.Net.FieldObjectDBInfo field_reward_obtain_info = 1;
+  repeated .Proto.Net.FieldObjectDBInfo field_action_object_info = 2;
+}
+
+message FieldObjectPositionDBInfo {
+  int32 map_id = 1;
+  float x = 2;
+  float y = 3;
+  float z = 4;
+}
+
+message FieldObjectPositionUpdateRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 group_id = 3;
+  int32 object_id = 4;
+  .Proto.Net.FieldObjectPositionDBInfo position = 5;
+}
+
+message FieldObjectPositionUpdateResponse {
+}
+
+message FieldObjectPreviewRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message FieldObjectPreviewResponse {
+  repeated .Proto.Net.FieldObjectDBInfo field_reward_obtain_info = 1;
+  repeated int32 research_object_id = 2;
+}
+
+message FieldObjectResearchRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 object_id = 3;
+}
+
+message FieldObjectResearchResponse {
+  int32 seq = 1;
+  repeated .Proto.Net.ItemDBInfo reward_item = 2;
+}
+
+message FieldObjectRewardListRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  repeated .Proto.Net.FieldObjectBaseInfo field_object_info = 3;
+}
+
+message FieldObjectRewardListResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message FieldObjectRewardRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 field_object_group_id = 3;
+  int32 field_object_id = 4;
+}
+
+message FieldObjectRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  repeated .Proto.Net.FieldBuffDBInfo field_buff_info = 2;
+  repeated .Proto.Net.CharDBInfo char_info = 3;
+  .Proto.Net.MonsterDBInfo monster_info = 4;
+}
+
+message FieldTrapDBInfo {
+  int32 pack_id = 1;
+  int32 map_id = 2;
+  int32 trap_id = 3;
+  int32 state = 4;
+  repeated int32 switch_object_id = 5;
+}
+
+message FieldTrapInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 map_id = 3;
+}
+
+message FieldTrapInfoResponse {
+  repeated .Proto.Net.FieldTrapDBInfo field_trap_db_info = 1;
+}
+
+message FireWorksInfoRequest {
+  int32 seq = 1;
+}
+
+message FireWorksInfoResponse {
+  repeated int32 rewarded_group_id = 1;
+}
+
+message FishingCollectionDBInfo {
+  int32 fish_id = 1;
+  int32 max_size = 2;
+  int32 min_size = 3;
+  int64 create_time = 4;
+}
+
+message FishingCollectionInfoRequest {
+  int32 seq = 1;
+}
+
+message FishingCollectionInfoResponse {
+  repeated .Proto.Net.FishingCollectionDBInfo collection_info = 1;
+}
+
+message FishingDBInfo {
+  int32 exp = 1;
+  int32 level = 2;
+  int32 boat_level = 3;
+  int32 boat_skin_id = 4;
+  int64 use_rod_inven_index = 5;
+  int64 multi_ap_reset_time = 6;
+}
+
+message FishingFishDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 size = 3;
+  int64 time_value = 4;
+  bool is_lock = 5;
+}
+
+message FishingInfoRequest {
+  int32 seq = 1;
+}
+
+message FishingInfoResponse {
+  .Proto.Net.FishingDBInfo fish_info = 1;
+  repeated int32 map_id = 2;
+  repeated int32 boat_skin_id = 3;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 4;
+}
+
+message FishingItemDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 type = 3;
+  int32 count = 4;
+  int64 time_value = 5;
+}
+
+message FishingItemInfoRequest {
+  int32 seq = 1;
+}
+
+message FishingItemInfoResponse {
+  repeated .Proto.Net.FishingFishDBInfo fish_info = 1;
+  repeated .Proto.Net.FishingRodDBInfo rod_info = 2;
+  repeated .Proto.Net.FishingItemDBInfo item_info = 3;
+}
+
+message FishingRodDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int64 time_value = 3;
+}
+
+message FishingTrapCumulativeRewardRequest {
+  int32 seq = 1;
+  bool is_auto_sell_enabled = 2;
+}
+
+message FishingTrapCumulativeRewardResponse {
+  int64 trap_reward_receipt_time = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info = 2;
+  int32 level = 3;
+  int32 exp = 4;
+  int32 total_add_exp = 5;
+}
+
+message FishingTrapDBInfo {
+  int32 fish_id = 1;
+  int32 size = 2;
+}
+
+message FishingTrapInfoRequest {
+  int32 seq = 1;
+}
+
+message FishingTrapInfoResponse {
+  int64 trap_reward_receipt_time = 1;
+  repeated .Proto.Net.FishingTrapDBInfo fish_trap_info = 2;
+  int32 total_add_exp = 3;
+  int32 after_level = 4;
+  int32 after_exp = 5;
+}
+
+message FriendDBInfo {
+  int64 owner_index = 1;
+  int32 portrait_costume_id = 2;
+  int32 portrait_costume_design_id = 3;
+  string user_id = 4;
+  int32 title_id = 5;
+  int64 date = 6;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 7;
+  int64 last_login_date = 8;
+  repeated .Proto.Net.CostumeBaseDBInfo supporter_info = 9;
+}
+
+message FriendInfoListRequest {
+  int32 seq = 1;
+  bool all = 2;
+}
+
+message FriendInfoListResponse {
+  repeated .Proto.Net.FriendDBInfo friend_info = 1;
+  repeated .Proto.Net.FriendDBInfo friend_recv = 2;
+  repeated .Proto.Net.FriendDBInfo friend_send = 3;
+}
+
+message FriendshipCounselingRequest {
+  int32 seq = 1;
+  int32 costume_id = 2;
+  int32 session_id = 3;
+  int32 select_index = 4;
+  bool is_quick = 5;
+}
+
+message FriendshipCounselingResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.FriendshipDBInfo friendship_info = 2;
+  bool is_correct = 3;
+  int32 gained_exp = 4;
+}
+
+message FriendshipDBInfo {
+  int32 friendship_costume_id = 1;
+  int32 level = 2;
+  int32 exp = 3;
+  int64 last_counseling_date = 4;
+}
+
+message FriendshipGiftRequest {
+  int32 seq = 1;
+  int32 costume_id = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message FriendshipGiftResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.FriendshipDBInfo friendship_info = 2;
+  int32 gained_exp = 3;
+}
+
+message FriendshipInfoRequest {
+  int32 seq = 1;
+}
+
+message FriendshipInfoResponse {
+  repeated .Proto.Net.FriendshipDBInfo friendship_info = 1;
+  repeated .Proto.Net.CounselingDBInfo counseling_info = 2;
+}
+
+message FriendshipSpecialEpisodeClearRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message FriendshipSpecialEpisodeClearResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.FriendshipSpecialEpisodeDBInfo clear_info = 2;
+}
+
+message FriendshipSpecialEpisodeDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message FriendshipSpecialEpisodeInfoRequest {
+  int32 seq = 1;
+}
+
+message FriendshipSpecialEpisodeInfoResponse {
+  repeated .Proto.Net.FriendshipSpecialEpisodeDBInfo info = 1;
+}
+
+message GachaBuyRequest {
+  int32 seq = 1;
+  int32 id = 2;
+  int32 buy_type = 3;
+  repeated .Proto.Net.ItemDBInfo use_gacha_ticket_info = 4;
+  int32 char_element_type = 5;
+}
+
+message GachaBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int32 get_point = 2;
+  repeated .Proto.Net.GachaFixedDBInfo gacha_fixed_info = 3;
+  repeated int32 selection_apply_sort_id = 4;
+  int64 first_auto_revive_set_char_inven_index = 5;
+}
+
+message GachaFixedDBInfo {
+  int32 fixed_id = 1;
+  int32 type = 2;
+  int32 count = 3;
+  int32 apply_sort_id = 4;
+}
+
+message GachaInfoRequest {
+  int32 seq = 1;
+}
+
+message GachaInfoResponse {
+  repeated .Proto.Net.GachaScheduleDBInfo schedule_info = 1;
+  repeated .Proto.Net.GachaUserDBInfo gacha_user_info = 2;
+  int32 schedule_end_exchange_point = 3;
+  repeated .Proto.Net.GachaFixedDBInfo gacha_fixed_info = 4;
+  repeated .Proto.Net.GachaSelectionDBInfo gacha_selection_info = 5;
+  repeated .Proto.Net.GachaSelectionCountChangeDBInfo gacha_selection_change_count_info = 6;
+  repeated .Proto.Net.GachaStepUpScheduleDBInfo step_up_schedule_info = 7;
+  repeated .Proto.Net.GachaStepUpUserDBInfo step_up_user_info = 8;
+  repeated .Proto.Net.ResemaraGachaDBInfo resemara_preview_item_info = 9;
+}
+
+message GachaLogDBInfo {
+  int32 gacha_group_id = 1;
+  int32 gacha_id = 2;
+  .Proto.Net.Define_GachaBuyType buy_type = 3;
+  int32 gacha_count = 4;
+  int32 get_point = 5;
+  .Proto.Net.Define_GachaType gacha_type = 6;
+  int32 pickup_item_id = 7;
+  repeated .Proto.Net.GachaFixedDBInfo gacha_fixed_info = 8;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 9;
+  repeated int32 new_sort = 10;
+  repeated int32 selection_sort = 11;
+  repeated .Proto.Net.ItemMaterialInfo decrease_item_info = 12;
+  int64 log_time = 13;
+}
+
+message GachaLogRequest {
+  int32 seq = 1;
+  int64 last_log_time = 2;
+}
+
+message GachaLogResponse {
+  repeated .Proto.Net.GachaLogDBInfo gacha_log = 1;
+  repeated .Proto.Net.GachaTotalCountInfo gacha_total_count_info = 2;
+}
+
+message GachaScheduleDBInfo {
+  // Client field: group_id; wire number retained.
+  int32 id = 1;
+  // Client field: start_time; wire number retained.
+  int64 start_date = 2;
+  // Client field: end_time; wire number retained.
+  int64 end_date = 3;
+  bool is_gacha_free_count_bonus = 4;
+  bool is_gacha_cash_count_bonus = 5;
+}
+
+message GachaSelectionCountChangeDBInfo {
+  int32 group_id = 1;
+  int32 count = 2;
+}
+
+message GachaSelectionDBInfo {
+  int32 group_id = 1;
+  int32 slot = 2;
+  int32 item_id = 3;
+}
+
+message GachaStepUpScheduleDBInfo {
+  int32 group_id = 1;
+  int64 start_time = 2;
+  int64 end_time = 3;
+}
+
+message GachaStepUpUserDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message GachaTotalCountInfo {
+  .Proto.Net.Define_GachaLogType gacha_log_type = 1;
+  int32 char5_pick_up_costume = 2;
+  int32 char5_costume = 3;
+  int32 char4_costume = 4;
+  int32 char3_costume = 5;
+  int32 char5_pick_up_equip4 = 6;
+  int32 char5_equip4 = 7;
+  int32 char5_equip3 = 8;
+  int32 char4_equip4 = 9;
+  int32 char4_equip3 = 10;
+  int32 char4_equip2 = 11;
+  int32 char3_equip4 = 12;
+  int32 char3_equip3 = 13;
+  int32 char3_equip2 = 14;
+}
+
+message GachaUserDBInfo {
+  int32 group_id = 1;
+  int32 point = 2;
+  int32 total_buy_count = 3;
+  int32 one_free_pick_count = 4;
+  int32 one_cash_pick_count = 5;
+  int32 ten_free_pick_count = 6;
+  int32 ten_cash_pick_count = 7;
+  int32 exchange_item_count = 8;
+  int32 exchange_mileage_count = 9;
+}
+
+message GolemRecordInfo {
+  .Proto.Net.RecordBattleStartCharActionInfo action = 1;
+}
+
+message GuildActionDBInfo {
+  .Proto.Net.Define_GuildAction type = 1;
+  int64 time = 2;
+  int64 guild_id = 3;
+  string guild_name = 4;
+  bool is_notify = 5;
+  .Proto.Net.Define_GuildMemberRole role = 6;
+}
+
+message GuildBaseDBInfo {
+  int64 id = 1;
+  string name = 2;
+  int32 icon = 3;
+  string icon_color = 4;
+  int32 grade = 5;
+}
+
+message GuildDBInfo {
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 1;
+  .Proto.Net.Define_GuildJoinType join_type = 2;
+  string message = 3;
+  int64 update_date = 4;
+  int64 date = 5;
+  int32 member_count = 6;
+  int64 delete_remaining_time = 7;
+  int64 notice_update_date = 8;
+}
+
+message GuildInfoRequest {
+  int32 seq = 1;
+  int64 id = 2;
+}
+
+message GuildInfoResponse {
+  .Proto.Net.GuildDBInfo guild_info = 1;
+  repeated .Proto.Net.GuildMemberDBInfo member_info = 2;
+  repeated .Proto.Net.UserBaseDBInfo join_recv_info = 3;
+  repeated .Proto.Net.GuildActionDBInfo action_info = 4;
+  bool is_attendance = 5;
+  .Proto.Net.GuildRaidPlayDBInfo raid_play_info = 6;
+  int64 ban_time = 7;
+}
+
+message GuildInitInfoRequest {
+  int32 seq = 1;
+}
+
+message GuildInitInfoResponse {
+  repeated .Proto.Net.UserBaseDBInfo join_recv_info = 1;
+  repeated .Proto.Net.GuildActionDBInfo action_info = 2;
+  bool is_reward = 3;
+  .Proto.Net.GuildRaidPlayDBInfo raid_play_info = 4;
+}
+
+message GuildMemberDBInfo {
+  int64 id = 1;
+  int64 owner_index = 2;
+  string user_id = 3;
+  int32 title_id = 4;
+  int32 portrait_costume_id = 5;
+  int32 portrait_costume_design_id = 6;
+  .Proto.Net.Define_GuildMemberRole role = 7;
+  int32 point = 8;
+  repeated .Proto.Net.CostumeBaseDBInfo supporter_info = 9;
+  int64 last_login_date = 10;
+  int64 update_date = 11;
+  int64 date = 12;
+}
+
+message GuildNoticeInfoRequest {
+  int32 seq = 1;
+}
+
+message GuildNoticeInfoResponse {
+  string notice = 1;
+  int64 date = 2;
+}
+
+message GuildRaidBattleScoreInfo {
+  int32 default_score = 1;
+  int32 turn_bonus_score = 2;
+  int32 support_bonus_score = 3;
+  int64 guild_total_score = 4;
+}
+
+message GuildRaidPlayDBInfo {
+  int64 boss_score = 1;
+  int32 total_score = 2;
+  double top_percent = 3;
+  bool is_play_raid_today = 4;
+  .Proto.Net.Define_BattleModeType battle_mode = 5;
+  int32 rank = 6;
+}
+
+message GuildRaidSeasonRewardRequest {
+  int32 seq = 1;
+}
+
+message GuildRaidSeasonRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  bool is_received_reward = 2;
+}
+
+message HuntDispatchDBInfo {
+  int32 hunt_dispatch_group_id = 1;
+  int32 hunt_dispatch_id = 2;
+  int32 count = 3;
+  int64 start_time = 4;
+  int64 end_time = 5;
+  int32 decrease_free_ap_count = 6;
+  int32 decrease_cash_ap_count = 7;
+}
+
+message HuntDispatchInfoRequest {
+  int32 seq = 1;
+}
+
+message HuntDispatchInfoResponse {
+  repeated .Proto.Net.HuntDispatchDBInfo hunt_dispatch_info = 1;
+  int32 hunting_ground_min_pack_id = 2;
+}
+
+message HuntDispatchRequest {
+  int32 seq = 1;
+  int32 hunt_dispatch_group_id = 2;
+  int32 hunt_dispatch_id = 3;
+  int32 count = 4;
+}
+
+message HuntDispatchResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message HuntingGroundDBInfo {
+  bool is_auto = 1;
+  int32 current_id = 2;
+  int32 highest_id = 3;
+  repeated .Proto.Net.MonsterDBInfo monster_info = 4;
+  int32 pack_id = 5;
+}
+
+message HuntingGroundInfoListRequest {
+  int32 seq = 1;
+  repeated int32 pack_id = 2;
+}
+
+message HuntingGroundInfoListResponse {
+  repeated .Proto.Net.HuntingGroundDBInfo hunting_ground_info = 1;
+}
+
+message HuntingGroundInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message HuntingGroundInfoResponse {
+  .Proto.Net.HuntingGroundDBInfo hunting_ground_info = 1;
+}
+
+message IdCardInfo {
+  .Proto.Net.IdCardItemInfo background = 1;
+  .Proto.Net.IdCardItemInfo sub_background = 2;
+  .Proto.Net.IdCardItemInfo background_effect = 3;
+  repeated .Proto.Net.IdCardItemInfo stickers = 4;
+  .Proto.Net.IdCardItemInfo my_info = 5;
+  int32 rotate = 6;
+}
+
+message IdCardItemInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 x = 3;
+  int32 y = 4;
+  float rotate = 5;
+  float scale = 6;
+  int32 layer = 7;
+  string color = 8;
+}
+
+message IdCardPresetInfo {
+  int32 id = 1;
+  .Proto.Net.IdCardInfo id_card_info = 2;
+}
+
+message IdCardPresetInfoRequest {
+  int32 seq = 1;
+}
+
+message IdCardPresetInfoResponse {
+  repeated .Proto.Net.IdCardPresetInfo preset_info = 1;
+}
+
+message ItemAutoExchangeInfo {
+  int32 original_item_type = 1;
+  int32 original_item_id = 2;
+  int32 original_item_count = 3;
+  int32 exchange_item_type = 4;
+  int32 exchange_item_id = 5;
+  int32 exchange_item_count = 6;
+  int32 sort_id = 7;
+}
+
+message ItemAutoUpgradeInfo {
+  int64 inven_index = 1;
+  int32 item_type = 2;
+  int32 item_id = 3;
+  int32 before_level = 4;
+  int32 after_level = 5;
+  int32 sort_id = 6;
+}
+
+message ItemDBInfo {
+  // Client field: inven_index; wire number retained.
+  int64 item_unique_id = 1;
+  // Client field: id; wire number retained.
+  int32 item_id = 2;
+  int32 type = 3;
+  // Client field: count; wire number retained.
+  int32 item_count = 4;
+  int32 keep_flag = 5;
+  int64 time_value = 6;
+  .Proto.Net.PictorialBookDBInfo pictorialbook_info = 7;
+  int64 expiry_time = 8;
+  int32 sort_id = 9;
+  int32 use_count = 10;
+}
+
+message ItemInfoRequest {
+  int32 seq = 1;
+}
+
+message ItemInfoResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+}
+
+message ItemLockInfo {
+  int64 inven_index = 1;
+  int32 keep_flag = 2;
+}
+
+message ItemLockRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.ItemLockInfo item_lock_info = 2;
+}
+
+message ItemLockResponse {
+}
+
+message ItemMaterialInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 type = 3;
+  int32 count = 4;
+}
+
+message JoinUserResponse {
+  .Proto.Net.UserDBInfo user_info = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message LifeCharLevelDBInfo {
+  int32 logging_level = 1;
+  int32 logging_exp = 2;
+  int32 mining_level = 3;
+  int32 mining_exp = 4;
+  int32 farming_level = 5;
+  int32 farming_exp = 6;
+}
+
+message LifeCitizenDBInfo {
+  int32 citizen_index = 1;
+  int32 citizen_slot_id = 2;
+  .Proto.Net.AvatarUseDBInfo avatar_info = 3;
+}
+
+message LifeHelperDBInfo {
+  int32 helper_index = 1;
+  int32 helper_id = 2;
+  int32 helper_slot_id = 3;
+  string helper_name = 4;
+  .Proto.Net.AvatarUseDBInfo avatar_info = 5;
+  int32 work_type = 6;
+  int32 work_id = 7;
+  int64 assign_date = 8;
+}
+
+message LifeHelperRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message LifeHelperRewardInfoResponse {
+  int64 assign_time = 1;
+  .Proto.Net.RewardDBInfoBundle reward_bundle = 2;
+}
+
+message LifeUserDBInfo {
+  int32 life_coin = 1;
+  int32 life_world_id = 2;
+  .Proto.Net.LifeCharLevelDBInfo life_char_level_info = 3;
+  repeated int32 chunk_id = 4;
+}
+
+message LifeUserInfoRequest {
+  int32 seq = 1;
+}
+
+message LifeUserInfoResponse {
+  .Proto.Net.LifeUserDBInfo life_user_info = 2;
+  repeated .Proto.Net.LifeCitizenDBInfo life_citizen_list = 3;
+  repeated .Proto.Net.LifeHelperDBInfo helper_info = 4;
+}
+
+message LoginEventInfo {
+  int32 login_event_id = 1;
+  int64 next_login_time = 2;
+}
+
+message LoginEventRequest {
+  int32 seq = 1;
+}
+
+message LoginEventResponse {
+  repeated .Proto.Net.LoginEventInfo login_event_info = 1;
+}
+
+message LoginPassPackageInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 is_reward = 3;
+}
+
+message LoginUserRequest {
+  int32 seq = 1;
+  string access_token = 2;
+  int32 market_type = 3;
+  string version = 4;
+  string user_os = 5;
+  .Proto.Net.EnvInfo env_info = 6;
+  .Proto.Net.Define_LanguageType language_type = 7;
+  int32 resource_download_type = 8;
+  .Proto.Net.Define_LanguageType language_sound_type = 9;
+  int32 screen_fix_type = 10;
+  .Proto.Net.Define_BundleOptionType bundle_option_type = 11;
+  string country_code = 12;
+}
+
+message LoginUserResponse {
+  .Proto.Net.UserDBInfo user_info = 1;
+  float accumulated_payment_amount = 2;
+  int32 date_of_birth = 3;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 4;
+  repeated .Proto.Net.RewardDBInfo repayment_currency = 5;
+  .Proto.Net.GuildMemberDBInfo user_guild_info = 6;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 7;
+  bool has_available_supporter_reward = 8;
+  repeated .Proto.Net.PurchaseReservedDBInfo purchase_reserved_info = 9;
+  int32 auto_translate_flag = 10;
+  int32 global_chat_flag = 11;
+  int32 visual_flag = 12;
+  bool needs_age_verification = 13;
+}
+
+message MailDBInfo {
+  int64 inven_index = 1;
+  int32 type = 2;
+  int32 mail_id = 3;
+  string sender_text = 4;
+  string title_text = 5;
+  string message_text = 6;
+  int64 reward_expire_time = 7;
+  repeated int32 item_type = 8;
+  repeated int32 item_id = 9;
+  repeated int32 item_count = 10;
+  bool is_open = 11;
+  int64 open_time = 12;
+  int64 create_time = 13;
+  int64 history_delete_time = 14;
+  bool is_cash = 15;
+}
+
+message MailHistoryInfoRequest {
+  int32 seq = 1;
+  int64 start_inven_index = 2;
+  int32 select_count = 3;
+}
+
+message MailHistoryInfoResponse {
+  repeated .Proto.Net.MailDBInfo mail_info = 1;
+  int32 total_count = 2;
+}
+
+message MailInfoRequest {
+  int32 seq = 1;
+  int64 start_inven_index = 2;
+  int32 select_count = 3;
+}
+
+message MailInfoResponse {
+  repeated .Proto.Net.MailDBInfo mail_info = 1;
+  int32 total_count = 2;
+  int64 max_inven_index = 3;
+}
+
+message MailOpenRequest {
+  int32 seq = 1;
+  repeated int64 inven_index = 2;
+}
+
+message MailOpenResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 first_auto_revive_set_char_inven_index = 2;
+}
+
+message MaintenanceInfo {
+  int32 market_type = 1;
+  string version = 2;
+  string bundle_version = 3;
+  bool is_bundle_update = 4;
+  int32 maintenance_type = 5;
+  string date = 6;
+  string region_list = 7;
+  sint32 use_dsa = 8;
+  string maintenance_url = 9;
+  sint32 use_maintenance_url = 10;
+  string download_url = 11;
+  string notice = 12;
+  string bundle_version_sd = 13;
+  bool is_store_review_mode = 14;
+}
+
+message MaintenanceInfoRequest {
+  int32 seq = 1;
+  sint32 market_type = 2;
+  string version = 3;
+  string bundle_version = 4;
+  string access_token = 5;
+  int32 language_type = 6;
+}
+
+message MaintenanceInfoResponse {
+  .Proto.Net.MaintenanceInfo market_info = 1;
+  string server_connect_info = 2;
+  int32 connect_type = 3;
+  int32 user_type = 4;
+}
+
+message MapActiveInfo {
+  int32 map_id = 1;
+  repeated string active_info = 2;
+}
+
+message MasterTitleInfoRequest {
+  int32 seq = 1;
+}
+
+message MasterTitleInfoResponse {
+  string name = 1;
+  int32 month = 2;
+  int32 day = 3;
+}
+
+message MiniEventHubDBInfo {
+  int32 uid = 1;
+  int32 hub_id = 2;
+  int64 start_time = 3;
+  int64 play_end_time = 4;
+  int64 end_time = 5;
+  repeated .Proto.Net.MiniEventHubSlotDBInfo slot_info = 6;
+}
+
+message MiniEventHubInfoRequest {
+  int32 seq = 1;
+}
+
+message MiniEventHubInfoResponse {
+  repeated .Proto.Net.MiniEventHubDBInfo mini_event_hub_info = 1;
+}
+
+message MiniEventHubSlotDBInfo {
+  int32 id = 1;
+  int32 hub_content_type = 2;
+  int32 hub_content_id = 3;
+  int32 event_uid = 4;
+  int64 start_time = 5;
+  int64 end_time = 6;
+}
+
+message MiniGameBingoDBInfo {
+  int32 event_schedule_id = 1;
+  int32 clear_count = 2;
+  repeated int32 bingo_board = 3;
+  repeated int32 open_bingo_board_index = 4;
+}
+
+message MiniGameBingoInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_schedule_id = 2;
+}
+
+message MiniGameBingoInfoResponse {
+  repeated .Proto.Net.MiniGameBingoDBInfo mini_game_bingo_info = 1;
+}
+
+message MiniGameBingoLineInfo {
+  .Proto.Net.Define_MiniGameBingoLineType line_type = 1;
+  int32 line_index = 2;
+}
+
+message MiniGameBingoPlayRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  repeated .Proto.Net.ItemDBInfo consume_item = 3;
+  int32 play_count = 4;
+}
+
+message MiniGameBingoPlayResponse {
+  .Proto.Net.MiniGameBingoDBInfo before_mini_game_bingo_info = 1;
+  .Proto.Net.MiniGameBingoDBInfo mini_game_bingo_info = 2;
+  repeated int32 open_bingo_index = 3;
+  repeated .Proto.Net.MiniGameBingoLineInfo open_line_info = 4;
+  .Proto.Net.RewardDBInfoBundle space_reward = 5;
+  .Proto.Net.RewardDBInfoBundle line_reward = 6;
+  .Proto.Net.RewardDBInfoBundle complete_reward = 7;
+}
+
+message MiniGameDefenseInfoRequest {
+  int32 seq = 1;
+}
+
+message MiniGameDefenseInfoResponse {
+  int32 event_schedule_id = 1;
+  repeated int32 reward_info = 2;
+}
+
+message MiniGameHubDBInfo {
+  int32 slot = 1;
+  int32 event_uid = 2;
+  int32 progress_type = 3;
+}
+
+message MiniGameHubInfoRequest {
+  int32 seq = 1;
+}
+
+message MiniGameHubInfoResponse {
+  repeated .Proto.Net.MiniGameHubDBInfo mini_game_hub_info = 1;
+}
+
+message MiniGameRouletteDBInfo {
+  int32 event_schedule_id = 1;
+  int32 free_ap_count = 2;
+  int64 reset_time = 3;
+  bool is_reward_special_item = 4;
+  int32 try_count = 5;
+}
+
+message MiniGameRouletteDrawRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  .Proto.Net.Define_MiniGameRouletteDrawType draw_type = 3;
+  int32 draw_count = 4;
+  repeated .Proto.Net.ItemDBInfo consume_item = 5;
+}
+
+message MiniGameRouletteDrawResponse {
+  .Proto.Net.MiniGameRouletteDBInfo roulette_info = 1;
+  .Proto.Net.RewardDBInfoBundle roulette_reward = 2;
+  .Proto.Net.RewardDBInfoBundle roulette_accumulated_reward = 3;
+  repeated .Proto.Net.MiniGameRouletteRewardInfo roulette_reward_info = 4;
+}
+
+message MiniGameRouletteInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_schedule_id = 2;
+}
+
+message MiniGameRouletteInfoResponse {
+  repeated .Proto.Net.MiniGameRouletteDBInfo roulette_info = 1;
+}
+
+message MiniGameRouletteRewardInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message MiniGameSichuanActiveInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  bool is_active = 3;
+}
+
+message MiniGameSichuanBlockInfo {
+  int32 id = 1;
+  int32 count = 2;
+}
+
+message MiniGameSichuanDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  repeated int32 challenge_index = 3;
+}
+
+message MiniGameSichuanEndRequest {
+  int32 seq = 1;
+  bool is_force_end = 2;
+  int32 game_id = 3;
+  int32 score = 4;
+  repeated .Proto.Net.MiniGameSichuanTurnInfo turn_info = 5;
+  bool is_block = 6;
+}
+
+message MiniGameSichuanEndResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 world_best_record_owner_index = 2;
+  string world_best_record_user_id = 3;
+  double world_best_record_value = 4;
+  bool is_block = 5;
+}
+
+message MiniGameSichuanInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_schedule_id = 2;
+}
+
+message MiniGameSichuanInfoResponse {
+  repeated .Proto.Net.MiniGameSichuanScheduleInfo info = 1;
+}
+
+message MiniGameSichuanRewardInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message MiniGameSichuanScheduleInfo {
+  int32 event_schedule_id = 1;
+  repeated .Proto.Net.MiniGameSichuanDBInfo info = 2;
+  int64 world_best_record_owner_index = 3;
+  string world_best_record_user_id = 4;
+  double world_best_record_value = 5;
+  double best_record_value = 6;
+  repeated .Proto.Net.MiniGameSichuanRewardInfo reward_info = 7;
+  repeated .Proto.Net.MiniGameSichuanActiveInfo active_info = 8;
+  bool is_block = 9;
+}
+
+message MiniGameSichuanStartRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  int32 group_id = 3;
+  int32 id = 4;
+  repeated .Proto.Net.MiniGameSichuanBlockInfo block_info = 5;
+}
+
+message MiniGameSichuanStartResponse {
+}
+
+message MiniGameSichuanTurnInfo {
+  int32 turn = 1;
+  repeated int32 id = 2;
+  string magic_value = 3;
+}
+
+message MiniGameSichuanUserRecordDBInfo {
+  double score = 1;
+  double top_percent = 2;
+}
+
+message MiniGameSichuanUserRecordInfoRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+}
+
+message MiniGameSichuanUserRecordInfoResponse {
+  .Proto.Net.MiniGameSichuanUserRecordDBInfo record_info = 1;
+}
+
+message MiniPuzzleAllOpenRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  repeated .Proto.Net.ItemDBInfo consume_item = 3;
+}
+
+message MiniPuzzleAllOpenResponse {
+  .Proto.Net.MiniPuzzleDBInfo before_puzzle_info = 1;
+  .Proto.Net.MiniPuzzleDBInfo mini_puzzle_info = 2;
+  repeated .Proto.Net.MiniPuzzleWordReward mini_puzzle_word_reward = 3;
+  .Proto.Net.RewardDBInfoBundle open_reward = 4;
+  .Proto.Net.RewardDBInfoBundle word_complete_reward = 5;
+}
+
+message MiniPuzzleDBInfo {
+  int32 event_schedule_id = 1;
+  int32 clear_count = 2;
+  repeated int32 puzzle = 3;
+  repeated int32 puzzle_open = 4;
+}
+
+message MiniPuzzleInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_schedule_id = 2;
+}
+
+message MiniPuzzleInfoResponse {
+  repeated .Proto.Net.MiniPuzzleDBInfo mini_puzzle_info = 1;
+}
+
+message MiniPuzzleOpenRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  int32 puzzle_reward_id = 3;
+  repeated .Proto.Net.ItemDBInfo consume_item = 4;
+}
+
+message MiniPuzzleOpenResponse {
+  .Proto.Net.MiniPuzzleDBInfo before_puzzle_info = 1;
+  .Proto.Net.MiniPuzzleDBInfo mini_puzzle_info = 2;
+  .Proto.Net.MiniPuzzleWordReward mini_puzzle_word_reward = 3;
+  .Proto.Net.RewardDBInfoBundle open_reward = 4;
+  .Proto.Net.RewardDBInfoBundle word_complete_reward = 5;
+}
+
+message MiniPuzzleRenewRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+}
+
+message MiniPuzzleRenewResponse {
+  .Proto.Net.MiniPuzzleDBInfo before_puzzle_info = 1;
+  .Proto.Net.MiniPuzzleDBInfo mini_puzzle_info = 2;
+}
+
+message MiniPuzzleWordReward {
+  int32 puzzle_reward_id = 1;
+  int32 puzzle_index_id = 2;
+}
+
+message MissionClearRequest {
+  int32 seq = 1;
+  bool is_all = 2;
+  int32 group_type = 3;
+  int32 group_id = 4;
+  int32 id = 5;
+  int64 event_id = 6;
+}
+
+message MissionClearResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 first_auto_revive_set_char_inven_index = 2;
+}
+
+message MissionDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 group_type = 3;
+  int32 value = 4;
+  bool is_complete = 5;
+}
+
+message MissionInfoRequest {
+  int32 seq = 1;
+}
+
+message MissionInfoResponse {
+  repeated .Proto.Net.MissionDBInfo mission_info = 1;
+  repeated .Proto.Net.MissionSectionRewardDBInfo mission_section_reward_info = 2;
+  int64 daily_mission_reset_time = 3;
+  int64 weekly_mission_reset_time = 4;
+}
+
+message MissionSectionRewardDBInfo {
+  int32 group_type = 1;
+  int32 id = 2;
+}
+
+message MissionSectionRewardRequest {
+  int32 seq = 1;
+  int32 group_type = 2;
+  bool is_all = 3;
+  int32 id = 4;
+}
+
+message MissionSectionRewardResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  repeated .Proto.Net.CharDBInfo reward_char_info = 2;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 3;
+  repeated .Proto.Net.EquipDBInfo equip_info = 4;
+}
+
+message MissionUpdateInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 value = 3;
+  int64 event_id = 4;
+}
+
+message MissionUpdateInfoMap {
+  map<int32, int32> mission_info = 1;
+}
+
+message MissionUpdateRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.MissionUpdateInfo update_info = 2;
+}
+
+message MissionUpdateResponse {
+}
+
+message MonsterDBInfo {
+  int32 monster_id = 1;
+  int32 battle_deck = 2;
+  int64 respawn_time = 3;
+  int64 life_end_time = 4;
+  int32 group_id = 5;
+  bool active_flag = 6;
+}
+
+message MonsterHuntChangeTeamRequest {
+  int32 seq = 1;
+  .Proto.Net.MonsterHuntDeckDBInfo monster_hunt_deck_info = 2;
+  bool is_change_manual = 3;
+  int32 battle_mode = 4;
+}
+
+message MonsterHuntChangeTeamResponse {
+}
+
+message MonsterHuntDeckDBInfo {
+  int32 team = 1;
+  repeated .Proto.Net.DeckDBInfo deck_info = 2;
+  int32 battle_power = 3;
+}
+
+message MonsterHuntDeckInfoRequest {
+  int32 seq = 1;
+}
+
+message MonsterHuntDeckInfoResponse {
+  repeated .Proto.Net.MonsterHuntDeckDBInfo monster_hunt_deck_info = 1;
+  repeated .Proto.Net.DeckCostumeSettingDBInfo deck_costume_setting_info = 2;
+}
+
+message MonsterHuntPresetInfoRequest {
+  int32 seq = 1;
+}
+
+message MonsterHuntPresetInfoResponse {
+  repeated .Proto.Net.PresetDBInfo preset_info = 1;
+}
+
+message MonsterHuntScheduleHistory {
+  int32 season = 1;
+  int32 monster_hunt_id = 2;
+  bool error_flag = 3;
+  bool hidden = 4;
+}
+
+message MonsterHuntScheduleInfo {
+  .Proto.Net.SeasonInfo seasonInfo = 1;
+  int32 monster_hunt_id = 2;
+  int32 info_open_day = 3;
+  int64 calculate_end_date = 4;
+  bool error_flag = 5;
+  bool independent_flag = 6;
+  int32 rank_reward_group_id = 7;
+  repeated int32 costume_ban_id = 8;
+  repeated int32 burst_ban_id = 9;
+}
+
+message MonsterHuntScheduleInfoRequest {
+  int32 seq = 1;
+}
+
+message MonsterHuntScheduleInfoResponse {
+  repeated .Proto.Net.MonsterHuntScheduleInfo monster_hunt_schedule_info = 1;
+  int32 start_regular_season = 2;
+  repeated .Proto.Net.MonsterHuntScheduleHistory season_history = 3;
+}
+
+message MonsterHuntUserDBInfo {
+  int32 season = 1;
+  int32 monster_hunt_id = 2;
+  int32 level = 3;
+  int64 start_hp = 4;
+  int64 highest_first_turn_damage = 5;
+  int64 highest_hp = 6;
+  int64 highest_hp_date = 7;
+  int64 current_level_highest_damage = 8;
+  int64 daily_highest_damage = 9;
+  bool season_reward = 10;
+  int32 daily_reward_level = 11;
+  int64 daily_reward_date = 12;
+}
+
+message MonsterHuntUserInfoRequest {
+  int32 seq = 1;
+}
+
+message MonsterHuntUserInfoResponse {
+  .Proto.Net.MonsterHuntUserDBInfo monster_hunt_user_info = 1;
+  int32 rank = 2;
+  double rank_top_percent = 3;
+}
+
+message MonsterInfoRequest {
+  int32 seq = 1;
+  repeated int32 group_id = 2;
+}
+
+message MonsterInfoResponse {
+  repeated .Proto.Net.MonsterDBInfo monster_info = 1;
+}
+
+message MyLikeInfoRequest {
+  int32 seq = 1;
+}
+
+message MyLikeInfoResponse {
+  int64 target_owner_index = 1;
+}
+
+message MyRoomDBInfo {
+  int32 id = 1;
+  string name = 2;
+  repeated .Proto.Net.MyRoomItemPositionInfo my_room_position_info = 3;
+  bool is_hidden = 4;
+}
+
+message MyRoomItemInfoRequest {
+  int32 seq = 1;
+}
+
+message MyRoomItemInfoResponse {
+  repeated .Proto.Net.MyRoomTrophyDBInfo trophy_info = 1;
+}
+
+message MyRoomItemPositionInfo {
+  int64 inven_index = 1;
+  int32 object_type = 2;
+  int32 position_type = 3;
+  int32 x = 4;
+  int32 y = 5;
+  int32 rotate = 6;
+  int32 interact = 7;
+  int32 item_animation = 8;
+  bool is_wall_hidden = 9;
+}
+
+message MyRoomLikeRequest {
+  int32 seq = 1;
+  int64 target_owner_index = 2;
+}
+
+message MyRoomLikeResponse {
+  int32 monthly_count = 1;
+  int32 total_count = 2;
+  int64 date = 3;
+}
+
+message MyRoomSearchRecommendRequest {
+  int32 seq = 1;
+  .Proto.Net.Define_MyRoomRecommendType type = 2;
+}
+
+message MyRoomSearchRecommendResponse {
+  repeated .Proto.Net.MyRoomUserInfo room_info = 1;
+}
+
+message MyRoomTrophyDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+  int32 contents_type = 3;
+  int32 season = 4;
+  int32 use_count = 5;
+}
+
+message MyRoomUserInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  int32 portrait_costume_id = 3;
+  int32 primary_my_room_id = 4;
+  repeated .Proto.Net.ItemDBInfo item_info = 5;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 6;
+  repeated .Proto.Net.MyRoomTrophyDBInfo trophy_info = 7;
+  repeated .Proto.Net.MyRoomDBInfo my_room = 8;
+  int32 my_room_like_count = 9;
+  int64 my_room_like_date = 10;
+  int32 portrait_costume_design_id = 11;
+  .Proto.Net.Define_MyRoomShareScopeType allow_scope_type = 12;
+}
+
+message MyRoomUserInfoRequest {
+  int32 seq = 1;
+  int64 target_owner_index = 2;
+  bool all = 3;
+}
+
+message MyRoomUserInfoResponse {
+  .Proto.Net.MyRoomUserInfo room_info = 1;
+  bool sync_use_count = 2;
+}
+
+message NoticeContentsInfo {
+  .Proto.Net.Define_NoticeContentsType type = 1;
+  string value = 2;
+}
+
+message NoticeDBInfo {
+  int32 id = 1;
+  .Proto.Net.Define_NoticeType notice_type = 2;
+  string title = 3;
+  string thumbnail = 4;
+  int64 start_time = 5;
+  int64 end_time = 6;
+  string web_url = 7;
+  repeated .Proto.Net.NoticeContentsInfo notice_contents_info = 8;
+  int32 promotion_banner_id = 9;
+  bool is_pin = 10;
+  int32 sort = 11;
+  int32 sub_type = 12;
+  bool is_invert = 13;
+}
+
+message NoticeInfoRequest {
+  int32 seq = 1;
+  int32 notice_last_seq = 2;
+}
+
+message NoticeInfoResponse {
+  repeated .Proto.Net.NoticeDBInfo notice_info = 1;
+}
+
+message Notify {
+  bool is_new_mail = 1;
+  repeated .Proto.Net.AchievementUpdateInfo achievement_update_info = 2;
+  map<int32, .Proto.Net.MissionUpdateInfoMap> mission_update_info = 3;
+  map<int32, .Proto.Net.EventMissionInfoMap> event_mission_update_info = 4;
+  string ll_type = 5;
+  bool is_purchasing_disabled = 6;
+  int64 maintenance_start_date = 7;
+  int32 notice_last_seq = 8;
+  repeated int32 active_login_event = 9;
+  repeated .Proto.Net.ActiveContentsInfo active_contents_info = 10;
+}
+
+message OptimizeBaseInfo {
+  int32 optimize_index = 1;
+  bool optimize_value = 2;
+  string optimize_property = 3;
+}
+
+message PackClearRewardDBInfo {
+  int32 group_id = 1;
+  int32 ticket_id = 2;
+  int32 pack_id = 3;
+  int32 pack_level = 4;
+}
+
+message PackDBInfo {
+  int32 id = 1;
+  int32 clear_quest_count = 2;
+  bool is_pack_complete = 3;
+  int32 quest_level = 4;
+  int32 quest_opt = 5;
+  int32 sub_quest_count = 6;
+  int64 active_time = 7;
+  bool is_buy = 8;
+  bool is_retry = 9;
+}
+
+message PackEventBattleDBInfo {
+  int32 event_uid = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  repeated int32 battle_challenge_index = 4;
+}
+
+message PackEventBattleInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_uid = 2;
+}
+
+message PackEventBattleInfoResponse {
+  repeated .Proto.Net.PackEventBattleDBInfo info = 1;
+}
+
+message PackEventStoryClearRequest {
+  int32 seq = 1;
+  int32 event_uid = 2;
+  int32 group_id = 3;
+  int32 id = 4;
+}
+
+message PackEventStoryClearResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.PackEventStoryDBInfo clear_info = 2;
+}
+
+message PackEventStoryDBInfo {
+  int32 event_uid = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message PackEventStoryInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_uid = 2;
+}
+
+message PackEventStoryInfoResponse {
+  repeated .Proto.Net.PackEventStoryDBInfo info = 1;
+}
+
+message PackInGameInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message PackInGameInfoResponse {
+  repeated .Proto.Net.CharDBInfo char_info = 1;
+  repeated .Proto.Net.QuestDBInfo quest_info = 2;
+  repeated int32 clear_quest_ids = 3;
+  string position = 4;
+  repeated .Proto.Net.TalentNpcDBInfo talent_npc_info = 5;
+  repeated .Proto.Net.MonsterDBInfo monster_info = 6;
+  repeated .Proto.Net.TalentObjectDBInfo talent_object_info = 7;
+  repeated .Proto.Net.FieldBuffDBInfo field_buff_info = 8;
+  repeated .Proto.Net.ReputationDBInfo reputation_info = 9;
+  repeated .Proto.Net.MapActiveInfo map_active_info = 10;
+  repeated int32 research_object_id = 11;
+  .Proto.Net.HuntingGroundDBInfo hunting_ground_info = 12;
+  repeated .Proto.Net.TalentSkillDBInfo talent_skill_info = 13;
+  repeated .Proto.Net.ContentRankStatueDBInfo content_rank_statue_info = 14;
+  repeated int32 statue_reward_obtain_id = 15;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 16;
+  bool has_active_battle = 17;
+}
+
+message PackInfoRequest {
+  int32 seq = 1;
+}
+
+message PackInfoResponse {
+  repeated .Proto.Net.PackDBInfo pack_info = 1;
+  repeated .Proto.Net.QuestLevelDBInfo quest_level_info = 2;
+  repeated .Proto.Net.PackClearRewardDBInfo pack_clear_reward_info = 3;
+  repeated .Proto.Net.EvilCastleClearRewardDBInfo evil_castle_clear_reward_info = 4;
+  int32 square_scene_id = 5;
+  repeated .Proto.Net.QuestDBInfo sub_quest_info = 6;
+  repeated .Proto.Net.QuestRetryDBInfo quest_retry_info = 7;
+}
+
+message PackJamEventRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message PackJamEventResponse {
+  .Proto.Net.ItemDBInfo pack_event_reward = 1;
+}
+
+message PackPreviewInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message PackPreviewInfoResponse {
+  repeated .Proto.Net.QuestDBInfo quest_info = 1;
+  repeated .Proto.Net.QuestTitleDBInfo quest_title_info = 2;
+  bool is_pack_event_reward = 3;
+}
+
+message PassDBInfo {
+  int32 id = 1;
+  int32 exp = 2;
+  bool active_premium_1 = 3;
+}
+
+message PassInfoRequest {
+  int32 seq = 1;
+}
+
+message PassInfoResponse {
+  repeated .Proto.Net.PassDBInfo pass_info = 1;
+  repeated .Proto.Net.PassRewardDBInfo pass_reward_info = 2;
+}
+
+message PassRewardDBInfo {
+  int32 pass_id = 1;
+  int32 id = 2;
+  bool basic = 3;
+  bool premium_1 = 4;
+}
+
+message PassRewardRequest {
+  int32 seq = 1;
+  bool is_all = 2;
+  int32 pass_id = 3;
+  int32 id = 4;
+  .Proto.Net.Define_PassRewardType reward_type = 5;
+}
+
+message PassRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int32 newbie_pass_step = 2;
+  int64 first_auto_revive_set_char_inven_index = 3;
+}
+
+message PersonalDBInfo {
+  int32 id = 1;
+  string title = 2;
+  string url = 3;
+  int64 start_date = 4;
+  int64 end_date = 5;
+}
+
+message PersonalInfoRequest {
+  int32 seq = 1;
+}
+
+message PersonalInfoResponse {
+  repeated .Proto.Net.PersonalDBInfo personal_info = 1;
+}
+
+message PictorialBookDBInfo {
+  int32 id = 1;
+  int32 group_id = 2;
+}
+
+message PictorialBookInfoRequest {
+  int32 seq = 1;
+  int32 id = 2;
+}
+
+message PictorialBookInfoResponse {
+  repeated .Proto.Net.PictorialBookDBInfo pictorialbook_info = 1;
+}
+
+message PictorialBuffStatDBInfo {
+  .Proto.Net.Define_CharStatOption stat_type = 1;
+  double stat_value = 2;
+  .Proto.Net.Define_BuffCategory buff_category = 3;
+}
+
+message PlatformLoginResponse {
+  // Client field: user_info; wire number retained.
+  .Proto.Net.UserDBInfo user_db_info = 1;
+  .Proto.Net.GuildMemberDBInfo user_guild_info = 2;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 3;
+}
+
+message PopularCostumeCountDBInfo {
+  int32 id = 1;
+  int64 count_type_0 = 2;
+  int64 count_type_1 = 3;
+  int64 count_type_2 = 4;
+  int32 rank = 5;
+  int32 cost = 6;
+}
+
+message PopularCostumeInfoRequest {
+  int32 seq = 1;
+  int32 content_type = 2;
+  int32 deck_type = 3;
+  int32 reserved_order = 4;
+  int32 rank_group_id = 5;
+  int32 stage_id = 6;
+}
+
+message PopularCostumeInfoResponse {
+  repeated .Proto.Net.PopularCostumeCountDBInfo info = 1;
+  .Proto.Net.PopularCostumeTotalBattleCountDBInfo battle_count_info = 2;
+}
+
+message PopularCostumeTotalBattleCountDBInfo {
+  int64 count_type_0 = 2;
+  int64 count_type_1 = 3;
+  int64 count_type_2 = 4;
+}
+
+message PresetDBInfo {
+  string preset_name = 1;
+  int32 preset_resource_id = 2;
+  int32 preset_resource_color = 3;
+  int32 slot = 4;
+  repeated .Proto.Net.PresetDeckDBInfo deck_info = 5;
+  repeated .Proto.Net.PresetDeckBlessDBInfo bless_info = 6;
+}
+
+message PresetDeckBlessDBInfo {
+  int32 deck_type = 1;
+  repeated int32 id = 2;
+}
+
+message PresetDeckDBInfo {
+  .Proto.Net.DeckDBInfo deck_base_info = 1;
+  int64 costume_inven_index = 2;
+  repeated .Proto.Net.PresetDeckEquipDBInfo equip_info = 3;
+  int32 team = 4;
+}
+
+message PresetDeckEquipDBInfo {
+  int32 equip_type = 1;
+  int64 equip_inven_index = 2;
+}
+
+message PresetInfoRequest {
+  int32 seq = 1;
+}
+
+message PresetInfoResponse {
+  repeated .Proto.Net.PresetDBInfo preset_info = 1;
+}
+
+message PresetUseEquipInfo {
+  int64 char_inven_index = 1;
+  repeated int64 equip_inven_index = 2;
+}
+
+message PresetUseRequest {
+  int32 seq = 1;
+  int32 slot = 2;
+  int32 deck_power = 3;
+}
+
+message PresetUseResponse {
+  repeated .Proto.Net.DeckDBInfo deck_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.PresetUseEquipInfo char_equip_info = 3;
+}
+
+message PrestigeSkinDBInfo {
+  int32 costume_id = 1;
+  int32 costume_design_id = 2;
+  bool is_set = 3;
+  int64 time_value = 4;
+}
+
+message PrestigeSkinInfoRequest {
+  int32 seq = 1;
+}
+
+message PrestigeSkinInfoResponse {
+  repeated .Proto.Net.PrestigeSkinDBInfo prestige_skin_info = 1;
+}
+
+message PriceInfo {
+  string price_currency_code = 1;
+  float price = 2;
+}
+
+message PrioritySkillRecordInfo {
+  int32 char_id = 1;
+  int32 costume_id = 2;
+  int32 costume_burst_level = 3;
+}
+
+message PrioritySkillsRecordInfo {
+  repeated .Proto.Net.PrioritySkillRecordInfo priority_skill = 1;
+}
+
+message ProductBuyInfo {
+  int32 product_id = 1;
+  int32 sale_group = 2;
+  int32 buy_count = 3;
+}
+
+message PurchaseCountDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 sale_group = 3;
+  int32 count = 4;
+}
+
+message PurchaseReservedDBInfo {
+  int32 product_group_id = 1;
+  int32 product_id = 2;
+  int32 product_sale_group = 3;
+  string pay_id = 4;
+  int32 market_type = 5;
+  string store_product_id = 6;
+}
+
+message PvpBattleDeckInfoRequest {
+  int32 seq = 1;
+}
+
+message PvpBattleDeckInfoResponse {
+  repeated .Proto.Net.PvpBattleUserDeckInfo attack_deck_info = 1;
+  repeated .Proto.Net.ContentsCharItemInfo attack_deck_item_info = 2;
+  repeated .Proto.Net.PvpBattleUserDeckInfo defense_deck_info = 3;
+  repeated .Proto.Net.ContentsCharItemInfo defense_deck_item_info = 4;
+}
+
+message PvpBattleEndRequest {
+  int32 seq = 1;
+  int32 battle_result = 2;
+  repeated int64 end_inven_index = 3;
+}
+
+message PvpBattleEndResponse {
+  int32 battle_result = 1;
+  repeated .Proto.Net.ItemDBInfo item_info = 2;
+  repeated .Proto.Net.CharPartnerDBInfo char_partner_info = 3;
+  int32 change_vp = 4;
+  int32 continue_win_vp = 5;
+  .Proto.Net.BattleStatisticsDBInfo battle_statistics_info = 6;
+  repeated int32 once_reward_info = 7;
+}
+
+message PvpBattleHistoryInfo {
+  int64 battle_index = 1;
+  int32 battle_result = 2;
+  int64 enemy_owner_index = 3;
+  string enemy_user_id = 4;
+  int32 enemy_vp = 5;
+  int32 enemy_rank = 6;
+  repeated int64 enemy_costume_id = 7;
+  repeated int64 enemy_costume_design_id = 8;
+  int32 change_vp = 9;
+  int32 continue_win_vp = 10;
+  int64 time_value = 11;
+  bool is_no_game = 12;
+}
+
+message PvpBattleHistoryRequest {
+  int32 seq = 1;
+}
+
+message PvpBattleHistoryResponse {
+  repeated .Proto.Net.PvpBattleHistoryInfo attack_history_info = 1;
+  repeated .Proto.Net.PvpBattleHistoryInfo defense_history_info = 2;
+  int32 season_win_count = 3;
+  int32 season_lose_count = 4;
+  int32 season_attack_win_count = 5;
+  int32 season_attack_lose_count = 6;
+  int32 season_defense_win_count = 7;
+  int32 season_defense_lose_count = 8;
+  int32 prev_season_attack_win_count = 9;
+  int32 prev_season_attack_lose_count = 10;
+  int32 prev_season_defense_win_count = 11;
+  int32 prev_season_defense_lose_count = 12;
+  int32 deck_season_attack_win_count = 13;
+  int32 deck_season_attack_lose_count = 14;
+  int32 deck_season_defense_win_count = 15;
+  int32 deck_season_defense_lose_count = 16;
+  int64 deck_season_attack_reset_date = 17;
+  int64 deck_season_defense_reset_date = 18;
+}
+
+message PvpBattleMatchingRequest {
+  int32 seq = 1;
+  int32 boost_pvp_ticket = 2;
+}
+
+message PvpBattleMatchingResponse {
+  int32 user_vp = 1;
+  int32 user_rank = 2;
+  repeated .Proto.Net.PictorialBuffStatDBInfo user_buff_stat_info = 3;
+  int64 enemy_owner_index = 4;
+  string enemy_user_id = 5;
+  int32 enemy_exp = 6;
+  int32 enemy_vp = 7;
+  int32 enemy_rank = 8;
+  .Proto.Net.GuildBaseDBInfo enemy_guild_base_info = 9;
+  int32 enemy_portrait_costume_id = 10;
+  int32 enemy_portrait_costume_design_id = 11;
+  repeated .Proto.Net.PvpBattleUserDeckInfo enemy_deck_info = 12;
+  repeated .Proto.Net.CharDBInfo enemy_char_info = 13;
+  repeated .Proto.Net.CostumeDBInfo enemy_costume_info = 14;
+  repeated .Proto.Net.EquipDBInfo enemy_equip_info = 15;
+  int32 battle_random_seed = 16;
+  .Proto.Net.EventScheduleDBInfo event_schedule_info = 17;
+  repeated .Proto.Net.PictorialBuffStatDBInfo enemy_buff_stat_info = 18;
+  repeated .Proto.Net.CharAwakeDBInfo enemy_awake_info = 19;
+}
+
+message PvpBattleOnceRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message PvpBattleOnceRewardInfoResponse {
+  repeated int32 once_reward_info = 1;
+}
+
+message PvpBattleUserBaseInfo {
+  int32 vp = 1;
+  int32 rank = 2;
+  int32 win_count = 3;
+  int32 lose_count = 4;
+}
+
+message PvpBattleUserDeckCostumeSeq {
+  int64 costume_inven_index = 1;
+  int32 burst_level = 2;
+}
+
+message PvpBattleUserDeckInfo {
+  int64 char_inven_index = 1;
+  int32 position = 2;
+  int32 sequence = 3;
+  int64 costume_inven_index = 4;
+  repeated .Proto.Net.PvpBattleUserDeckCostumeSeq costume_seq = 5;
+  repeated .Proto.Net.BattlePrioritySkillInfo priority_skill = 6;
+}
+
+message PvpBattleUserInfoRequest {
+  int32 seq = 1;
+}
+
+message PvpBattleUserInfoResponse {
+  .Proto.Net.PvpBattleUserBaseInfo base_info = 1;
+  bool is_season_reward = 2;
+  int32 pvp_table_change_season = 3;
+  .Proto.Net.Define_BattleEngineType engine_type = 4;
+}
+
+message QuestAcceptRequest {
+  int32 seq = 1;
+  int32 quest_id = 2;
+  int32 pack_id = 3;
+  int32 quest_level = 4;
+  int32 quest_opt = 5;
+  bool is_retry = 6;
+  bool is_battle_skip = 7;
+}
+
+message QuestAcceptResponse {
+  .Proto.Net.QuestDBInfo quest_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.DeckDBInfo deck_info = 3;
+  repeated .Proto.Net.ItemDBInfo give_quest_item = 4;
+  .Proto.Net.QuestRetryDBInfo quest_retry_info = 5;
+}
+
+message QuestClearRequest {
+  int32 seq = 1;
+  int32 quest_id = 2;
+  int32 pack_id = 3;
+  int32 quest_opt = 4;
+  bool is_quick_play = 5;
+}
+
+message QuestClearResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  .Proto.Net.QuestDBInfo quest_info = 2;
+  int32 clear_quest_id = 3;
+  repeated .Proto.Net.DeckDBInfo deck_info = 4;
+  repeated .Proto.Net.CharDBInfo char_info = 5;
+  repeated .Proto.Net.ItemDBInfo give_quest_item = 6;
+  repeated .Proto.Net.ItemDBInfo remove_quest_item = 7;
+  repeated .Proto.Net.ReputationDBInfo reputation_info = 8;
+  .Proto.Net.QuestLevelDBInfo quest_level_info = 9;
+  repeated int64 delete_char_inven_index = 10;
+  repeated .Proto.Net.PackDBInfo pack_info = 11;
+  .Proto.Net.RewardDBInfoBundle ending_reward_info_bundle = 12;
+  .Proto.Net.RewardDBInfoBundle immortal_reward_info_bundle = 13;
+  int64 forced_revive_char_inven_index = 14;
+  int64 first_auto_revive_set_char_inven_index = 15;
+  .Proto.Net.QuestRetryDBInfo quest_retry_info = 16;
+}
+
+message QuestDBInfo {
+  int32 id = 1;
+  int32 value = 2;
+  repeated int32 object_id = 3;
+  int32 quest_level = 4;
+  int32 quest_opt = 5;
+  int32 pack_id = 6;
+}
+
+message QuestLevelDBInfo {
+  int32 pack_id = 1;
+  int32 quest_level = 2;
+  int32 clear_quest = 3;
+  int32 quest_opt = 4;
+  bool is_level_complete = 5;
+}
+
+message QuestMaxClearDBInfo {
+  int32 pack_id = 1;
+  int32 max_clear_id = 2;
+}
+
+message QuestMaxClearInfoRequest {
+  int32 seq = 1;
+}
+
+message QuestMaxClearInfoResponse {
+  repeated .Proto.Net.QuestMaxClearDBInfo max_clear_info = 1;
+}
+
+message QuestRetryDBInfo {
+  int32 pack_id = 1;
+  int32 quest_level = 2;
+  int32 quest_id = 3;
+  int32 value = 4;
+  repeated int32 object_id = 5;
+  bool is_battle_skip = 6;
+}
+
+message QuestTitleDBInfo {
+  int32 title_id = 1;
+  int32 max_clear_id = 2;
+}
+
+message QuestUpdateRequest {
+  int32 seq = 1;
+  int32 quest_id = 2;
+  int32 pack_id = 3;
+  repeated int32 quest_value = 4;
+}
+
+message QuestUpdateResponse {
+  int32 update_quest_id = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message QuickBattleRequest {
+  int32 seq = 1;
+  int32 battle_mode = 2;
+  int32 battle_index = 3;
+  int32 stage_magic_group_id = 4;
+  int32 stage_magic_id = 5;
+  int32 battle_count = 6;
+}
+
+message QuickBattleResponse {
+  .Proto.Net.RewardDBInfoBundle reward_bundle = 1;
+}
+
+message RecipeInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message RecipeInfoResponse {
+  int32 seq = 1;
+  repeated int32 recipe_id = 2;
+}
+
+message RecommendDeckUserOptionDBInfo {
+  bool is_save = 1;
+  bool is_only_char_own_display = 2;
+}
+
+message RecordBattleStartCharActionInfo {
+  int32 costume_id = 1;
+  int32 costume_design_id = 2;
+  int32 sequence = 3;
+  int32 grid_index = 4;
+  int32 action_type = 5;
+  int32 team_num = 6;
+  int32 costume_burst_level = 7;
+}
+
+message RecordCharActionInfo {
+  int32 char_id = 1;
+  bool is_summon = 2;
+  int32 spawn_index = 3;
+  int32 use_sequence_slot_index = 4;
+  .Proto.Net.RecordBattleStartCharActionInfo action = 5;
+}
+
+message RecordDeckCharacterInfo {
+  int32 char_id = 1;
+  int64 supporter_owner_index = 2;
+  int32 position = 3;
+  int32 sequence = 4;
+  int32 level = 5;
+  int32 costume_design_id = 6;
+  repeated .Proto.Net.RecordDeckCostumeInfo costume_info = 7;
+}
+
+message RecordDeckCostumeInfo {
+  int32 costume_id = 1;
+  int32 level = 2;
+  int32 burst_level = 3;
+  repeated int32 potential_id = 4;
+  repeated int32 potential_lock_id = 5;
+}
+
+message RecordTeamDeckInfo {
+  int32 team_num = 1;
+  repeated .Proto.Net.RecordDeckCharacterInfo character_info = 2;
+}
+
+message RegularScheduleSeasonInfo {
+  int32 content_id = 1;
+  int32 regular_season = 2;
+}
+
+message RelicDBInfo {
+  int64 inven_index = 1;
+  int32 id = 2;
+}
+
+message ReputationDBInfo {
+  int32 group_id = 1;
+  int32 state = 2;
+  int32 elapsed_seconds = 3;
+}
+
+message ResemaraGachaDBInfo {
+  int64 event_index = 1;
+  .Proto.Net.RewardDBInfoBundle resemara_preview_item_info = 8;
+  bool is_lock = 3;
+}
+
+message RewardDBInfo {
+  // Client field: item_id; wire number retained.
+  int32 reward_id = 1;
+  // Client field: item_type; wire number retained.
+  int32 reward_type = 2;
+  // Client field: item_count; wire number retained.
+  int32 reward_count = 3;
+}
+
+message RewardDBInfoBundle {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+  repeated .Proto.Net.CharDBInfo char_info = 2;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 3;
+  repeated .Proto.Net.EquipDBInfo equip_info = 4;
+  repeated .Proto.Net.MyRoomTrophyDBInfo my_room_trophy_info = 5;
+  repeated .Proto.Net.ItemDBInfo view_item_info = 6;
+  repeated .Proto.Net.ItemDBInfo original_item_info = 7;
+  repeated .Proto.Net.ItemAutoExchangeInfo item_auto_exchange_info = 8;
+  repeated .Proto.Net.ItemAutoUpgradeInfo item_auto_upgrade_info = 9;
+  repeated .Proto.Net.RewardDBInfo repaid_currency = 10;
+  repeated .Proto.Net.FishingFishDBInfo fish_info = 11;
+}
+
+message RoomChatBlockDBInfo {
+  int64 target_owner_index = 1;
+  string target_user_id = 2;
+  int64 block_date = 3;
+}
+
+message RoomChatPenaltyDBInfo {
+  int64 start_time = 1;
+  int64 end_time = 2;
+  int32 report_id = 3;
+}
+
+message RoomChatReportAndBlockInfoRequest {
+  int32 seq = 1;
+}
+
+message RoomChatReportAndBlockInfoResponse {
+  repeated .Proto.Net.RoomChatBlockDBInfo chat_block_info = 1;
+  .Proto.Net.RoomChatReportUserDBInfo report_user_info = 2;
+  .Proto.Net.RoomChatPenaltyDBInfo penalty_info = 3;
+}
+
+message RoomChatReportUserDBInfo {
+  int32 report_count = 1;
+  int64 report_count_reset_time = 2;
+}
+
+message RootSortIdInfo {
+  int32 type = 1;
+  int32 id = 2;
+  int32 sort_id = 3;
+}
+
+message RootSortIdInfoRequest {
+  int32 seq = 1;
+}
+
+message RootSortIdInfoResponse {
+  repeated .Proto.Net.RootSortIdInfo root_sort_info = 1;
+}
+
+message SaveTotalBattlePowerRequest {
+  int32 seq = 1;
+  int32 total_battle_power = 2;
+}
+
+message SaveTotalBattlePowerResponse {
+  int32 highest_total_battle_power = 1;
+}
+
+message SaveUserPositionRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  string pack_position = 3;
+}
+
+message SaveUserPositionResponse {
+}
+
+message ScheduleDBInfo {
+  int32 content_id = 1;
+  .Proto.Net.SeasonInfo current_season = 2;
+  .Proto.Net.SeasonInfo next_season = 3;
+}
+
+message ScheduleInfoRequest {
+  int32 seq = 1;
+}
+
+message ScheduleInfoResponse {
+  int32 schedule_calculate_mile_seconds = 1;
+  repeated .Proto.Net.ScheduleDBInfo schedule_info = 2;
+  repeated .Proto.Net.RegularScheduleSeasonInfo regular_season_info = 3;
+}
+
+message SeasonInfo {
+  int32 season = 1;
+  int64 start_time = 2;
+  int64 end_time = 3;
+  bool error_flag = 4;
+  bool return_flag = 5;
+  int32 rank_reward_group_id = 6;
+}
+
+message SeasonRewardDBInfo {
+  int32 pack_id = 1;
+  int32 season = 2;
+  bool is_reward_received = 3;
+}
+
+message SeasonRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message SeasonRewardInfoResponse {
+  repeated .Proto.Net.SeasonRewardDBInfo reward_info = 1;
+}
+
+message ServerAttackTypeChange {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+}
+
+message ServerAuraBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 attack_range = 5;
+  int32 attack_range_count = 6;
+  int32 burst_level = 7;
+  int32 costume_level = 8;
+}
+
+message ServerBarrierBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 burst_level = 7;
+  int32 costume_level = 8;
+}
+
+message ServerBattleCharStat {
+  double max_health = 1;
+  double current_health = 2;
+  double agility_value = 3;
+  double physical_power_value = 4;
+  double magic_power_value = 5;
+  double physical_defense_value = 6;
+  double magic_defense_value = 7;
+  double critical_chance_value = 8;
+  double critical_damage_rate_value = 9;
+  double element_damage_value = 10;
+  double element_resistance_value = 11;
+}
+
+message ServerBuffList {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 buff_count = 7;
+  int32 costume_id = 8;
+  int32 buff_turn_change_count = 9;
+  int32 burst_level = 10;
+  int32 costume_level = 11;
+  int32 original_costume_id = 12;
+}
+
+message ServerChainBonusBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 5;
+  int32 costume_level = 6;
+}
+
+message ServerChainBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 burst_level = 7;
+  int32 costume_level = 8;
+}
+
+message ServerChainLimit {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 5;
+  int32 costume_level = 6;
+}
+
+message ServerDodge {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int32 success_count = 3;
+  int64 owner_unique_id = 4;
+  int64 creator_unique_id = 5;
+  int32 burst_level = 6;
+  int32 costume_level = 7;
+}
+
+message ServerElementBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 5;
+  int32 costume_level = 6;
+}
+
+message ServerEnergyGuard {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 remain_energy = 3;
+  int64 owner_unique_id = 4;
+  int64 creator_unique_id = 5;
+  int64 max_remain_energy = 6;
+  int32 over_lap_count = 7;
+  int32 current_over_lap_per_turn = 8;
+  int32 burst_level = 9;
+  int32 costume_level = 10;
+}
+
+message ServerEnhancedDamage {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 burst_level = 7;
+  int32 costume_level = 8;
+}
+
+message ServerHitCountReactiveBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 6;
+  int32 costume_level = 7;
+}
+
+message ServerImmune {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 5;
+  int32 costume_level = 6;
+}
+
+message ServerInfoRequest {
+  int32 seq = 1;
+}
+
+message ServerInfoResponse {
+  message ServerInfo {
+    sint32 region = 1;
+    string game_server_info = 2;
+    string cdn_info = 3;
+    sint32 open_flag = 4;
+    string log_server_info = 5;
+    string char_server_info = 6;
+    string coupon_web_info = 7;
+    string game_data_info = 8;
+    string game_data_version = 9;
+  }
+  repeated .Proto.Net.ServerInfoResponse.ServerInfo info_list = 1;
+}
+
+message ServerNowTimeRequest {
+  int32 seq = 1;
+}
+
+message ServerNowTimeResponse {
+  int64 server_time = 1;
+}
+
+message ServerRevival {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 burst_level = 5;
+  int32 costume_level = 6;
+}
+
+message ServerSpReduction {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 apply_start_turn = 5;
+  int32 burst_level = 6;
+  int32 costume_level = 7;
+}
+
+message ServerTransformation {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 costume_id = 5;
+  int32 burst_level = 6;
+  int32 costume_level = 7;
+}
+
+message ServerVulnerableBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 burst_level = 7;
+  int32 costume_level = 8;
+}
+
+message ServerWoundedAddBuff {
+  int32 id = 1;
+  int32 turn_count = 2;
+  int64 owner_unique_id = 3;
+  int64 creator_unique_id = 4;
+  int32 over_lap_count = 5;
+  int32 current_over_lap_per_turn = 6;
+  int32 costume_id = 7;
+  int32 burst_level = 8;
+  int32 costume_level = 9;
+}
+
+message SkyWayDBInfo {
+  bool is_auto = 1;
+  int32 group_id = 2;
+  int32 current_id = 3;
+  int32 max_clear_level = 4;
+}
+
+message SkyWayInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message SkyWayInfoResponse {
+  repeated .Proto.Net.SkyWayDBInfo sky_way_info = 1;
+}
+
+message SkyWayScheduleDBInfo {
+  int32 group_id = 1;
+  repeated int32 day = 2;
+  int32 bonus_rate = 3;
+}
+
+message SkyWayScheduleInfoRequest {
+  int32 seq = 1;
+}
+
+message SkyWayScheduleInfoResponse {
+  repeated .Proto.Net.SkyWayScheduleDBInfo schedule_info = 1;
+}
+
+message SpineInteractionAchievementDBInfo {
+  int32 interaction_group_id = 1;
+  int32 group_id = 2;
+  repeated .Proto.Net.SpineInteractionAchievementPointDBInfo point_info = 3;
+}
+
+message SpineInteractionAchievementInfoRequest {
+  int32 seq = 1;
+}
+
+message SpineInteractionAchievementInfoResponse {
+  repeated .Proto.Net.SpineInteractionAchievementDBInfo spine_interaction_achievement_info = 1;
+}
+
+message SpineInteractionAchievementPointDBInfo {
+  int32 point_id = 1;
+  repeated int32 motion_id = 2;
+}
+
+message SquareRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message SquareRewardInfoResponse {
+  bool is_obtainable_daily_reward = 1;
+}
+
+message SquareRewardRequest {
+  int32 seq = 1;
+}
+
+message SquareRewardResponse {
+  int32 id = 1;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 2;
+}
+
+message StatueDBInfo {
+  int32 id = 1;
+  int32 season = 2;
+  int32 rank = 3;
+  int64 owner_index = 4;
+  string user_id = 5;
+  int32 portrait_costume_id = 6;
+  int32 portrait_costume_design_id = 7;
+}
+
+message StatueGroupDBInfo {
+  int32 id = 1;
+  int32 season = 2;
+  int32 group_rank = 3;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 4;
+  repeated .Proto.Net.StatueDBInfo user_statue_info = 5;
+  bool error_flag = 6;
+}
+
+message StatueHitCount {
+  int32 id = 1;
+  int64 count = 2;
+  int64 personal_count = 3;
+}
+
+message StatueHitInfoRequest {
+  int32 seq = 1;
+}
+
+message StatueHitInfoResponse {
+  repeated .Proto.Net.StatueHitCount id_count = 1;
+}
+
+message StatueObjectRewardRequest {
+  int32 seq = 1;
+  int32 id = 2;
+}
+
+message StatueObjectRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message SubscribeAttendanceInfo {
+  int32 ticket_id = 1;
+  int64 reserved_date = 2;
+  int64 expiry_date = 3;
+}
+
+message SupporterBattleInfoRequest {
+  int32 seq = 1;
+  .Proto.Net.Define_BattleModeType battle_mode = 2;
+}
+
+message SupporterBattleInfoResponse {
+  repeated .Proto.Net.SupporterDeckInfo friend_supporter_info = 1;
+  repeated .Proto.Net.SupporterDeckInfo recommended_supporter_info = 2;
+}
+
+message SupporterDeckInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  int32 title_id = 3;
+  int32 portrait_costume_id = 4;
+  string greeting = 5;
+  bool is_friend = 6;
+  .Proto.Net.GuildBaseDBInfo guild_base_info = 7;
+  int32 portrait_costume_design_id = 8;
+  repeated .Proto.Net.SupporterSlotInfo supporter_slots = 9;
+  int32 usage_count = 10;
+}
+
+message SupporterSlotInfo {
+  int64 owner_index = 1;
+  int32 slot_index = 2;
+  int32 costume_id = 3;
+  int32 power = 4;
+  int32 battle_use_count = 5;
+  string supporter_char_info = 6;
+  int64 date = 7;
+}
+
+message TalentNpcDBInfo {
+  int32 npc_id = 1;
+  int32 group_id = 2;
+  int64 end_time = 3;
+}
+
+message TalentObjectDBInfo {
+  int32 talent_type = 1;
+  int32 object_id = 2;
+}
+
+message TalentSkillDBInfo {
+  int32 group_id = 1;
+  int64 end_time = 2;
+  int64 cool_time = 3;
+  int64 use_count = 4;
+}
+
+message TalentSkillUpgradeRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message TalentSkillUpgradeResponse {
+  repeated .Proto.Net.ItemDBInfo item_info = 1;
+}
+
+message TalentSkillUseRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated int32 object_id = 3;
+  int64 food_index = 4;
+}
+
+message TalentSkillUseResponse {
+  .Proto.Net.TalentSkillDBInfo talent_skill_info = 1;
+  .Proto.Net.TalentNpcDBInfo talent_npc_info = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+  repeated .Proto.Net.EquipDBInfo equip_info = 4;
+  repeated .Proto.Net.CharDBInfo reward_char_info = 5;
+  repeated .Proto.Net.CostumeDBInfo costume_info = 6;
+  repeated .Proto.Net.ReputationDBInfo reputation_info = 7;
+  repeated .Proto.Net.DispatchDBInfo dispatch_info = 8;
+  repeated .Proto.Net.MonsterDBInfo monster_info = 9;
+  int32 add_talent_exp = 10;
+  bool is_success = 11;
+}
+
+message TeamChangeRecordInfo {
+  int32 from_team = 1;
+  int32 to_team = 2;
+}
+
+message TimePauseRequest {
+  int32 seq = 1;
+  int32 action_type = 2;
+}
+
+message TimePauseResponse {
+  int32 add_seconds = 1;
+}
+
+message TodayQuestInfoRequest {
+  int32 seq = 1;
+}
+
+message TodayQuestInfoResponse {
+  repeated .Proto.Net.QuestDBInfo quest_info = 1;
+  repeated int32 clear_quest_ids = 2;
+  int64 today_end_time = 3;
+  repeated int32 today_quest_id = 4;
+}
+
+message TotalWarBattleEndRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.BattleDamageDBInfo score_info = 2;
+}
+
+message TotalWarBattleEndResponse {
+  repeated .Proto.Net.BattleDamageDBInfo score_info = 1;
+  double top_percent = 2;
+}
+
+message TotalWarBattleStartRequest {
+  int32 seq = 1;
+  int32 battle_index = 2;
+  repeated .Proto.Net.BattleCharDBInfo blue_char_info = 3;
+  repeated .Proto.Net.BattleCharDBInfo red_char_info = 4;
+}
+
+message TotalWarBattleStartResponse {
+  int32 battle_random_seed = 1;
+  repeated .Proto.Net.BattleCharDBInfo blue_char_info = 2;
+  repeated .Proto.Net.BattleCharDBInfo red_char_info = 3;
+  repeated .Proto.Net.PictorialBuffStatDBInfo buff_stat_info = 4;
+  .Proto.Net.EventScheduleDBInfo event_schedule_info = 5;
+}
+
+message TotalWarContentsItemRenewRequest {
+  int32 seq = 1;
+}
+
+message TotalWarContentsItemRenewResponse {
+  repeated .Proto.Net.ContentsCharItemInfo deck_item_info = 1;
+}
+
+message TotalWarDeckDBInfo {
+  int32 play_type = 1;
+  int64 inven_index = 2;
+  int64 char_inven_index = 3;
+}
+
+message TotalWarDeckInfoRequest {
+  int32 seq = 1;
+}
+
+message TotalWarDeckInfoResponse {
+  repeated .Proto.Net.TotalWarDeckDBInfo deck_info = 1;
+  repeated .Proto.Net.ContentsCharItemInfo contents_item_info = 2;
+}
+
+message TotalWarDeckPresetDBInfo {
+  int32 slot = 1;
+  string preset_name = 2;
+  int32 resource_id = 3;
+  int32 resource_color = 4;
+  repeated .Proto.Net.TotalWarDeckDBInfo deck_info = 5;
+}
+
+message TotalWarDeckPresetInfoRequest {
+  int32 seq = 1;
+}
+
+message TotalWarDeckPresetInfoResponse {
+  repeated .Proto.Net.TotalWarDeckPresetDBInfo preset_info = 1;
+}
+
+message TotalWarDeckPresetSaveRequest {
+  int32 seq = 1;
+  .Proto.Net.TotalWarDeckPresetDBInfo preset_info = 2;
+}
+
+message TotalWarDeckPresetSaveResponse {
+}
+
+message TotalWarDeckPresetSlotAddRequest {
+  int32 seq = 1;
+  int32 add_count = 2;
+}
+
+message TotalWarDeckPresetSlotAddResponse {
+}
+
+message TotalWarDeckSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.TotalWarDeckDBInfo deck_info = 2;
+  repeated .Proto.Net.ContentsCharItemInfo contents_item_info = 3;
+}
+
+message TotalWarDeckSaveResponse {
+}
+
+message TotalWarEquipInfo {
+  int64 char_inven_index = 1;
+  repeated .Proto.Net.ContentsEquipDBInfo equip_info = 2;
+}
+
+message TotalWarEquipSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.TotalWarEquipInfo total_war_item_info = 2;
+}
+
+message TotalWarEquipSaveResponse {
+}
+
+message TotalWarInfoRequest {
+  int32 seq = 1;
+}
+
+message TotalWarInfoResponse {
+  repeated .Proto.Net.BattleDamageDBInfo score_info = 1;
+  double top_percent = 2;
+  int64 top_ranker_score = 3;
+  .Proto.Net.Define_BattleEngineType engine_type = 4;
+}
+
+message TotalWarPresetDeleteRequest {
+  int32 seq = 1;
+  repeated int32 slot = 2;
+}
+
+message TotalWarPresetDeleteResponse {
+}
+
+message TotalWarPresetInfoChangeRequest {
+  int32 seq = 1;
+  string preset_name = 2;
+  int32 preset_resource_id = 3;
+  int32 preset_resource_color = 4;
+  int32 slot = 5;
+}
+
+message TotalWarPresetInfoChangeResponse {
+}
+
+message TotalWarRewardRequest {
+  int32 seq = 1;
+}
+
+message TotalWarRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message TotalWarRewardStateRequest {
+  int32 seq = 1;
+}
+
+message TotalWarRewardStateResponse {
+  bool is_obtainable_daily_reward = 1;
+}
+
+message TutorialInfoRequest {
+  int32 seq = 1;
+}
+
+message TutorialInfoResponse {
+  repeated int32 tutorial_clear_id = 1;
+}
+
+message UserBaseDBInfo {
+  int64 owner_index = 1;
+  int32 portrait_costume_id = 2;
+  int32 portrait_costume_design_id = 3;
+  string user_id = 4;
+  int32 title_id = 5;
+  int64 date = 6;
+}
+
+message UserDBInfo {
+  int64 owner_index = 1;
+  string user_id = 2;
+  string user_key = 3;
+  int32 last_play_pack_id = 4;
+  int32 inven_slot = 5;
+  int32 storage_slot = 6;
+  int64 gold = 7;
+  int64 free_jewelry = 8;
+  int64 jewelry = 9;
+  int32 equip_slot = 10;
+  int64 catalyst = 11;
+  int32 exp = 12;
+  int32 level_reward = 13;
+  int32 portrait_costume_id = 14;
+  int32 equip_storage_slot = 15;
+  int32 pvp_ticket = 16;
+  int32 medal = 17;
+  int32 evil_castle_coin = 18;
+  int32 user_type = 19;
+  int32 free_hunting_ap = 20;
+  int32 bonus_hunting_ap = 21;
+  int32 pvp_ticket_stack = 22;
+  int32 mileage = 23;
+  int32 hope_powder = 24;
+  int64 unreg_date = 25;
+  repeated .Proto.Net.PurchaseCountDBInfo purchase_count_info = 26;
+  bool is_first_gacha = 27;
+  int32 preset_slot = 28;
+  repeated .Proto.Net.OptimizeBaseInfo optimize_info = 29;
+  int64 block_date = 30;
+  int64 return_status_end_time = 31;
+  int32 my_room_slot = 32;
+  int32 total_war_preset_slot = 33;
+  int32 event_ap_free = 34;
+  int32 event_ap_stack = 35;
+  int32 free_torch_light_ap = 36;
+  int32 torch_light_ap = 37;
+  int64 join_time = 38;
+  int32 newbie_pass_step = 39;
+  .Proto.Net.Define_UserBlockReason block_reason = 40;
+  int32 rogue_like_ap = 41;
+  int32 rogue_like_ap_stack = 42;
+  int64 login_date = 43;
+  int64 guild_coin = 44;
+  int64 cafeteria_coin = 45;
+  int32 dating_ap_free = 46;
+  int32 dating_ap_stack = 47;
+  int64 mini_game_coin = 48;
+  bool can_char_auto_revive = 49;
+  int64 auto_revive_casting_char_inven_index = 50;
+  .Proto.Net.RecommendDeckUserOptionDBInfo recommend_deck_user_option_info = 51;
+  int32 monster_hunt_preset_slot = 52;
+  int32 guild_raid_preset_slot = 53;
+  int64 my_room_deco_coin = 54;
+  int32 portrait_costume_design_id = 55;
+  int32 avatar_first_ticket = 56;
+  int32 colosseum_preset_slot = 57;
+  int32 colosseum_ap_free = 58;
+  int32 colosseum_ap = 59;
+  int32 colosseum_coin = 60;
+  int32 fishing_coin = 61;
+  int32 fishing_multi_ap = 62;
+  int32 fishing_fish_inven_slot = 63;
+  int32 fishing_rod_inven_slot = 64;
+  int32 fishing_item_inven_slot = 65;
+  int32 title_id = 66;
+  int64 equip_mileage = 67;
+  int32 equip_mileage_exchange_gage = 68;
+  int32 friendship_ap_free = 69;
+  int32 friendship_ap_stack = 70;
+  int64 ib_gold = 71;
+}
+
+message WaypointInfoRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+}
+
+message WaypointInfoResponse {
+  repeated int32 waypoint_id = 1;
+}
+
+message WaypointSaveRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 waypoint_id = 3;
+}
+
+message WaypointSaveResponse {
+}
+
+message WaypointUseRequest {
+  int32 seq = 1;
+  int32 pack_id = 2;
+  int32 start_waypoint_id = 3;
+  int32 end_waypoint_id = 4;
+  int32 move_point = 5;
+}
+
+message WaypointUseResponse {
+}
+
+// Legacy declaration, not present in the current client.
+message GachaResultDBInfo {
+  int32 item_id = 1;
+  int32 item_count = 2;
+  int64 costume_id = 3;
+  bool is_new = 4;
+}
+
+// Legacy declaration, not present in the current client.
+message BatchResponsePayload {
+  string path = 1;
+  bytes responseData = 2;
+}
+
+// Legacy declaration, not present in the current client.
+message BatchRequestResponse {
+  repeated .Proto.Net.BatchResponsePayload responses = 1;
+}
+
+// Legacy declaration, not present in the current client.
+message EventMissionRewardRequest {
+  int32 event_id = 1;
+  int32 mission_id = 2;
+  int32 seq = 3;
+}
+
+// Legacy declaration, not present in the current client.
+message EventMissionRewardResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+// Additional contracts verified against the fish capture.
+message CostumeAllRounderUpgradeRequest {
+  int32 seq = 1;
+  int64 costume_inven_index = 2;
+  int32 product_group_id = 3;
+  int32 product_id = 4;
+  repeated .Proto.Net.ItemDBInfo use_item_info = 5;
+}
+
+message CostumeAllRounderUpgradeResponse {
+}
+
+message EquipSmeltingRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  repeated .Proto.Net.ItemDBInfo item_info = 3;
+}
+
+message EquipSmeltingResponse {
+  .Proto.Net.EquipDBInfo equip_info = 1;
+  .Proto.Net.CharDBInfo char_info = 2;
+  .Proto.Net.Define_EquipUpgradeResultType result_type = 3;
+  repeated int32 result_grade = 4;
+  int32 equip_mileage_exchange_gage = 5;
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 6;
+}
+
+message FishingBiteEndRequest {
+  int32 seq = 1;
+}
+
+message FishingBiteEndResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info = 1;
+  .Proto.Net.FishingCollectionDBInfo collection_fish_info = 2;
+  int32 level = 3;
+  int32 exp = 4;
+}
+
+message FishingBiteFishStaminaUpdateRequest {
+  int32 seq = 1;
+  int32 stamina = 2;
+}
+
+message FishingBiteFishStaminaUpdateResponse {
+  int32 stamina = 1;
+}
+
+message FishingBiteStartRequest {
+  int32 seq = 1;
+}
+
+message FishingBiteStartResponse {
+  .Proto.Net.FishingGameFishInfo fish_info = 1;
+}
+
+message FishingBoatSkinBuyRequest {
+  int32 seq = 1;
+  int32 skin_id = 2;
+}
+
+message FishingBoatSkinBuyResponse {
+}
+
+message FishingBoatSkinSetRequest {
+  int32 seq = 1;
+  int32 skin_id = 2;
+}
+
+message FishingBoatSkinSetResponse {
+}
+
+message FishingCastingRequest {
+  int32 seq = 1;
+  int32 casting_id = 2;
+}
+
+message FishingCastingResponse {
+}
+
+message FishingGameFishInfo {
+  int32 id = 1;
+  int32 size = 2;
+}
+
+message FishingRodSetRequest {
+  int32 seq = 1;
+  int64 rod_inven_index = 2;
+}
+
+message FishingRodSetResponse {
+  int64 equipped_rod_inven_index = 1;
+}
+
+message FishingShopBuyDBInfo {
+  int32 groupId = 1;
+  int32 id = 2;
+  int32 buy_count = 3;
+}
+
+message FishingShopBuyInfoRequest {
+  int32 seq = 1;
+}
+
+message FishingShopBuyInfoResponse {
+  repeated .Proto.Net.FishingShopBuyDBInfo buy_info = 1;
+  int64 daily_reset_time = 2;
+  int64 weekly_reset_time = 3;
+  int64 monthly_reset_time = 4;
+}
+
+message FishingShopBuyRequest {
+  int32 seq = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 buy_count = 4;
+  repeated .Proto.Net.ItemDBInfo use_item_info = 5;
+}
+
+message FishingShopBuyResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info = 1;
+}
+
+message FishingShopSellItemDBInfo {
+  int64 inven_index = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+  int32 sell_count = 4;
+}
+
+message FishingShopSellRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.FishingShopSellItemDBInfo sell_item_info = 2;
+}
+
+message FishingShopSellResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info = 1;
+}
+
+message FishingVoyageEndRequest {
+  int32 seq = 1;
+}
+
+message FishingVoyageEndResponse {
+}
+
+message FishingVoyageStartRequest {
+  int32 seq = 1;
+  int32 map_id = 2;
+}
+
+message FishingVoyageStartResponse {
+  bool is_multi_host = 1;
+}
+
+message LifeEatFoodDBInfo {
+  int32 item_id = 1;
+  int64 end_time = 2;
+}
+
+message LifeHelperGachaDBInfo {
+  int32 helper_slot_id = 1;
+  repeated .Proto.Net.LifeHelperDBInfo gacha = 2;
+}
+
+message LifeInfoRequest {
+  int32 seq = 1;
+}
+
+message LifeInfoResponse {
+  repeated .Proto.Net.LifeWorldObjectPlaceDBInfo object_place_info = 1;
+  .Proto.Net.LifeUserDBInfo life_user_info = 2;
+  repeated .Proto.Net.ItemDBInfo life_item_info = 3;
+  repeated .Proto.Net.ItemDBInfo life_furnishings_info = 4;
+  repeated .Proto.Net.LifeToolDBInfo life_tool_info = 5;
+  repeated .Proto.Net.LifeEatFoodDBInfo life_duration_buff_info = 6;
+  repeated .Proto.Net.LifeCitizenDBInfo life_citizen_list = 7;
+  repeated int32 life_collection_id = 8;
+  repeated .Proto.Net.LifeHelperDBInfo helper_info = 9;
+  repeated .Proto.Net.LifeHelperGachaDBInfo helper_gacha_info = 10;
+}
+
+message LifeShopBuyDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+  int32 buy_count = 3;
+}
+
+message LifeShopBuyInfoRequest {
+  int32 seq = 1;
+}
+
+message LifeShopBuyInfoResponse {
+  repeated .Proto.Net.LifeShopBuyDBInfo buy_info = 1;
+  int64 daily_reset_time = 2;
+  int64 weekly_reset_time = 3;
+  int64 monthly_reset_time = 4;
+}
+
+message LifeToolDBInfo {
+  int32 group_id = 1;
+  int32 id = 2;
+}
+
+message LifeWorldChoiceRequest {
+  int32 seq = 1;
+  int32 world_id = 2;
+}
+
+message LifeWorldChoiceResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  repeated int32 chunk_id = 2;
+}
+
+message LifeWorldObjectDBInfo {
+  int32 x = 1;
+  int32 y = 2;
+  int32 rotate = 3;
+  int32 index = 4;
+  int32 object_id = 6;
+  int32 status = 7;
+  int64 start_time = 8;
+  int64 end_time = 9;
+  repeated .Proto.Net.LifeWorldObjectDBInfo inner_object = 10;
+}
+
+message LifeWorldObjectPlaceDBInfo {
+  int32 chunk_id = 1;
+  repeated .Proto.Net.LifeWorldObjectDBInfo object = 2;
+}
+
+message MiniGameBoardDBInfo {
+  int32 event_schedule_id = 1;
+  int32 scaffold_group_id = 2;
+  int32 scaffold_id = 3;
+  int32 complete_count = 4;
+}
+
+message MiniGameBoardInfoRequest {
+  int32 seq = 1;
+  repeated int32 event_schedule_id = 2;
+}
+
+message MiniGameBoardInfoResponse {
+  repeated .Proto.Net.MiniGameBoardDBInfo mini_game_board_info = 1;
+}
+
+message MiniGameBoardPlayRequest {
+  int32 seq = 1;
+  int32 event_schedule_id = 2;
+  repeated .Proto.Net.ItemDBInfo consume_item = 3;
+}
+
+message MiniGameBoardPlayResponse {
+  .Proto.Net.MiniGameBoardDBInfo mini_game_board_info = 1;
+  repeated .Proto.Net.MiniGameMoveControllerInfo mini_game_controller_info = 2;
+  .Proto.Net.RewardDBInfoBundle complete_reward = 3;
+  .Proto.Net.RewardDBInfoBundle scaffold_reward = 4;
+}
+
+message MiniGameMoveControllerInfo {
+  int32 id = 1;
+  int32 value = 2;
+}
+
+message SpineInteractionAchievementSaveRequest {
+  int32 seq = 1;
+  repeated .Proto.Net.SpineInteractionAchievementDBInfo spine_interaction_achievement_info = 2;
+}
+
+message SpineInteractionAchievementSaveResponse {
+}
+
+message SpineInteractionRewardDBInfo {
+  int32 interaction_group_id = 1;
+  int32 group_id = 2;
+  int32 id = 3;
+}
+
+message SpineInteractionRewardInfoRequest {
+  int32 seq = 1;
+}
+
+message SpineInteractionRewardInfoResponse {
+  repeated .Proto.Net.SpineInteractionRewardDBInfo spine_reward_info = 1;
+}
+
+message TutorialClearRequest {
+  int32 seq = 1;
+  int32 clear_tutorial_id = 2;
+}
+
+message TutorialClearResponse {
+}
+
+message UseRandomBoxRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 use_count = 3;
+}
+
+message UseRandomBoxResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+}
+
+message UseResourceItemRequest {
+  int32 seq = 1;
+  int64 inven_index = 2;
+  int32 use_count = 3;
+  int32 select_value = 4;
+}
+
+message UseResourceItemResponse {
+  .Proto.Net.RewardDBInfoBundle reward_info_bundle = 1;
+  int64 first_auto_revive_set_char_inven_index = 2;
+}

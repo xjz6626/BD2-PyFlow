@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="bd2-csrf" content="{{ csrf }}">
+  <title>BD2 · 本地控制台</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/assistant.css">
+  <link rel="stylesheet" href="/static/game-icons.css">
+  <script src="/static/game-icons.js" defer></script>
+  <script src="/static/assistant.js" defer></script>
+  <script src="/static/shop-refinement.js" defer></script>
+  <script src="/static/system-tools.js" defer></script>
+  <script src="/static/asset-plans.js" defer></script>
+  <script src="/static/permanent-combat.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="控制台首页"><span class="brand-icon">B²</span><span>BD2 PyFlow<small>本地控制台</small></span></a>
+    <div class="nav-caption">游戏助手</div>
+    <nav aria-label="主导航">
+      <button class="nav active" data-page="overview"><span>◈</span>账号概览</button>
+      <div id="feature-nav"></div>
+      <div class="nav-caption tools-caption">资料与工具</div>
+      <button class="nav" data-page="inventory"><span>▤</span>角色与库存</button>
+      <button class="nav" data-page="interfaces"><span>⌘</span>接口工具</button>
+      <button class="nav" data-page="names"><span>⌕</span>名称字典</button>
+      <button class="nav" data-page="history"><span>◷</span>操作记录</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="local-dot"></span>仅连接本机<br><small>127.0.0.1 · Python 直连游戏接口<br>页面打开时不会自动操作账号</small></div>
+  </aside>
+  <main>
+    <header>
+      <div class="breadcrumb"><button id="nav-toggle" class="button small" aria-label="打开功能导航">☰</button> 控制台 <span>/</span> <span id="crumb">账号概览</span></div>
+      <div class="header-actions"><span id="connection" class="badge">正在检查游戏连接</span><a id="accounts" class="button secondary" href="/login">账号管理</a><button id="refresh" class="button secondary">查询当前状态</button><button id="login" class="button primary" disabled>登录游戏</button></div>
+    </header>
+    <div id="taskbar" class="taskbar hidden" role="status"></div>
+    <div id="running-detail" class="running-detail hidden" aria-live="polite"></div>
+    <div id="notice" class="notice hidden" role="alert"></div>
+    <div class="content">
+      <section id="page-overview" class="page">
+        <div class="page-title"><div><div class="eyebrow">BROWN DUST II · ASSISTANT</div><h1>今天，从这里开始</h1><p>收取收益，整理队伍，继续与你的角色一起冒险。</p></div><span class="version">客户端 2.38.11</span></div>
+        <div class="metrics" id="metrics"><div class="metric"><span>已持有角色</span><strong>—</strong><small>等待当前账号查询</small></div><div class="metric"><span>已持有服装</span><strong>—</strong><small>库存索引与配置 ID 分开显示</small></div><div class="metric"><span>抓包接口</span><strong id="route-count">149</strong><small>协议绑定 · 非全部流程自动化</small></div><div class="metric"><span>名称字典</span><strong id="name-count">—</strong><small>来自本机客户端设计表</small></div></div>
+        <div class="overview-grid"><article class="panel"><div class="panel-heading"><h2>当前钱包与次数</h2><span id="snapshot-time" class="muted">尚无实时快照</span></div><div id="balances" class="empty"><span class="empty-icon">◈</span><h3>先读取你的当前状态</h3><p>已保存账号可点击右上角“登录游戏”，直接复用本机授权；添加账号或更新失效授权请进入“账号管理”。登录游戏不会自动签到或领奖。</p><button class="button primary" data-action="status">查询当前状态</button></div></article>
+        <article class="panel"><div class="panel-heading"><h2>从这里开始</h2><span class="badge green">本地运行</span></div><div class="quick-links"><button data-go="relationships"><span class="quick-icon">♡</span><div><strong>好感度与约会</strong><small>按名称选对象，咨询、送礼、继续章节</small></div><span>→</span></button><button data-go="names"><span class="quick-icon">⌕</span><div><strong>查一个 ID 是什么</strong><small>搜索中文名、配置 ID 或来源表</small></div><span>→</span></button><button data-go="interfaces"><span class="quick-icon">⌘</span><div><strong>查看现有接口</strong><small>查参数、填写参数、直接执行</small></div><span>→</span></button></div></article></div>
+        <div class="info-strip"><strong>操作有据可查</strong><span>每个在线任务保留本地私有账本。业务成功、后查验证和离线协议验证分别展示；变更失败不会自动重发。</span></div>
+        <div class="section-heading"><h2>全部功能</h2><span class="muted">按模块查询和执行 · 页面不会自动消费</span></div><div id="feature-grid" class="feature-grid"></div>
+      </section>
+
+      <section id="page-assistant" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">PYFLOW GAME ASSISTANT</div><h1 id="feature-title"></h1><p id="feature-description"></p></div><button id="feature-refresh" class="button primary">刷新本页状态</button></div>
+        <div id="feature-freshness" class="freshness"></div>
+        <div id="feature-body"></div>
+        <details id="feature-advanced" class="panel coverage"><summary>本模块的全部已实现接口</summary><p class="help">常用操作在上方。其他已绑定接口可打开参数表单；需要当前有效参数的接口会明确显示。</p><div id="feature-routes" class="feature-routes"></div></details>
+      </section>
+
+      <section id="page-inventory" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">ACCOUNT INVENTORY</div><h1>角色与库存</h1><p>名称来自客户端设计表，数量与持有记录来自当前账号。</p></div></div>
+        <article class="panel"><div class="toolbar"><div class="segmented" id="inventory-tabs"><button class="selected" data-kind="characters">角色</button><button data-kind="costumes">服装</button><button data-kind="items">道具</button></div><label class="search"><span>⌕</span><input id="inventory-search" placeholder="搜索名称、ID 或库存索引" aria-label="搜索库存"></label></div><div id="inventory-table" class="table-scroll"></div><div id="inventory-foot" class="table-footer"></div></article>
+        <p class="help">装备查询、锁定、炼制、强化与分解在“装备工坊”。养成操作在“角色养成”。</p>
+      </section>
+
+      <section id="page-relationships" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">RELATIONSHIPS</div><h1>好感度与约会</h1><p>从当前进度继续。每次变更都会核对服务器后状态。</p></div><button id="buy-open" class="button secondary">购买约会次数</button></div>
+        <div id="relationship-balances" class="pills"></div>
+        <div class="section-heading"><h2>好感度</h2><span class="muted">咨询／送礼／特殊剧情</span></div><div id="friendship-cards" class="cards"><div class="panel empty">查询当前账号后显示可用对象。</div></div>
+        <div class="section-heading"><h2>约会</h2><span class="muted">每次最多推进 1 章，含前后聊天与可领礼物</span></div><div id="dating-cards" class="cards"></div>
+        <div class="section-heading"><h2>可领取的特殊剧情</h2></div><div id="story-cards" class="cards"></div>
+        <div class="section-heading"><h2>旧伙伴奖励</h2><span class="muted">仅显示当前符合领取条件的项目</span></div><div id="partner-cards" class="cards"></div>
+        <p class="help">今日次数不足会停止，不会自动购买。单句聊天沿用客户端选项规则，双选项默认第一项；高级章节参数可在 API 中使用 Python 状态机。</p>
+      </section>
+
+      <section id="page-interfaces" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">CAPTURED INTERFACES</div><h1>接口工具</h1><p><span id="coverage-label">149 条抓包接口 + 6 条源码逆向接口</span>。点击按钮立即执行。</p></div></div>
+        <div class="api-layout"><article class="panel route-sidebar"><label class="search"><span>⌕</span><input id="route-search" placeholder="搜索名称或路径" aria-label="搜索接口"></label><select id="route-module" aria-label="接口模块"><option value="">全部模块</option></select><div id="route-list"></div></article><article class="panel route-detail" id="route-detail"><div class="empty">选择左侧接口，查看字段与来源。</div></article></div>
+      </section>
+
+      <section id="page-names" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">CLIENT NAME DICTIONARY</div><h1>名称字典</h1><p>保留来源表、文本 ID 和命名空间；未提供名称的记录会明确标出。</p></div><span class="badge green">离线可用 · 零游戏请求</span></div>
+        <article class="panel"><div class="toolbar"><label class="search wide"><span>⌕</span><input id="name-search" placeholder="试试：席比雅、7007、1002" aria-label="搜索名称字典"></label><select id="name-kind" aria-label="名称类型"><option value="">全部类型</option></select></div><div id="names-table" class="table-scroll"></div><div class="table-footer"><span id="names-total"></span><div><button id="names-prev" class="button small">上一页</button><button id="names-next" class="button small">下一页</button></div></div></article>
+        <details class="panel coverage"><summary>查看名称解析覆盖与边界</summary><div id="catalog-coverage"></div></details>
+      </section>
+
+      <section id="page-history" class="page hidden">
+        <div class="page-title"><div><div class="eyebrow">ACTIVITY LOG</div><h1>操作记录</h1><p>展示本进程最近 50 项任务。原始证据在本地忽略目录，不含在页面导出中。</p></div></div><div id="history-list"></div>
+      </section>
+    </div>
+    <footer>BD2 PyFlow <span>·</span> 本机工具 <span>·</span> 所有操作均使用当前会话，凭据仅留在 Python 服务端</footer>
+  </main>
+  <dialog id="reward-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><h2 id="reward-title">获得物品</h2><div id="reward-content"></div></dialog>
+  <dialog id="gift-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><div class="eyebrow">GIVE A GIFT</div><h2 id="gift-title">赠送礼物</h2><label class="form-label">当前礼物库存<select id="gift-item"></select></label><label class="form-label">赠送数量<input id="gift-count" type="number" min="1" value="1"></label><p class="help">将核对当前库存、保护状态与好感上限。不会额外选择材料。</p><button id="gift-prepare" class="button primary">赠送</button></dialog>
+  <dialog id="buy-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><div class="eyebrow">DATING AP</div><h2>购买约会次数</h2><label class="form-label">支付方式<select id="buy-price"></select></label><label class="form-label">购买次数<input id="buy-count" type="number" min="1" max="3" value="1"></label><p class="help">每日上限与余额在执行时重新核对，余额不足不会切换支付方式。</p><button id="buy-prepare" class="button primary">购买</button></dialog>
+  <dialog id="operation-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><div id="operation-content"></div></dialog>
+</body>
+</html>

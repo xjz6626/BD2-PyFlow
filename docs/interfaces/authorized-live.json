@@ -1,0 +1,4725 @@
+{
+  "checked_at": "2026-11-15T13:05:23.735730+08:00",
+  "scope": "Captured bindings; Python online execution and client-assisted capture are distinguished",
+  "implemented_routes": 149,
+  "python_requests": 221,
+  "python_attempted_paths": 135,
+  "python_business_accepted_paths": 129,
+  "python_not_attempted": [
+    "/ActiveMap",
+    "/BattleEnd",
+    "/BattleEnter",
+    "/BattleExit",
+    "/BattleStart",
+    "/DeckSave",
+    "/FieldObjectReward",
+    "/MailOpen",
+    "/PackJamEvent",
+    "/PvpBattleEnd",
+    "/PvpBattleMatching",
+    "/QuestClear",
+    "/QuestUpdate",
+    "/SaveTotalBattlePower"
+  ],
+  "python_attempted_without_success": [
+    "/CafeteriaRegularCostumeInteractionAllReward",
+    "/DatingEpisodeClear",
+    "/EvilCastleDailyReward",
+    "/SquareReward",
+    "/StatueObjectReward",
+    "/TotalWarReward"
+  ],
+  "client_observed_paths_now": 117,
+  "business_accepted_python_or_client_now": 143,
+  "no_business_acceptance_this_round": [
+    "/CafeteriaRegularCostumeInteractionAllReward",
+    "/EvilCastleDailyReward",
+    "/MailOpen",
+    "/SquareReward",
+    "/StatueObjectReward",
+    "/TotalWarReward"
+  ],
+  "confirmed_business_effects": {
+    "growth_level_transition": [
+      1,
+      8
+    ],
+    "growth_post_query_matches_returned_level": true,
+    "activated_nodes_present_in_post_query": true,
+    "dismantled_indices_absent_in_post_query": true,
+    "recruited_offer_marked_complete": true,
+    "smelting_actual_attempts": 1,
+    "upgrade_actual_attempts": 3,
+    "upgrade_stop_reason": "UPGRADE_STOP_TARGET_LEVEL",
+    "growth_evidence": [
+      176,
+      177,
+      178
+    ],
+    "node_evidence": [
+      181,
+      182
+    ],
+    "dismantle_evidence": [
+      166,
+      167
+    ],
+    "recruit_evidence": [
+      185,
+      186
+    ]
+  },
+  "offline_fixture_pairs_passed": 492,
+  "offline_batches_passed": 12,
+  "offline_batch_children_passed": 158,
+  "current_protocol_messages_checked": 542,
+  "unit_tests_passed": 56,
+  "item_inventory_net_delta": [
+    {
+      "type": 8,
+      "id": 7,
+      "delta": -1
+    },
+    {
+      "type": 8,
+      "id": 9,
+      "delta": 5
+    },
+    {
+      "type": 8,
+      "id": 10,
+      "delta": 667
+    },
+    {
+      "type": 8,
+      "id": 16,
+      "delta": 3
+    },
+    {
+      "type": 8,
+      "id": 112,
+      "delta": 30
+    },
+    {
+      "type": 8,
+      "id": 115,
+      "delta": -50
+    },
+    {
+      "type": 8,
+      "id": 1000,
+      "delta": -1
+    },
+    {
+      "type": 8,
+      "id": 1004,
+      "delta": -1
+    },
+    {
+      "type": 8,
+      "id": 2063,
+      "delta": -1
+    },
+    {
+      "type": 25,
+      "id": 35,
+      "delta": 1
+    },
+    {
+      "type": 25,
+      "id": 36,
+      "delta": 1
+    },
+    {
+      "type": 25,
+      "id": 37,
+      "delta": 1
+    }
+  ],
+  "resource_accounting_limit": "Net inventory deltas include acquired rewards. Wallet opening balance was not persisted; do not claim a reconciled net gold/AP/jewelry balance.",
+  "confirmed_explicit_actions": {
+    "ticket_draws": 1,
+    "roulette_draws": 1,
+    "smelting_attempts": 1,
+    "upgrade_target_items": 1,
+    "dismantled_items": 1,
+    "hunt_sweeps": 1,
+    "growth_material_units": 1,
+    "costume_nodes": 1,
+    "scout_contracts": 1
+  },
+  "reported_or_table_backed_costs": {
+    "smelting_gold": 80,
+    "smelting_ore_id10": 30,
+    "upgrade_gold": 87,
+    "upgrade_attempts": 3,
+    "node_gold": 30000,
+    "node_material_id115": 50,
+    "hunt_ap_table_cost": 6
+  },
+  "fiddler_rule": "isNetworkCaptureEnabled=false alone does not establish absence of capture; inspect actual sessions and bodies.",
+  "network_game_requests_sent_by_report_tool": 0,
+  "routes": [
+    {
+      "path": "/AchievementClear",
+      "module": "missions",
+      "python_method": "achievement_clear",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        200
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MissionClear"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/AchievementInfo",
+      "module": "missions",
+      "python_method": "achievement_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        1,
+        199,
+        201
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        366
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EquipInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ActiveMap",
+      "module": "map",
+      "python_method": "active_map",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        482,
+        507
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current owned/unlocked pack and map",
+        "verify PackInGameInfo map_active_info after submission"
+      ],
+      "call_order": [
+        "/SaveUserPosition"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/AllCharRefresh",
+      "module": "characters",
+      "python_method": "all_char_refresh",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        100
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        381
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/Attendance",
+        "/CharSpecialScoutBuy",
+        "/GachaBuy"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/Attendance",
+      "module": "account",
+      "python_method": "attendance",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        101
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        380
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PictorialBookInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/AttendanceInfo",
+      "module": "account",
+      "python_method": "attendance_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        82
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        382
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AllCharRefresh"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/AvatarInfo",
+      "module": "collection",
+      "python_method": "avatar_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        2
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/IdCardPresetInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/AvatarShopWishListInfo",
+      "module": "collection",
+      "python_method": "avatar_shop_wish_list_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        3
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AvatarInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BalanceVersionCheck",
+      "module": "session",
+      "python_method": "balance_version_check",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        97
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        359
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/LoginEvent"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleEnd",
+      "module": "battle",
+      "python_method": "battle_end",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        528
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current BattleStart seed/state and BattleVerifyState",
+        "computed current battle result/statistics; never a captured default"
+      ],
+      "call_order": [
+        "/BattleVerifyState"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleEnter",
+      "module": "battle",
+      "python_method": "battle_enter",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        511
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleEnd",
+        "/FieldDeckInfo",
+        "/QuestClear"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleExit",
+      "module": "battle",
+      "python_method": "battle_exit",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        465,
+        530
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleEnd",
+        "/PvpBattleEnd"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleRecordInfo",
+      "module": "battle",
+      "python_method": "battle_record_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        92
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MonsterHuntDeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleStart",
+      "module": "battle",
+      "python_method": "battle_start",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        514,
+        517,
+        519,
+        522,
+        524
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "successful current BattleEnter and SupporterBattleInfo",
+        "current deck/rosters and table-backed battle index"
+      ],
+      "call_order": [
+        "/SupporterBattleInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/BattleVerifyState",
+      "module": "battle",
+      "python_method": "battle_verify_state",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        4
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        463,
+        527
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleStart",
+        "/PvpBattleMatching"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CafeteriaCumulativeReward",
+      "module": "cafeteria",
+      "python_method": "cafeteria_cumulative_reward",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        102
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CafeteriaRegularCostumeInteractionAllReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CafeteriaInfo",
+      "module": "cafeteria",
+      "python_method": "cafeteria_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        5
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367,
+        543
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EvilCastleTowerInfo",
+        "/MonsterInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CafeteriaRegularCostumeInteractionAllReward",
+      "module": "cafeteria",
+      "python_method": "cafeteria_regular_costume_interaction_all_reward",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "2": 1
+      },
+      "ledger_indices": [
+        103
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ServerNowTime"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CafeteriaRegularCostumeNoteInfo",
+      "module": "cafeteria",
+      "python_method": "cafeteria_regular_costume_note_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        6
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        545
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CafeteriaInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CashBonusInfo",
+      "module": "account",
+      "python_method": "cash_bonus_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        7
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/SpineInteractionAchievementInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CashMailInfo",
+      "module": "mail",
+      "python_method": "cash_mail_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        79
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MailInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CashShopInfo",
+      "module": "account",
+      "python_method": "cash_shop_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        8
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/RecipeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharAwakeInfo",
+      "module": "characters",
+      "python_method": "char_awake_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        9
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/GuildInitInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharGrowth",
+      "module": "characters",
+      "python_method": "char_growth",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        177
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh owned character inventory index",
+        "explicit current material selection with correct type/id/count"
+      ],
+      "call_order": [
+        "/MissionSectionReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharInfo",
+      "module": "characters",
+      "python_method": "char_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 11
+      },
+      "ledger_indices": [
+        10,
+        152,
+        154,
+        157,
+        163,
+        176,
+        178,
+        187,
+        210,
+        216,
+        220
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/TutorialInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharPartnerInfo",
+      "module": "characters",
+      "python_method": "char_partner_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        11
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CharScoutInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharScoutInfo",
+      "module": "characters",
+      "python_method": "char_scout_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        12,
+        184,
+        186
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MonsterHuntScheduleInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CharSpecialScoutBuy",
+      "module": "characters",
+      "python_method": "char_special_scout_buy",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        185
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ServerNowTime"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ChargeCostInfo",
+      "module": "characters",
+      "python_method": "charge_cost_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        83
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        362
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ScheduleInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ColosseumUserInfo",
+      "module": "account",
+      "python_method": "colosseum_user_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        13
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PvpBattleUserInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CommunityRewardInfo",
+      "module": "events",
+      "python_method": "community_reward_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        14
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/TotalWarRewardState"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CostumeInfo",
+      "module": "characters",
+      "python_method": "costume_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 7
+      },
+      "ledger_indices": [
+        15,
+        158,
+        164,
+        180,
+        182,
+        188,
+        211
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ItemInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/CostumeNodeActivation",
+      "module": "characters",
+      "python_method": "costume_node_activation",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        181
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "owned character and costume",
+        "current node prerequisites and explicit material selection"
+      ],
+      "call_order": [
+        "/CharGrowth"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DailyStoryInfo",
+      "module": "account",
+      "python_method": "daily_story_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        16
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MiniEventHubInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DatingEpisodeClear",
+      "module": "dating",
+      "python_method": "dating_episode_clear",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "4": 1
+      },
+      "ledger_indices": [
+        193
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        565
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DatingMessageUpdate"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DatingInfo",
+      "module": "dating",
+      "python_method": "dating_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 4
+      },
+      "ledger_indices": [
+        17,
+        190,
+        192,
+        194
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/RootSortIdInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DatingMessageUpdate",
+      "module": "dating",
+      "python_method": "dating_message_update",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        191
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 24
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        552,
+        553,
+        554,
+        555,
+        556,
+        558,
+        559,
+        560,
+        561,
+        562,
+        564,
+        567,
+        568,
+        569,
+        571,
+        572,
+        573,
+        574,
+        575,
+        577,
+        579,
+        580,
+        581,
+        582
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CafeteriaCumulativeReward",
+        "/DatingEpisodeClear",
+        "/FieldDeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DeckCostumeSettingInfo",
+      "module": "characters",
+      "python_method": "deck_costume_setting_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        18
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MiniGameDefenseInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DeckInfo",
+      "module": "characters",
+      "python_method": "deck_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        19,
+        215,
+        219
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392,
+        424,
+        446,
+        476,
+        541
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AllCharRefresh",
+        "/BattleRecordInfo",
+        "/PackJamEvent",
+        "/PackPreviewInfo",
+        "/PvpBattleHistory",
+        "/SaveUserPosition"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DeckSave",
+      "module": "characters",
+      "python_method": "deck_save",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 4
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        427,
+        450,
+        479,
+        546
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh owned deck entries with current position/sequence",
+        "deck_power computed from current client state; do not reuse historical computed power"
+      ],
+      "call_order": [
+        "/CafeteriaRegularCostumeNoteInfo",
+        "/PvpBattleOnceRewardInfo",
+        "/WaypointInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/DispatchInfo",
+      "module": "dispatch",
+      "python_method": "dispatch_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        20
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CharInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipBatchUse",
+      "module": "equipment",
+      "python_method": "equip_batch_use",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        153
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CostumeNodeActivation"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipBreak",
+      "module": "equipment",
+      "python_method": "equip_break",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        166
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh owned equipment selection; not equipped/protected/locked",
+        "client chunk size at most 100 per call; verify post inventory"
+      ],
+      "call_order": [
+        "/ServerNowTime"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipInfo",
+      "module": "equipment",
+      "python_method": "equip_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 11
+      },
+      "ledger_indices": [
+        21,
+        148,
+        150,
+        155,
+        159,
+        161,
+        165,
+        167,
+        212,
+        217,
+        221
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        363
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ChargeCostInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipPresetInfo",
+      "module": "equipment",
+      "python_method": "equip_preset_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        22
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MiniGameHubInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipSequenceSmelting",
+      "module": "equipment",
+      "python_method": "equip_sequence_smelting",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        149
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh owned target equipment",
+        "explicit attempts/target; inspect try_count and consume_item_info; reread inventory"
+      ],
+      "call_order": [
+        "/EquipBatchUse"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EquipUpgradeToBreakAuto",
+      "module": "equipment",
+      "python_method": "equip_upgrade_to_break_auto",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        160
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh owned unprotected equipment indices",
+        "explicit target level; inspect result_type and reported cost"
+      ],
+      "call_order": [
+        "/EquipBreak"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EventExchangeInfo",
+      "module": "events",
+      "python_method": "event_exchange_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        23
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CommunityRewardInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EventHubInfo",
+      "module": "events",
+      "python_method": "event_hub_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        24
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FriendInfoList"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EventMissionInfo",
+      "module": "events",
+      "python_method": "event_mission_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        25
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        370
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/HuntDispatchInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EventRewardHistory",
+      "module": "events",
+      "python_method": "event_reward_history",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        98
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        373
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/GachaInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EventScheduleInfo",
+      "module": "events",
+      "python_method": "event_schedule_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        26
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        354
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/LoginUser"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EvilCastleDailyReward",
+      "module": "raids",
+      "python_method": "evil_castle_daily_reward",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "1": 1
+      },
+      "ledger_indices": [
+        104
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/TotalWarReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EvilCastleDailyRewardState",
+      "module": "raids",
+      "python_method": "evil_castle_daily_reward_state",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        27
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PrestigeSkinInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/EvilCastleTowerInfo",
+      "module": "raids",
+      "python_method": "evil_castle_tower_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        28
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/GuildRaidSeasonReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FieldDeckInfo",
+      "module": "map",
+      "python_method": "field_deck_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        29
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        397,
+        428,
+        451,
+        480,
+        547
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CafeteriaRegularCostumeNoteInfo",
+        "/DeckSave",
+        "/PackInGameInfo",
+        "/PvpBattleOnceRewardInfo",
+        "/SaveTotalBattlePower",
+        "/WaypointInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FieldObjectInfo",
+      "module": "map",
+      "python_method": "field_object_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        137
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392,
+        424,
+        446,
+        476,
+        541
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DeckInfo",
+        "/SkyWayScheduleInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FieldObjectReward",
+      "module": "map",
+      "python_method": "field_object_reward",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 3
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        493,
+        503,
+        505
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current pack and server/table-backed object group/id",
+        "object must still be reward eligible; read field/pack state after claim"
+      ],
+      "call_order": [
+        "/QuestClear",
+        "/SaveUserPosition"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FieldTrapInfo",
+      "module": "map",
+      "python_method": "field_trap_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        138
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392,
+        424,
+        446,
+        476,
+        541
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FieldObjectInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FireWorksInfo",
+      "module": "events",
+      "python_method": "fire_works_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        30
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DailyStoryInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FishingCollectionInfo",
+      "module": "fishing",
+      "python_method": "fishing_collection_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        31
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FishingInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FishingInfo",
+      "module": "fishing",
+      "python_method": "fishing_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        32
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AvatarShopWishListInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FishingItemInfo",
+      "module": "fishing",
+      "python_method": "fishing_item_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        33
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        377
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MiniGameRouletteInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FishingTrapCumulativeReward",
+      "module": "fishing",
+      "python_method": "fishing_trap_cumulative_reward",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        108
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/LifeHelperRewardInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FishingTrapInfo",
+      "module": "fishing",
+      "python_method": "fishing_trap_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        34,
+        109
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FishingCollectionInfo",
+        "/NoticeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FriendInfoList",
+      "module": "account",
+      "python_method": "friend_info_list",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        80
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MyLikeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FriendshipCounseling",
+      "module": "dating",
+      "python_method": "friendship_counseling",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        197
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EquipSequenceSmelting"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FriendshipInfo",
+      "module": "dating",
+      "python_method": "friendship_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        35,
+        196,
+        198
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MasterTitleInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/FriendshipSpecialEpisodeInfo",
+      "module": "dating",
+      "python_method": "friendship_special_episode_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        36
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FriendshipInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GachaBuy",
+      "module": "gacha",
+      "python_method": "gacha_buy",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        133
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current product table and schedule",
+        "explicit buy_type and owned ticket selection when applicable"
+      ],
+      "call_order": [
+        "/MiniEventHubInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GachaInfo",
+      "module": "gacha",
+      "python_method": "gacha_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        37,
+        131,
+        134
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        372
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MissionInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GuildInfo",
+      "module": "guild",
+      "python_method": "guild_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        84
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FriendshipCounseling"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GuildInitInfo",
+      "module": "guild",
+      "python_method": "guild_init_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        38
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/SeasonRewardInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GuildNoticeInfo",
+      "module": "guild",
+      "python_method": "guild_notice_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        39
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/GuildInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/GuildRaidSeasonReward",
+      "module": "guild",
+      "python_method": "guild_raid_season_reward",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        105
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DatingInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/HuntDispatch",
+      "module": "dispatch",
+      "python_method": "hunt_dispatch",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        172
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current design-table group/hunt and available resource state",
+        "explicit sweep count and table-backed AP cost"
+      ],
+      "call_order": [
+        "/HuntingGroundInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/HuntDispatchInfo",
+      "module": "dispatch",
+      "python_method": "hunt_dispatch_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3
+      },
+      "ledger_indices": [
+        40,
+        171,
+        173
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        369
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FriendshipSpecialEpisodeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/HuntingGroundInfo",
+      "module": "dispatch",
+      "python_method": "hunting_ground_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        85
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AllCharRefresh"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/HuntingGroundInfoList",
+      "module": "dispatch",
+      "python_method": "hunting_ground_info_list",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        86
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        407
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DatingMessageUpdate",
+        "/SaveTotalBattlePower"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/IdCardPresetInfo",
+      "module": "collection",
+      "python_method": "id_card_preset_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        41
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EvilCastleDailyRewardState"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ItemInfo",
+      "module": "account",
+      "python_method": "item_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 16
+      },
+      "ledger_indices": [
+        42,
+        132,
+        135,
+        144,
+        147,
+        151,
+        156,
+        162,
+        168,
+        174,
+        175,
+        179,
+        183,
+        189,
+        195,
+        209
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/ColosseumUserInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/LifeHelperRewardInfo",
+      "module": "housing",
+      "python_method": "life_helper_reward_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        43
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FishingTrapInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/LifeUserInfo",
+      "module": "housing",
+      "python_method": "life_user_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        44
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CashBonusInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/LoginEvent",
+      "module": "session",
+      "python_method": "login_event",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        99
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        358
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/NoticeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/LoginUser",
+      "module": "session",
+      "python_method": "login_user",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        204
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        352
+      ],
+      "preconditions": [
+        "valid provider access token; fixed client login encryption",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MailInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MailHistoryInfo",
+      "module": "mail",
+      "python_method": "mail_history_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        78
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CashMailInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MailInfo",
+      "module": "mail",
+      "python_method": "mail_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        77,
+        205
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AchievementInfo",
+        "/GuildNoticeInfo",
+        "/MailHistoryInfo",
+        "/MailOpen",
+        "/ServerNowTime"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MailOpen",
+      "module": "mail",
+      "python_method": "mail_open",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "fresh MailInfo selection; nonempty unclaimed, unexpired attachment IDs",
+        "query MailInfo again after submission"
+      ],
+      "call_order": [
+        "/MailHistoryInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MasterTitleInfo",
+      "module": "account",
+      "python_method": "master_title_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        45
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/LifeUserInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MiniEventHubInfo",
+      "module": "events",
+      "python_method": "mini_event_hub_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        46
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 8
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367,
+        417,
+        419,
+        437,
+        469,
+        534,
+        536,
+        584
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DatingMessageUpdate",
+        "/FieldDeckInfo",
+        "/FishingTrapCumulativeReward",
+        "/HuntingGroundInfoList",
+        "/PresetUse",
+        "/PvpBattleHistory",
+        "/QuestClear",
+        "/RoomChatReportAndBlockInfo",
+        "/SaveUserPosition"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MiniGameDefenseInfo",
+      "module": "minigames",
+      "python_method": "mini_game_defense_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        47
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CafeteriaInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MiniGameHubInfo",
+      "module": "minigames",
+      "python_method": "mini_game_hub_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        48
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EventHubInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MiniGameRouletteDraw",
+      "module": "minigames",
+      "python_method": "mini_game_roulette_draw",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        145
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current MiniGameRouletteInfo schedule and draw allowance",
+        "explicit draw type/count and current consume_item selection"
+      ],
+      "call_order": [
+        "/MiniGameRouletteInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MiniGameRouletteInfo",
+      "module": "minigames",
+      "python_method": "mini_game_roulette_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 3,
+        "-3": 1
+      },
+      "ledger_indices": [
+        95,
+        136,
+        143,
+        146
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        376
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "explicit nonempty current event_schedule_id list; omitted IDs returned business -3 during live verification"
+      ],
+      "call_order": [
+        "/MissionClear",
+        "/PackEventBattleInfo",
+        "/ServerNowTime"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MissionClear",
+      "module": "missions",
+      "python_method": "mission_clear",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        110,
+        112
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EquipUpgradeToBreakAuto",
+        "/MailHistoryInfo",
+        "/MiniEventHubInfo",
+        "/MyRoomUserInfo",
+        "/PassReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MissionInfo",
+      "module": "missions",
+      "python_method": "mission_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        49,
+        114
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        371
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EventMissionInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MissionSectionReward",
+      "module": "missions",
+      "python_method": "mission_section_reward",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        111,
+        113
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MissionClear"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MonsterHuntDeckInfo",
+      "module": "raids",
+      "python_method": "monster_hunt_deck_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        50
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        378
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FishingItemInfo",
+        "/MonsterHuntPresetInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MonsterHuntPresetInfo",
+      "module": "raids",
+      "python_method": "monster_hunt_preset_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        51
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleExit"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MonsterHuntScheduleInfo",
+      "module": "raids",
+      "python_method": "monster_hunt_schedule_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        52
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EventExchangeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MonsterHuntUserInfo",
+      "module": "raids",
+      "python_method": "monster_hunt_user_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        53
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PresetInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MonsterInfo",
+      "module": "map",
+      "python_method": "monster_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "-9": 1,
+        "0": 1
+      },
+      "ledger_indices": [
+        87,
+        214
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 3
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        394,
+        490,
+        542
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "load the matching pack using PackInGameInfo before requesting current monster group IDs",
+        "missing/mismatched current pack context returned business -9; proper order retested successfully"
+      ],
+      "call_order": [
+        "/PackInGameInfo",
+        "/QuestClear"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MyLikeInfo",
+      "module": "collection",
+      "python_method": "my_like_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        54
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PersonalInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MyRoomItemInfo",
+      "module": "housing",
+      "python_method": "my_room_item_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        55
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EquipPresetInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/MyRoomUserInfo",
+      "module": "housing",
+      "python_method": "my_room_user_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        96
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MissionSectionReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/NoticeInfo",
+      "module": "session",
+      "python_method": "notice_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        81
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        355,
+        357
+      ],
+      "preconditions": [
+        "public client configuration/version",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EventScheduleInfo",
+        "/MiniEventHubInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackEventBattleInfo",
+      "module": "map",
+      "python_method": "pack_event_battle_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        88
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        375
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PackEventStoryInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackEventStoryInfo",
+      "module": "map",
+      "python_method": "pack_event_story_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        89
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        374
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/EventRewardHistory"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackInGameInfo",
+      "module": "map",
+      "python_method": "pack_in_game_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 5
+      },
+      "ledger_indices": [
+        139,
+        203,
+        206,
+        208,
+        213
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392,
+        424,
+        446,
+        476,
+        541
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FieldTrapInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackInfo",
+      "module": "map",
+      "python_method": "pack_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        56
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CashMailInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackJamEvent",
+      "module": "map",
+      "python_method": "pack_jam_event",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        473
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current unlocked pack and its event state",
+        "query PackInGameInfo before and after; do not assume event replay is available"
+      ],
+      "call_order": [
+        "/PackPreviewInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PackPreviewInfo",
+      "module": "map",
+      "python_method": "pack_preview_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        93
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        390,
+        421,
+        443,
+        472,
+        538
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AttendanceInfo",
+        "/MiniEventHubInfo",
+        "/PassReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PassInfo",
+      "module": "missions",
+      "python_method": "pass_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        57,
+        130
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/QuestMaxClearInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PassReward",
+      "module": "missions",
+      "python_method": "pass_reward",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 8,
+        "-8": 7
+      },
+      "ledger_indices": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MissionClear"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PersonalInfo",
+      "module": "account",
+      "python_method": "personal_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        58
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MonsterHuntUserInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PictorialBookInfo",
+      "module": "collection",
+      "python_method": "pictorial_book_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        90
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        379
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MonsterHuntDeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PresetInfo",
+      "module": "equipment",
+      "python_method": "preset_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        59
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CharPartnerInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PresetUse",
+      "module": "equipment",
+      "python_method": "preset_use",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        218
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        587
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MiniEventHubInfo",
+        "/PvpBattleHistory"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PrestigeSkinInfo",
+      "module": "collection",
+      "python_method": "prestige_skin_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        60
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DeckCostumeSettingInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleDeckInfo",
+      "module": "pvp",
+      "python_method": "pvp_battle_deck_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        61
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        448
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/TodayQuestInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleEnd",
+      "module": "pvp",
+      "python_method": "pvp_battle_end",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        464
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current PvpBattleMatching response and verified battle state",
+        "computed PvP result"
+      ],
+      "call_order": [
+        "/BattleVerifyState"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleHistory",
+      "module": "pvp",
+      "python_method": "pvp_battle_history",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        142
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        444,
+        467
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PackPreviewInfo",
+        "/PvpBattleUserInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleMatching",
+      "module": "pvp",
+      "python_method": "pvp_battle_matching",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        458
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/StatueObjectReward",
+        "/WaypointInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleOnceRewardInfo",
+      "module": "pvp",
+      "python_method": "pvp_battle_once_reward_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        62
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        449
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PvpBattleDeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/PvpBattleUserInfo",
+      "module": "pvp",
+      "python_method": "pvp_battle_user_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        63
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 2
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367,
+        466
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleExit",
+        "/PassInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/QuestClear",
+      "module": "map",
+      "python_method": "quest_clear",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        489,
+        495,
+        501,
+        510,
+        532
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current quest objectives actually completed",
+        "QuestUpdate acknowledgement precedes QuestClear; read PackInGameInfo after"
+      ],
+      "call_order": [
+        "/QuestUpdate"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/QuestMaxClearInfo",
+      "module": "map",
+      "python_method": "quest_max_clear_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        64
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/PackInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/QuestUpdate",
+      "module": "map",
+      "python_method": "quest_update",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 5
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        488,
+        494,
+        500,
+        509,
+        531
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current active quest and client-observed objective progress",
+        "quest_value must come from current objective events, not fabricated completion"
+      ],
+      "call_order": [
+        "/ActiveMap",
+        "/BattleExit",
+        "/FieldObjectReward",
+        "/SaveUserPosition"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/RecipeInfo",
+      "module": "account",
+      "python_method": "recipe_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        140
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CostumeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/RoomChatReportAndBlockInfo",
+      "module": "account",
+      "python_method": "room_chat_report_and_block_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        65
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FishingTrapInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/RootSortIdInfo",
+      "module": "account",
+      "python_method": "root_sort_id_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        66
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CharAwakeInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SaveTotalBattlePower",
+      "module": "session",
+      "python_method": "save_total_battle_power",
+      "python_attempted": false,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {},
+      "ledger_indices": [],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        398
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current client-computed total battle power; do not reuse historical computed totals"
+      ],
+      "call_order": [
+        "/CafeteriaRegularCostumeNoteInfo",
+        "/FieldDeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SaveUserPosition",
+      "module": "map",
+      "python_method": "save_user_position",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "-3": 1,
+        "0": 1
+      },
+      "ledger_indices": [
+        202,
+        207
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 9
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        415,
+        422,
+        430,
+        434,
+        481,
+        484,
+        492,
+        497,
+        506
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "current actual position JSON for the matching pack",
+        "PackInGameInfo may return {}; empty object is not a valid position and returned business -3"
+      ],
+      "call_order": [
+        "/ActiveMap",
+        "/FieldDeckInfo",
+        "/FieldObjectReward",
+        "/HuntDispatch",
+        "/MonsterInfo",
+        "/PackPreviewInfo",
+        "/PvpBattleHistory",
+        "/QuestClear",
+        "/StatueHitInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ScheduleInfo",
+      "module": "session",
+      "python_method": "schedule_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        67
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        360
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BalanceVersionCheck"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SeasonRewardInfo",
+      "module": "account",
+      "python_method": "season_reward_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        68
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MyRoomItemInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/ServerNowTime",
+      "module": "session",
+      "python_method": "server_now_time",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        69
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "public client configuration/version",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/AchievementClear",
+        "/EvilCastleDailyReward",
+        "/FieldDeckInfo",
+        "/MiniGameRouletteDraw",
+        "/MiniGameRouletteInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SkyWayInfo",
+      "module": "account",
+      "python_method": "sky_way_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        141
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DeckInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SkyWayScheduleInfo",
+      "module": "account",
+      "python_method": "sky_way_schedule_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        70
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        392
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/SkyWayInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SpineInteractionAchievementInfo",
+      "module": "collection",
+      "python_method": "spine_interaction_achievement_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        71
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FireWorksInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SquareReward",
+      "module": "events",
+      "python_method": "square_reward",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "1": 1
+      },
+      "ledger_indices": [
+        106
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/StatueHitInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SquareRewardInfo",
+      "module": "events",
+      "python_method": "square_reward_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        72
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        408
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FieldDeckInfo",
+        "/HuntingGroundInfoList"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/StatueHitInfo",
+      "module": "map",
+      "python_method": "statue_hit_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 2
+      },
+      "ledger_indices": [
+        73,
+        170
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        409
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/SquareRewardInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/StatueObjectReward",
+      "module": "map",
+      "python_method": "statue_object_reward",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "2": 1
+      },
+      "ledger_indices": [
+        169
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/WaypointInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/SupporterBattleInfo",
+      "module": "battle",
+      "python_method": "supporter_battle_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        91
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        512
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/BattleEnter"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/TodayQuestInfo",
+      "module": "map",
+      "python_method": "today_quest_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        74
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 4
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        395,
+        425,
+        447,
+        477
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/MonsterInfo",
+        "/PackInGameInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/TotalWarReward",
+      "module": "raids",
+      "python_method": "total_war_reward",
+      "python_attempted": true,
+      "python_business_accepted": false,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "1": 1
+      },
+      "ledger_indices": [
+        107
+      ],
+      "client_observed_now": false,
+      "client_business_codes": {},
+      "client_schema_checked": false,
+      "client_sessions": [],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/SquareReward"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/TotalWarRewardState",
+      "module": "raids",
+      "python_method": "total_war_reward_state",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        75
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/DispatchInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/TutorialInfo",
+      "module": "account",
+      "python_method": "tutorial_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": true,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        76
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 1
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        367
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/CashShopInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    },
+    {
+      "path": "/WaypointInfo",
+      "module": "map",
+      "python_method": "waypoint_info",
+      "python_attempted": true,
+      "python_business_accepted": true,
+      "python_nonempty_response": false,
+      "business_codes": {
+        "0": 1
+      },
+      "ledger_indices": [
+        94
+      ],
+      "client_observed_now": true,
+      "client_business_codes": {
+        "0": 4
+      },
+      "client_schema_checked": true,
+      "client_sessions": [
+        396,
+        426,
+        452,
+        478
+      ],
+      "preconditions": [
+        "valid current account cookie and dynamic key; shared monotonically increasing seq",
+        "supply current server/table-backed parameters for this route; no captured IDs are defaults"
+      ],
+      "call_order": [
+        "/FieldDeckInfo",
+        "/TodayQuestInfo"
+      ],
+      "interpretation": "Business acceptance and client observation are separate from verified business effects."
+    }
+  ]
+}

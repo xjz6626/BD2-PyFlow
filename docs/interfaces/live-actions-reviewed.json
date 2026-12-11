@@ -1,0 +1,155 @@
+{
+  "/GachaBuy": {
+    "implementation_scope": "existing ticket paths plus guarded current free single workflow; not all paid/bonus branches",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "preconditions": [
+      "live schedule group mapped to client single product",
+      "one_free_pick_count below verified FreeCountDay"
+    ],
+    "call_order": [
+      "LoginUser + wallet/item snapshot",
+      "GachaInfo",
+      "base free eligibility",
+      "GachaBuy buy_type=0, no ticket entries",
+      "GachaInfo confirms count +1",
+      "post ItemInfo and wallet reconciliation"
+    ],
+    "resource_effect": "four free allowances consumed; no ticket/jewelry cost; rewards added",
+    "review_evidence": {
+      "client_free_rule": "0x060074E5",
+      "builder": "0x0600748D",
+      "source": "local-validation/2026-11-15/startup-validation/gacha-manager.cs"
+    },
+    "validation": [
+      {
+        "kind": "online-free",
+        "result": "reward and free-count transition confirmed",
+        "checked_at": "2026-11-15T10:22:44.912549+08:00",
+        "evidence": "local-validation/2026-11-15/startup-validation/free-gacha/summary.json",
+        "ticket_delta": 0,
+        "wallet_delta": {
+          "gold": 0,
+          "free_jewelry": 0,
+          "jewelry": 0
+        }
+      }
+    ]
+  },
+  "/DispatchReward": {
+    "implementation_scope": "existing no-cost reward implementation; current claim branch verified",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "resource_effect": "reward acquisition; no intentional asset removal",
+    "preconditions": [
+      "fresh account state; completed dispatches or accrued cafeteria/mission rewards"
+    ],
+    "call_order": [
+      "query pre-state",
+      "one claim attempt",
+      "query post-state; no retry on uncertain result"
+    ],
+    "validation": [
+      {
+        "kind": "online-claim",
+        "result": "business success with actual rewards",
+        "checked_at": "2026-11-15T10:24:55.636181+08:00",
+        "branches": [
+          {
+            "dispatch_id": [
+              2,
+              12,
+              21,
+              1022,
+              1031,
+              1033
+            ]
+          }
+        ],
+        "evidence": "local-validation/2026-11-15/startup-validation/rewards/action-ledger.private.json"
+      }
+    ]
+  },
+  "/CafeteriaCumulativeReward": {
+    "implementation_scope": "existing no-cost reward implementation; current claim branch verified",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "resource_effect": "reward acquisition; no intentional asset removal",
+    "preconditions": [
+      "fresh account state; completed dispatches or accrued cafeteria/mission rewards"
+    ],
+    "call_order": [
+      "query pre-state",
+      "one claim attempt",
+      "query post-state; no retry on uncertain result"
+    ],
+    "validation": [
+      {
+        "kind": "online-claim",
+        "result": "business success with actual rewards",
+        "checked_at": "2026-11-15T10:24:55.636181+08:00",
+        "branches": [
+          {
+            "seq": 1794709488
+          }
+        ],
+        "evidence": "local-validation/2026-11-15/startup-validation/rewards/action-ledger.private.json"
+      }
+    ]
+  },
+  "/MissionClear": {
+    "implementation_scope": "existing no-cost reward implementation; current claim branch verified",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "resource_effect": "reward acquisition; no intentional asset removal",
+    "preconditions": [
+      "fresh account state; completed dispatches or accrued cafeteria/mission rewards"
+    ],
+    "call_order": [
+      "query pre-state",
+      "one claim attempt",
+      "query post-state; no retry on uncertain result"
+    ],
+    "validation": [
+      {
+        "kind": "online-claim",
+        "result": "business success with actual rewards",
+        "checked_at": "2026-11-15T10:24:55.636181+08:00",
+        "branches": [
+          {
+            "seq": 1794709490,
+            "is_all": true,
+            "group_id": 1
+          },
+          {
+            "seq": 1794709492,
+            "is_all": true,
+            "group_type": 1,
+            "group_id": 2
+          }
+        ],
+        "evidence": "local-validation/2026-11-15/startup-validation/rewards/action-ledger.private.json"
+      }
+    ]
+  }
+}

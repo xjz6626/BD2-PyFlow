@@ -1,0 +1,652 @@
+{
+  "client_version": "2.38.11",
+  "assembly_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+  "routes": [
+    {
+      "name": "EquipOptionReRoll",
+      "path": "/EquipOptionReRoll",
+      "method": "PUT",
+      "python_method": "equip_option_re_roll",
+      "module": "equipment",
+      "request": "EquipOptionReRollRequest",
+      "response": "EquipOptionReRollResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "equip_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "main_opt_lock",
+          "number": 3,
+          "wire_type": "TYPE_BOOL",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "sub_opt_lock",
+          "number": 4,
+          "wire_type": "TYPE_BOOL",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "consume_item",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "reroll_type",
+          "number": 6,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "main_option",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipOptionInfo"
+        },
+        {
+          "name": "sub_option",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipOptionInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060070BC"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+          "method": "ὯὬὧὩὫὠὪὧὣὧὫ",
+          "token": "0x060070BC",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.EquipOptionReRollRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.EquipOptionReRollRequest::set_EquipInvenIndex(System.Int64)",
+            "System.Void Proto.Net.EquipOptionReRollRequest::set_RerollType(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060070BC",
+              "type": "EquipmentUpgradeUI",
+              "method": "ὣὨὠὩὫὡὨὬὤὢὨ",
+              "token": "0x0600AB7B",
+              "il_offset": 126
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "EquipOptionReRollConfirm",
+      "path": "/EquipOptionReRollConfirm",
+      "method": "PUT",
+      "python_method": "equip_option_re_roll_confirm",
+      "module": "equipment",
+      "request": "EquipOptionReRollConfirmRequest",
+      "response": "EquipOptionReRollConfirmResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "equip_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "is_confirm",
+          "number": 3,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "equip_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "char_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.CharDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060070BE"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+          "method": "ὯὣὥὧὧὫὠὤὬὭὢ",
+          "token": "0x060070BE",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.EquipOptionReRollConfirmRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.EquipOptionReRollConfirmRequest::set_EquipInvenIndex(System.Int64)",
+            "System.Void Proto.Net.EquipOptionReRollConfirmRequest::set_IsConfirm(System.Boolean)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060070BE",
+              "type": "EquipmentOptionConfirmPopupUI",
+              "method": "ὯὤὮὧὩὣὠὨὢὦὭ",
+              "token": "0x0600AABA",
+              "il_offset": 14
+            },
+            {
+              "builder_token": "0x060070BE",
+              "type": "EquipmentOptionConfirmPopupUI",
+              "method": "ὩὤὯὧὦὩὯὢὤὣὢ",
+              "token": "0x0600AABB",
+              "il_offset": 14
+            },
+            {
+              "builder_token": "0x060070BE",
+              "type": "EquipmentUpgradeUI",
+              "method": "ὣὫὦὡὧὢὩὡὭὩὠ",
+              "token": "0x0600ABAB",
+              "il_offset": 12
+            },
+            {
+              "builder_token": "0x060070BE",
+              "type": "EquipmentUpgradeUI",
+              "method": "ὥὡὩὪὠὠὯὪὡὯὠ",
+              "token": "0x0600ABAC",
+              "il_offset": 12
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MyRoomSearchRecommend",
+      "path": "/MyRoomSearchRecommend",
+      "method": "PUT",
+      "python_method": "my_room_search_recommend",
+      "module": "housing",
+      "request": "MyRoomSearchRecommendRequest",
+      "response": "MyRoomSearchRecommendResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "wire_type": "TYPE_ENUM",
+          "repeated": false,
+          "type_name": ".proto.net.Define_MyRoomRecommendType"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "room_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MyRoomUserInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007A97"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὡὦὯὦὯὠὣὩὩὨὠ",
+          "token": "0x06007A97",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MyRoomSearchRecommendRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MyRoomSearchRecommendRequest::set_Type(Proto.Net.Define_MyRoomRecommendType)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007A97",
+              "type": "ὭὤὯὩὧὦὡὤὫὥὣ/ὠὠὩὥὭὢὬὨὭὦὥ",
+              "method": "MoveNext",
+              "token": "0x06007B48",
+              "il_offset": 59
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MyRoomLike",
+      "path": "/MyRoomLike",
+      "method": "PUT",
+      "python_method": "my_room_like",
+      "module": "housing",
+      "request": "MyRoomLikeRequest",
+      "response": "MyRoomLikeResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "target_owner_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "monthly_count",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "total_count",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "date",
+          "number": 3,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007AA7"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὢὬὠὪὣὦὧὢὬὤὠ",
+          "token": "0x06007AA7",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MyRoomLikeRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MyRoomLikeRequest::set_TargetOwnerIndex(System.Int64)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007AA7",
+              "type": "MyRoomUI",
+              "method": "AddLike",
+              "token": "0x06012046",
+              "il_offset": 112
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "QuestAccept",
+      "path": "/QuestAccept",
+      "method": "PUT",
+      "python_method": "quest_accept",
+      "module": "map",
+      "request": "QuestAcceptRequest",
+      "response": "QuestAcceptResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "quest_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "pack_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "quest_level",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "quest_opt",
+          "number": 5,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "is_retry",
+          "number": 6,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "is_battle_skip",
+          "number": 7,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "quest_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.QuestDBInfo"
+        },
+        {
+          "name": "char_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CharDBInfo"
+        },
+        {
+          "name": "deck_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.DeckDBInfo"
+        },
+        {
+          "name": "give_quest_item",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "quest_retry_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.QuestRetryDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007C72",
+        "0x06007C73",
+        "0x06007C74"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὣὮὨὡὥὥὡὮὯὥὮ",
+          "method": "ὬὥὦὬὠὤὣὨὮὨὧ",
+          "token": "0x06007C72",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.QuestAcceptRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_PackId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestLevel(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestOpt(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsRetry(System.Boolean)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsBattleSkip(System.Boolean)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007C72",
+              "type": "QuestAcceptPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012885",
+              "il_offset": 279
+            },
+            {
+              "builder_token": "0x06007C72",
+              "type": "QuestAcceptPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012885",
+              "il_offset": 344
+            },
+            {
+              "builder_token": "0x06007C72",
+              "type": "QuestPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012954",
+              "il_offset": 505
+            },
+            {
+              "builder_token": "0x06007C72",
+              "type": "QuestPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012954",
+              "il_offset": 1099
+            },
+            {
+              "builder_token": "0x06007C72",
+              "type": "QuestReplayPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012974",
+              "il_offset": 192
+            }
+          ]
+        },
+        {
+          "type": "ὣὮὨὡὥὥὡὮὯὥὮ",
+          "method": "ὭὧὧὤὫὤὠὢὯὢὠ",
+          "token": "0x06007C73",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.QuestAcceptRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_PackId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestLevel(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestOpt(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsRetry(System.Boolean)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsBattleSkip(System.Boolean)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007C73",
+              "type": "QuestBoardLoopScrollItem",
+              "method": "OnClick",
+              "token": "0x06012837",
+              "il_offset": 282
+            },
+            {
+              "builder_token": "0x06007C73",
+              "type": "QuestPopupUI",
+              "method": "OnClickUI",
+              "token": "0x06012954",
+              "il_offset": 730
+            }
+          ]
+        },
+        {
+          "type": "ὣὮὨὡὥὥὡὮὯὥὮ",
+          "method": "ὬὥὦὬὠὤὣὨὮὨὧ",
+          "token": "0x06007C74",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.QuestAcceptRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_PackId(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestLevel(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_QuestOpt(System.Int32)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsRetry(System.Boolean)",
+            "System.Void Proto.Net.QuestAcceptRequest::set_IsBattleSkip(System.Boolean)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007C74",
+              "type": "QuestBoardLoopScrollItem/ὪὧὤὬὩὫὯὩὦὦὩ",
+              "method": "ὠὥὮὪὢὤὩὧὬὬὩ",
+              "token": "0x0601284B",
+              "il_offset": 40
+            },
+            {
+              "builder_token": "0x06007C74",
+              "type": "QuickMenuCommonButton",
+              "method": "ὢὫὡὠὭὧὫὩὧὤὨ",
+              "token": "0x06012B3A",
+              "il_offset": 1455
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MissionUpdate",
+      "path": "/MissionUpdate",
+      "method": "PUT",
+      "python_method": "mission_update",
+      "module": "missions",
+      "request": "MissionUpdateRequest",
+      "response": "MissionUpdateResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "update_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MissionUpdateInfo"
+        }
+      ],
+      "response_fields": [],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060079EF"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+          "method": "ὢὤὥὬὯὨὡὪὮὬὭ",
+          "token": "0x060079EF",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MissionUpdateRequest::set_Seq(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060079EF",
+              "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+              "method": "ὮὯὧὪὥὥὢὦὤὧὡ",
+              "token": "0x06007A0B",
+              "il_offset": 255
+            },
+            {
+              "builder_token": "0x060079EF",
+              "type": "ὦὢὪὣὧὠὩὫὧὠὡ/ὬὡὫὯὪὦὡὣὫὥὫ",
+              "method": "ὮὡὫὮὧὠὠὧὩὦὨ",
+              "token": "0x06007A28",
+              "il_offset": 155
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current account state and versioned design tables",
+        "bounded reviewed workflow; single send and postcheck"
+      ],
+      "observed_preceding_paths": []
+    }
+  ]
+}

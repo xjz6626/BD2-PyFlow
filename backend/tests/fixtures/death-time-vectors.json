@@ -1,0 +1,2865 @@
+{
+  "kind": "Original client DeathTime 13E2/13E5 and stat accumulator CE6; design getter injected, initial level/parity explicit",
+  "cases": [
+    {
+      "value": 0.1,
+      "initial_level": 1,
+      "id": 0,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 0.1,
+          "defense": -0.1,
+          "attack": 0.1,
+          "elapsed": 0,
+          "magic_defense": -0.1,
+          "op": "initial"
+        },
+        {
+          "magic": 0.1,
+          "defense": -0.1,
+          "attack": 0.1,
+          "elapsed": 1,
+          "magic_defense": -0.1,
+          "op": "tick"
+        },
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 0,
+          "magic_defense": -0.2,
+          "op": "tick"
+        },
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 1,
+          "magic_defense": -0.2,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 0,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 1,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 0,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.1,
+      "initial_level": 1,
+      "id": 1,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 0.1,
+          "defense": -0.1,
+          "attack": 0.1,
+          "elapsed": 1,
+          "magic_defense": -0.1,
+          "op": "initial"
+        },
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 0,
+          "magic_defense": -0.2,
+          "op": "tick"
+        },
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 1,
+          "magic_defense": -0.2,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 0,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 1,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 0,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 1,
+          "magic_defense": -0.7,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.1,
+      "initial_level": 2,
+      "id": 2,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 0,
+          "magic_defense": -0.2,
+          "op": "initial"
+        },
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 1,
+          "magic_defense": -0.2,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 0,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 1,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 0,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 1,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.1,
+      "initial_level": 2,
+      "id": 3,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 0.2,
+          "defense": -0.2,
+          "attack": 0.2,
+          "elapsed": 1,
+          "magic_defense": -0.2,
+          "op": "initial"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 0,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.30000000000000004,
+          "defense": -0.30000000000000004,
+          "attack": 0.30000000000000004,
+          "elapsed": 1,
+          "magic_defense": -0.30000000000000004,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 0,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 1,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.1,
+      "initial_level": 4,
+      "id": 4,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 0,
+          "magic_defense": -0.4,
+          "op": "initial"
+        },
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 1,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.9999999999999999,
+          "defense": -0.9999999999999999,
+          "attack": 0.9999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.9999999999999999,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.1,
+      "initial_level": 4,
+      "id": 5,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 0.4,
+          "defense": -0.4,
+          "attack": 0.4,
+          "elapsed": 1,
+          "magic_defense": -0.4,
+          "op": "initial"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 0,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.5,
+          "defense": -0.5,
+          "attack": 0.5,
+          "elapsed": 1,
+          "magic_defense": -0.5,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 0,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7,
+          "defense": -0.7,
+          "attack": 0.7,
+          "elapsed": 1,
+          "magic_defense": -0.7,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.7999999999999999,
+          "defense": -0.7999999999999999,
+          "attack": 0.7999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.7999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.9999999999999999,
+          "defense": -0.9999999999999999,
+          "attack": 0.9999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.9999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.9999999999999999,
+          "defense": -0.9999999999999999,
+          "attack": 0.9999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.9999999999999999,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 1,
+      "id": 6,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 0.3,
+          "defense": -0.3,
+          "attack": 0.3,
+          "elapsed": 0,
+          "magic_defense": -0.3,
+          "op": "initial"
+        },
+        {
+          "magic": 0.3,
+          "defense": -0.3,
+          "attack": 0.3,
+          "elapsed": 1,
+          "magic_defense": -0.3,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 0,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 1,
+      "id": 7,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 0.3,
+          "defense": -0.3,
+          "attack": 0.3,
+          "elapsed": 1,
+          "magic_defense": -0.3,
+          "op": "initial"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 0,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 1,
+          "magic_defense": -2.1,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 2,
+      "id": 8,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 0,
+          "magic_defense": -0.6,
+          "op": "initial"
+        },
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 0,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 1,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 0,
+          "magic_defense": -2.4,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 2,
+      "id": 9,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 0.6,
+          "defense": -0.6,
+          "attack": 0.6,
+          "elapsed": 1,
+          "magic_defense": -0.6,
+          "op": "initial"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 0,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 0.8999999999999999,
+          "defense": -0.8999999999999999,
+          "attack": 0.8999999999999999,
+          "elapsed": 1,
+          "magic_defense": -0.8999999999999999,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 0,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 1,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 0,
+          "magic_defense": -2.4,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 1,
+          "magic_defense": -2.4,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 4,
+      "id": 10,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 0,
+          "magic_defense": -1.2,
+          "op": "initial"
+        },
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 1,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 0,
+          "magic_defense": -2.4,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 1,
+          "magic_defense": -2.4,
+          "op": "tick"
+        },
+        {
+          "magic": 2.6999999999999997,
+          "defense": -2.6999999999999997,
+          "attack": 2.6999999999999997,
+          "elapsed": 0,
+          "magic_defense": -2.6999999999999997,
+          "op": "tick"
+        },
+        {
+          "magic": 2.6999999999999997,
+          "defense": -2.6999999999999997,
+          "attack": 2.6999999999999997,
+          "elapsed": 1,
+          "magic_defense": -2.6999999999999997,
+          "op": "tick"
+        },
+        {
+          "magic": 2.9999999999999996,
+          "defense": -2.9999999999999996,
+          "attack": 2.9999999999999996,
+          "elapsed": 0,
+          "magic_defense": -2.9999999999999996,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 0.3,
+      "initial_level": 4,
+      "id": 11,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 1.2,
+          "defense": -1.2,
+          "attack": 1.2,
+          "elapsed": 1,
+          "magic_defense": -1.2,
+          "op": "initial"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 0,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.5,
+          "defense": -1.5,
+          "attack": 1.5,
+          "elapsed": 1,
+          "magic_defense": -1.5,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 0,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 1.8,
+          "defense": -1.8,
+          "attack": 1.8,
+          "elapsed": 1,
+          "magic_defense": -1.8,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 0,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.1,
+          "defense": -2.1,
+          "attack": 2.1,
+          "elapsed": 1,
+          "magic_defense": -2.1,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 0,
+          "magic_defense": -2.4,
+          "op": "tick"
+        },
+        {
+          "magic": 2.4,
+          "defense": -2.4,
+          "attack": 2.4,
+          "elapsed": 1,
+          "magic_defense": -2.4,
+          "op": "tick"
+        },
+        {
+          "magic": 2.6999999999999997,
+          "defense": -2.6999999999999997,
+          "attack": 2.6999999999999997,
+          "elapsed": 0,
+          "magic_defense": -2.6999999999999997,
+          "op": "tick"
+        },
+        {
+          "magic": 2.6999999999999997,
+          "defense": -2.6999999999999997,
+          "attack": 2.6999999999999997,
+          "elapsed": 1,
+          "magic_defense": -2.6999999999999997,
+          "op": "tick"
+        },
+        {
+          "magic": 2.9999999999999996,
+          "defense": -2.9999999999999996,
+          "attack": 2.9999999999999996,
+          "elapsed": 0,
+          "magic_defense": -2.9999999999999996,
+          "op": "tick"
+        },
+        {
+          "magic": 2.9999999999999996,
+          "defense": -2.9999999999999996,
+          "attack": 2.9999999999999996,
+          "elapsed": 1,
+          "magic_defense": -2.9999999999999996,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 1,
+      "id": 12,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 1.0,
+          "defense": -1.0,
+          "attack": 1.0,
+          "elapsed": 0,
+          "magic_defense": -1.0,
+          "op": "initial"
+        },
+        {
+          "magic": 1.0,
+          "defense": -1.0,
+          "attack": 1.0,
+          "elapsed": 1,
+          "magic_defense": -1.0,
+          "op": "tick"
+        },
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 0,
+          "magic_defense": -2.0,
+          "op": "tick"
+        },
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 1,
+          "magic_defense": -2.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 0,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 1,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 0,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 1,
+      "id": 13,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 1.0,
+          "defense": -1.0,
+          "attack": 1.0,
+          "elapsed": 1,
+          "magic_defense": -1.0,
+          "op": "initial"
+        },
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 0,
+          "magic_defense": -2.0,
+          "op": "tick"
+        },
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 1,
+          "magic_defense": -2.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 0,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 1,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 0,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 2,
+      "id": 14,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 0,
+          "magic_defense": -2.0,
+          "op": "initial"
+        },
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 1,
+          "magic_defense": -2.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 0,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 1,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 0,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 0,
+          "magic_defense": -8.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 2,
+      "id": 15,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 2.0,
+          "defense": -2.0,
+          "attack": 2.0,
+          "elapsed": 1,
+          "magic_defense": -2.0,
+          "op": "initial"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 0,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 3.0,
+          "defense": -3.0,
+          "attack": 3.0,
+          "elapsed": 1,
+          "magic_defense": -3.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 0,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 0,
+          "magic_defense": -8.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 1,
+          "magic_defense": -8.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 4,
+      "id": 16,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 0,
+          "magic_defense": -4.0,
+          "op": "initial"
+        },
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 0,
+          "magic_defense": -8.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 1,
+          "magic_defense": -8.0,
+          "op": "tick"
+        },
+        {
+          "magic": 9.0,
+          "defense": -9.0,
+          "attack": 9.0,
+          "elapsed": 0,
+          "magic_defense": -9.0,
+          "op": "tick"
+        },
+        {
+          "magic": 9.0,
+          "defense": -9.0,
+          "attack": 9.0,
+          "elapsed": 1,
+          "magic_defense": -9.0,
+          "op": "tick"
+        },
+        {
+          "magic": 10.0,
+          "defense": -10.0,
+          "attack": 10.0,
+          "elapsed": 0,
+          "magic_defense": -10.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.0,
+      "initial_level": 4,
+      "id": 17,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 4.0,
+          "defense": -4.0,
+          "attack": 4.0,
+          "elapsed": 1,
+          "magic_defense": -4.0,
+          "op": "initial"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 0,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 5.0,
+          "defense": -5.0,
+          "attack": 5.0,
+          "elapsed": 1,
+          "magic_defense": -5.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 0,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 6.0,
+          "defense": -6.0,
+          "attack": 6.0,
+          "elapsed": 1,
+          "magic_defense": -6.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 0,
+          "magic_defense": -8.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.0,
+          "defense": -8.0,
+          "attack": 8.0,
+          "elapsed": 1,
+          "magic_defense": -8.0,
+          "op": "tick"
+        },
+        {
+          "magic": 9.0,
+          "defense": -9.0,
+          "attack": 9.0,
+          "elapsed": 0,
+          "magic_defense": -9.0,
+          "op": "tick"
+        },
+        {
+          "magic": 9.0,
+          "defense": -9.0,
+          "attack": 9.0,
+          "elapsed": 1,
+          "magic_defense": -9.0,
+          "op": "tick"
+        },
+        {
+          "magic": 10.0,
+          "defense": -10.0,
+          "attack": 10.0,
+          "elapsed": 0,
+          "magic_defense": -10.0,
+          "op": "tick"
+        },
+        {
+          "magic": 10.0,
+          "defense": -10.0,
+          "attack": 10.0,
+          "elapsed": 1,
+          "magic_defense": -10.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 1,
+      "id": 18,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 1.75,
+          "defense": -1.75,
+          "attack": 1.75,
+          "elapsed": 0,
+          "magic_defense": -1.75,
+          "op": "initial"
+        },
+        {
+          "magic": 1.75,
+          "defense": -1.75,
+          "attack": 1.75,
+          "elapsed": 1,
+          "magic_defense": -1.75,
+          "op": "tick"
+        },
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 0,
+          "magic_defense": -3.5,
+          "op": "tick"
+        },
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 1,
+          "magic_defense": -3.5,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 0,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 1,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 1,
+      "id": 19,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 1.75,
+          "defense": -1.75,
+          "attack": 1.75,
+          "elapsed": 1,
+          "magic_defense": -1.75,
+          "op": "initial"
+        },
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 0,
+          "magic_defense": -3.5,
+          "op": "tick"
+        },
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 1,
+          "magic_defense": -3.5,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 0,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 1,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 1,
+          "magic_defense": -12.25,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 2,
+      "id": 20,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 0,
+          "magic_defense": -3.5,
+          "op": "initial"
+        },
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 1,
+          "magic_defense": -3.5,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 0,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 1,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 1,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 0,
+          "magic_defense": -14.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 2,
+      "id": 21,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 3.5,
+          "defense": -3.5,
+          "attack": 3.5,
+          "elapsed": 1,
+          "magic_defense": -3.5,
+          "op": "initial"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 0,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 5.25,
+          "defense": -5.25,
+          "attack": 5.25,
+          "elapsed": 1,
+          "magic_defense": -5.25,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 1,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 0,
+          "magic_defense": -14.0,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 1,
+          "magic_defense": -14.0,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 4,
+      "id": 22,
+      "initial_elapsed": 0,
+      "steps": [
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 0,
+          "magic_defense": -7.0,
+          "op": "initial"
+        },
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 1,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 0,
+          "magic_defense": -14.0,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 1,
+          "magic_defense": -14.0,
+          "op": "tick"
+        },
+        {
+          "magic": 15.75,
+          "defense": -15.75,
+          "attack": 15.75,
+          "elapsed": 0,
+          "magic_defense": -15.75,
+          "op": "tick"
+        },
+        {
+          "magic": 15.75,
+          "defense": -15.75,
+          "attack": 15.75,
+          "elapsed": 1,
+          "magic_defense": -15.75,
+          "op": "tick"
+        },
+        {
+          "magic": 17.5,
+          "defense": -17.5,
+          "attack": 17.5,
+          "elapsed": 0,
+          "magic_defense": -17.5,
+          "op": "tick"
+        }
+      ]
+    },
+    {
+      "value": 1.75,
+      "initial_level": 4,
+      "id": 23,
+      "initial_elapsed": 1,
+      "steps": [
+        {
+          "magic": 7.0,
+          "defense": -7.0,
+          "attack": 7.0,
+          "elapsed": 1,
+          "magic_defense": -7.0,
+          "op": "initial"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 0,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 8.75,
+          "defense": -8.75,
+          "attack": 8.75,
+          "elapsed": 1,
+          "magic_defense": -8.75,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 0,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 10.5,
+          "defense": -10.5,
+          "attack": 10.5,
+          "elapsed": 1,
+          "magic_defense": -10.5,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 0,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 12.25,
+          "defense": -12.25,
+          "attack": 12.25,
+          "elapsed": 1,
+          "magic_defense": -12.25,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 0,
+          "magic_defense": -14.0,
+          "op": "tick"
+        },
+        {
+          "magic": 14.0,
+          "defense": -14.0,
+          "attack": 14.0,
+          "elapsed": 1,
+          "magic_defense": -14.0,
+          "op": "tick"
+        },
+        {
+          "magic": 15.75,
+          "defense": -15.75,
+          "attack": 15.75,
+          "elapsed": 0,
+          "magic_defense": -15.75,
+          "op": "tick"
+        },
+        {
+          "magic": 15.75,
+          "defense": -15.75,
+          "attack": 15.75,
+          "elapsed": 1,
+          "magic_defense": -15.75,
+          "op": "tick"
+        },
+        {
+          "magic": 17.5,
+          "defense": -17.5,
+          "attack": 17.5,
+          "elapsed": 0,
+          "magic_defense": -17.5,
+          "op": "tick"
+        },
+        {
+          "magic": 17.5,
+          "defense": -17.5,
+          "attack": 17.5,
+          "elapsed": 1,
+          "magic_defense": -17.5,
+          "op": "tick"
+        }
+      ]
+    }
+  ],
+  "game_requests": 0,
+  "zero_counter_no_context": true,
+  "shield_cases": [
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 0,
+      "damage": 0
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 1,
+      "damage": 1
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 29,
+      "damage": 29
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 30,
+      "damage": 30
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 31,
+      "damage": 31
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 100,
+      "damage": 100
+    },
+    {
+      "remaining": 0,
+      "energy": 0,
+      "unabsorbed": 101,
+      "damage": 101
+    },
+    {
+      "remaining": 1,
+      "energy": 1,
+      "unabsorbed": 0,
+      "damage": 0
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 0,
+      "damage": 1
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 28,
+      "damage": 29
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 29,
+      "damage": 30
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 30,
+      "damage": 31
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 99,
+      "damage": 100
+    },
+    {
+      "remaining": 0,
+      "energy": 1,
+      "unabsorbed": 100,
+      "damage": 101
+    },
+    {
+      "remaining": 30,
+      "energy": 30,
+      "unabsorbed": 0,
+      "damage": 0
+    },
+    {
+      "remaining": 29,
+      "energy": 30,
+      "unabsorbed": 0,
+      "damage": 1
+    },
+    {
+      "remaining": 1,
+      "energy": 30,
+      "unabsorbed": 0,
+      "damage": 29
+    },
+    {
+      "remaining": 0,
+      "energy": 30,
+      "unabsorbed": 0,
+      "damage": 30
+    },
+    {
+      "remaining": 0,
+      "energy": 30,
+      "unabsorbed": 1,
+      "damage": 31
+    },
+    {
+      "remaining": 0,
+      "energy": 30,
+      "unabsorbed": 70,
+      "damage": 100
+    },
+    {
+      "remaining": 0,
+      "energy": 30,
+      "unabsorbed": 71,
+      "damage": 101
+    },
+    {
+      "remaining": 100,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 0
+    },
+    {
+      "remaining": 99,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 1
+    },
+    {
+      "remaining": 71,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 29
+    },
+    {
+      "remaining": 70,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 30
+    },
+    {
+      "remaining": 69,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 31
+    },
+    {
+      "remaining": 0,
+      "energy": 100,
+      "unabsorbed": 0,
+      "damage": 100
+    },
+    {
+      "remaining": 0,
+      "energy": 100,
+      "unabsorbed": 1,
+      "damage": 101
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "updated_at": "2026-11-15T16:04:09.299349+08:00",
+  "scope": "installed client 2.38.11 friendship and dating, with separately identified obsolete partner claims",
+  "client_version": "2.38.11",
+  "assembly_sha256": "35d67a3f7c420d8975a49a84ab08b35ff055e91ccaec20c797d9e5eb7c4afe50",
+  "implementation": {
+    "source_inventory_related_routes": 13,
+    "bound_routes": 13,
+    "captured_route_manifest_unchanged_count": 149,
+    "additional_source_reversed_routes": 6,
+    "merged_callable_routes": 155,
+    "business_entry": "backend/relationship_module.py:RelationshipService",
+    "cli": "backend/relationship_cli.py",
+    "main_menu_option": 12,
+    "implemented": [
+      "ordinary_counseling",
+      "quick_counseling",
+      "daily_server_reset",
+      "free_and_stacked_ap",
+      "friendship_caps_ownership_awakening_potential",
+      "gift_selection_inventory_exp_and_cap",
+      "special_episode_unlock_and_claim",
+      "dating_first_meeting",
+      "chat_choices_single_zero_and_double_text_ids",
+      "pre_meeting_post_chat_state_machine",
+      "regular_and_extra_episodes",
+      "message_gift_and_duplicate_prevention",
+      "dating_ap_purchase_prices_daily_limit",
+      "legacy_partner_stage_and_story_eligibility",
+      "single_send_mutations_post_state_checks_durable_receipts"
+    ],
+    "unsupported_mechanism_policy": "raise before sending; never supply guessed values or fabricated rewards"
+  },
+  "validation": {
+    "unit_and_regression_tests_passed": 149,
+    "protocol_descriptor_comparison": {
+      "routes": 13,
+      "transitive_messages": 46,
+      "field_contracts": 179,
+      "descriptor_sha256": "84af9dc30b28f8a972d4aa090771067d32f2f9216524bd68401189926bb7a9cf"
+    },
+    "source_derived_current_table_probes": {
+      "episodes": 184,
+      "messages": 5292,
+      "message_groups": 352,
+      "source_derived_state_probes": 11288,
+      "actions": {
+        "DatingMessageUpdate": 10920,
+        "DatingEpisodeClear": 336,
+        "done": 32
+      },
+      "selection_cases": {
+        "zero_wire_choice": 10920
+      },
+      "original_il_differential_comparisons": 0
+    },
+    "new_original_il_differential_comparisons": 0,
+    "online_related_routes_success": 11,
+    "online_routes_without_success": [
+      "CharPartnerReward",
+      "CharPartnerStoryReward"
+    ],
+    "post_state_verified_mutations": {
+      "FriendshipCounseling": 1,
+      "FriendshipGift": 1,
+      "FriendshipSpecialEpisodeClear": 1,
+      "DatingMessageUpdate": 102,
+      "DatingEpisodeClear": 4,
+      "DatingApBuy": 1,
+      "DatingMessageReward": 1
+    },
+    "verified_mutation_total": 111,
+    "complete_online_dating_chapters": 4,
+    "online_episode_advances": {
+      "9": [
+        1,
+        2
+      ],
+      "1": [
+        10,
+        13
+      ]
+    },
+    "complete_workflow_checks_passed": 14,
+    "business_rejections": 1,
+    "business_rejection_resolution": "single-answer select_text_id must be zero; D035 reversed and fixed; unchanged server position confirmed",
+    "uncertain_dating_transport_mutations": 1,
+    "uncertain_mutation_resolution": "queried unchanged progress, resumed from current state with fresh login; never automatically retried",
+    "resource_changes": {
+      "free_friendship_ap": -1,
+      "gift_7007": -1,
+      "free_dating_ap": -1,
+      "dating_ap_purchased": 3,
+      "purchased_dating_ap_consumed": 3,
+      "deco_coin_spent": 150,
+      "deco_coin_reward": 200,
+      "deco_coin_net": 50,
+      "free_jewelry_reward": 280,
+      "jewelry_spent": 0
+    },
+    "not_live_validated_variants": [
+      "quick_counseling_requires_five_read_sessions",
+      "absolute_max_level_free_replay",
+      "first_meeting",
+      "new_costume_free_ap_only",
+      "two_actual_answer_text_ids",
+      "free_jewelry_payment",
+      "legacy_partner_stage_reward",
+      "legacy_partner_story_reward"
+    ]
+  },
+  "current_account_conditions": {
+    "free_counseling_ap": 0,
+    "free_dating_ap": 0,
+    "stacked_dating_ap": 0,
+    "dating_daily_purchase_count": 3,
+    "dating_daily_purchase_limit": 3,
+    "quick_counseling_eligible_costumes": 0,
+    "legacy_partner_reward_candidates": 0
+  },
+  "evidence": {
+    "root": "local-validation/2026-11-15/relationships",
+    "source_index": "local-validation/2026-11-15/relationships/source-index.json",
+    "raw_data_policy": "ignored local files; no credentials in reports",
+    "verification_report": "local-validation/2026-11-15/relationships/offline-and-live-verification.private.json",
+    "initial_status": "20261115-153759-577041",
+    "final_status": "20261115-155506-430374",
+    "successful_main_dating": "20261115-154813-677678",
+    "successful_extras": "20261115-155132-939109",
+    "do_not_replay_completed_consuming_runs": true
+  },
+  "completion_statement": "Current business workflows implemented and usable; ordinary and extra dating completed online. Do not equate implementation or table probes with live validation of every conditional branch."
+}

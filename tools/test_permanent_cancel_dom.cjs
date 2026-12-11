@@ -1,0 +1,43 @@
+'use strict';
+// Offline UI contract only. No browser automation, HTTP or game mutation.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const {JSDOM,VirtualConsole}=require(path.join(root,'local-validation/2026-11-16/ui-test/node_modules/jsdom'));
+const errors=[],checks=[],sink=new VirtualConsole();sink.on('jsdomError',e=>errors.push(e.message));
+const html=fs.readFileSync(path.join(root,'backend/templates/index.html'),'utf8');
+const dom=new JSDOM(html,{url:'http://127.0.0.1:8772/',runScripts:'outside-only',virtualConsole:sink}),w=dom.window;
+const run=s=>vm.runInContext(s,dom.getInternalVMContext());
+w.fetch=async()=>{throw Error('Unexpected network request');};
+w.HTMLDialogElement.prototype.showModal=function(){this.open=true;};
+w.HTMLDialogElement.prototype.close=function(){this.open=false;};
+run(fs.readFileSync(path.join(root,'backend/static/app.js'),'utf8').replace(/^init\(\)\.catch\(e=>notice\(e\.message\)\);\s*$/m,''));
+for(const m of html.matchAll(/<script src="\/static\/([^"]+)" defer><\/script>/g))if(m[1]!=='app.js')run(fs.readFileSync(path.join(root,'backend/static',m[1]),'utf8'));
+run("state.login={authenticated:true};state.jobs=[];state.active=null;state.reconciliation=true;state.submissionUnknown=false;var sent=[];prepare=async(kind,name,parameters={})=>{sent.push({kind,name,parameters});};");
+const buttons=()=>[...w.document.querySelectorAll('#running-detail button')],cancel=()=>w.document.querySelector('[data-permanent-cancel]');
+const check=(name,fn)=>{fn();checks.push(name);};
+function render(recovery){run('state.recovery='+JSON.stringify(recovery)+';renderRunning();');}
+(async()=>{
+render({operation:'permanent',action:'permanent_check',can_resume:true,resume_action:'permanent_resume'});
+check('Existing original resume remains separate; unproven cancellation is hidden',()=>{assert(!cancel());assert(buttons().some(b=>b.textContent.includes('继续')));});
+render({operation:'permanent',action:'permanent_check',can_resume:false,can_cancel:true,cancel_action:'permanent_cancel',cancel_label:'放弃原场（不结算胜利）',cancel_reason:'仅放弃绑定的原场。'});
+check('Only proven permanent case displays explicit nonwinning cancellation',()=>{assert(cancel());assert(cancel().textContent.includes('不结算胜利'));assert(w.document.getElementById('running-detail').textContent.includes('仅放弃绑定的原场'));});
+cancel().click();await new Promise(r=>setImmediate(r));
+check('Cancellation prepares exactly its separate action without custom result',()=>{assert.deepEqual(JSON.parse(run('JSON.stringify(sent)')),[{kind:'action',name:'permanent_cancel',parameters:{}}]);});
+run('state.login.authenticated=false;renderRunning();');
+check('Logged-out cancellation stays disabled',()=>{assert(cancel().disabled);});
+run('state.login.authenticated=true;');
+render({operation:'arena',can_cancel:true,cancel_action:'permanent_cancel'});
+check('An unrelated recovery can never expose permanent cancellation',()=>{assert(!cancel());});
+render({operation:'permanent',can_cancel:false});
+check('A false cancellation guard hides the control',()=>{assert(!cancel());});
+render({operation:'exploration_battle',action:'exploration_battle_check',can_resume:false,can_cancel:true,cancel_action:'exploration_battle_cancel',cancel_label:'核对并取消未开始的探索原场',cancel_reason:'首Start被明确拒绝；取消不会重发原Start。'});
+check('A proven rejected exploration entry exposes its exact cancel action without resume',()=>{assert(cancel());assert(cancel().textContent.includes('未开始'));assert(!buttons().some(b=>b.textContent.includes('继续')));});
+cancel().click();await new Promise(r=>setImmediate(r));
+check('Exploration cancellation prepares exactly its own empty-parameter action',()=>{assert.deepEqual(JSON.parse(run('JSON.stringify(sent)')),[{kind:'action',name:'permanent_cancel',parameters:{}},{kind:'action',name:'exploration_battle_cancel',parameters:{}}]);});
+render({operation:'exploration_battle',action:'exploration_battle_check',can_resume:false,can_cancel:false});
+check('An unproven exploration rejection cannot expose cancellation',()=>{assert(!cancel());});
+run("state.jobs=[{id:'active',state:'running',requests:[]}];state.active='active';renderRunning();");
+check('Running jobs expose the normal stop control instead',()=>{assert(!cancel());assert(buttons().some(b=>b.textContent.includes('当前步骤后停止')));});
+check('No DOM errors or network requests ran',()=>{assert.deepEqual(errors,[]);});
+console.log(JSON.stringify({checks:checks.length,synthetic:true,http_requests:0,game_requests:0,browser_visual_qa:false}));
+})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,4443 @@
+{
+  "/LoginUser": {
+    "session_ids": [
+      6211
+    ],
+    "message_pairs": 1,
+    "request_type": "LoginUserRequest",
+    "response_type": "LoginUserResponse",
+    "request_fields": [
+      "access_token",
+      "bundle_option_type",
+      "country_code",
+      "env_info",
+      "language_sound_type",
+      "language_type",
+      "market_type",
+      "resource_download_type",
+      "screen_fix_type",
+      "seq",
+      "version"
+    ],
+    "response_fields": [
+      "auto_translate_flag",
+      "global_chat_flag",
+      "guild_base_info",
+      "reward_info_bundle",
+      "user_guild_info",
+      "user_info",
+      "visual_flag"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EventScheduleInfo": {
+    "session_ids": [
+      6212
+    ],
+    "message_pairs": 1,
+    "request_type": "EventScheduleInfoRequest",
+    "response_type": "EventScheduleInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "delayed_visibility_schedule_info",
+      "event_schedule_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/NoticeInfo": {
+    "session_ids": [
+      6214,
+      6217,
+      6835
+    ],
+    "message_pairs": 3,
+    "request_type": "NoticeInfoRequest",
+    "response_type": "NoticeInfoResponse",
+    "request_fields": [
+      "notice_last_seq",
+      "seq"
+    ],
+    "response_fields": [
+      "notice_info"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/LoginEvent": {
+    "session_ids": [
+      6218
+    ],
+    "message_pairs": 1,
+    "request_type": "LoginEventRequest",
+    "response_type": "LoginEventResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BalanceVersionCheck": {
+    "session_ids": [
+      6219
+    ],
+    "message_pairs": 1,
+    "request_type": "BalanceVersionCheckRequest",
+    "response_type": "BalanceVersionCheckResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/ScheduleInfo": {
+    "session_ids": [
+      6221
+    ],
+    "message_pairs": 1,
+    "request_type": "ScheduleInfoRequest",
+    "response_type": "ScheduleInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "regular_season_info",
+      "schedule_calculate_mile_seconds",
+      "schedule_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/ChargeCostInfo": {
+    "session_ids": [
+      6222
+    ],
+    "message_pairs": 1,
+    "request_type": "ChargeCostInfoRequest",
+    "response_type": "ChargeCostInfoResponse",
+    "request_fields": [
+      "element_type",
+      "seq"
+    ],
+    "response_fields": [
+      "cost_time_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipInfo": {
+    "session_ids": [
+      6224
+    ],
+    "message_pairs": 1,
+    "request_type": "EquipInfoRequest",
+    "response_type": "EquipInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "equip_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AchievementInfo": {
+    "session_ids": [
+      6228
+    ],
+    "message_pairs": 1,
+    "request_type": "AchievementInfoRequest",
+    "response_type": "AchievementInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "achievement_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EventHubInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "EventHubInfoRequest",
+    "response_type": "EventHubInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "event_hub_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MiniEventHubInfo": {
+    "session_ids": [
+      6229,
+      6832,
+      6859,
+      7242,
+      7303,
+      7442
+    ],
+    "message_pairs": 6,
+    "request_type": "MiniEventHubInfoRequest",
+    "response_type": "MiniEventHubInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 6,
+    "response_parsed": 6,
+    "business_codes": {
+      "0": 6
+    },
+    "response_results": {
+      "schema-match-empty": 6
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EventExchangeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "EventExchangeInfoRequest",
+    "response_type": "EventExchangeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/TutorialInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "TutorialInfoRequest",
+    "response_type": "TutorialInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "tutorial_clear_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DispatchInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "DispatchInfoRequest",
+    "response_type": "DispatchInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharPartnerInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CharPartnerInfoRequest",
+    "response_type": "CharPartnerInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MyLikeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MyLikeInfoRequest",
+    "response_type": "MyLikeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CommunityRewardInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CommunityRewardInfoRequest",
+    "response_type": "CommunityRewardInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "community_reward_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PersonalInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "PersonalInfoRequest",
+    "response_type": "PersonalInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/RootSortIdInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "RootSortIdInfoRequest",
+    "response_type": "RootSortIdInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "root_sort_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/LifeUserInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "LifeUserInfoRequest",
+    "response_type": "LifeUserInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/QuestMaxClearInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "QuestMaxClearInfoRequest",
+    "response_type": "QuestMaxClearInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "max_clear_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MonsterHuntScheduleInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MonsterHuntScheduleInfoRequest",
+    "response_type": "MonsterHuntScheduleInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "monster_hunt_schedule_info",
+      "season_history",
+      "start_regular_season"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MiniGameHubInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MiniGameHubInfoRequest",
+    "response_type": "MiniGameHubInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "mini_game_hub_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CashBonusInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CashBonusInfoRequest",
+    "response_type": "CashBonusInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DeckCostumeSettingInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "DeckCostumeSettingInfoRequest",
+    "response_type": "DeckCostumeSettingInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PrestigeSkinInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "PrestigeSkinInfoRequest",
+    "response_type": "PrestigeSkinInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "prestige_skin_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/IdCardPresetInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "IdCardPresetInfoRequest",
+    "response_type": "IdCardPresetInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AvatarShopWishListInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "AvatarShopWishListInfoRequest",
+    "response_type": "AvatarShopWishListInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipPresetInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "EquipPresetInfoRequest",
+    "response_type": "EquipPresetInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "char_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MyRoomItemInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MyRoomItemInfoRequest",
+    "response_type": "MyRoomItemInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "trophy_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EvilCastleTowerInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "EvilCastleTowerInfoRequest",
+    "response_type": "EvilCastleTowerInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/RecipeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "RecipeInfoRequest",
+    "response_type": "RecipeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "recipe_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DailyStoryInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "DailyStoryInfoRequest",
+    "response_type": "DailyStoryInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FireWorksInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FireWorksInfoRequest",
+    "response_type": "FireWorksInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/ColosseumUserInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "ColosseumUserInfoRequest",
+    "response_type": "ColosseumUserInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "base_info",
+      "season"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SpineInteractionAchievementInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "SpineInteractionAchievementInfoRequest",
+    "response_type": "SpineInteractionAchievementInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "spine_interaction_achievement_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MasterTitleInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MasterTitleInfoRequest",
+    "response_type": "MasterTitleInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "day",
+      "month",
+      "name"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FriendshipSpecialEpisodeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FriendshipSpecialEpisodeInfoRequest",
+    "response_type": "FriendshipSpecialEpisodeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MiniGameDefenseInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MiniGameDefenseInfoRequest",
+    "response_type": "MiniGameDefenseInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "event_schedule_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/TotalWarRewardState": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "TotalWarRewardStateRequest",
+    "response_type": "TotalWarRewardStateResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "is_obtainable_daily_reward"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CashMailInfo": {
+    "session_ids": [
+      6229,
+      7495,
+      7499
+    ],
+    "message_pairs": 3,
+    "request_type": "CashMailInfoRequest",
+    "response_type": "CashMailInfoResponse",
+    "request_fields": [
+      "select_count",
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-empty": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GuildRaidSeasonReward": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "GuildRaidSeasonRewardRequest",
+    "response_type": "GuildRaidSeasonRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FriendshipInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FriendshipInfoRequest",
+    "response_type": "FriendshipInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "counseling_info",
+      "friendship_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FishingCollectionInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FishingCollectionInfoRequest",
+    "response_type": "FishingCollectionInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "collection_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/ItemInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "ItemInfoRequest",
+    "response_type": "ItemInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "item_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EvilCastleDailyRewardState": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "EvilCastleDailyRewardStateRequest",
+    "response_type": "EvilCastleDailyRewardStateResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "is_obtainable_daily_reward"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AvatarInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "AvatarInfoRequest",
+    "response_type": "AvatarInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "avatar_use_info",
+      "item_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/RoomChatReportAndBlockInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "RoomChatReportAndBlockInfoRequest",
+    "response_type": "RoomChatReportAndBlockInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "penalty_info",
+      "report_user_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CashShopInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CashShopInfoRequest",
+    "response_type": "CashShopInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "daily_reset_time",
+      "monthly_reset_time",
+      "product_info",
+      "weekly_reset_time"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PackInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "PackInfoRequest",
+    "response_type": "PackInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "evil_castle_clear_reward_info",
+      "pack_clear_reward_info",
+      "pack_info",
+      "quest_level_info",
+      "square_scene_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CostumeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CostumeInfoRequest",
+    "response_type": "CostumeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "costume_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FishingTrapInfo": {
+    "session_ids": [
+      6229,
+      6836
+    ],
+    "message_pairs": 2,
+    "request_type": "FishingTrapInfoRequest",
+    "response_type": "FishingTrapInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "after_exp",
+      "after_level",
+      "fish_trap_info",
+      "total_add_exp",
+      "trap_reward_receipt_time"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SeasonRewardInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "SeasonRewardInfoRequest",
+    "response_type": "SeasonRewardInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PresetInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "PresetInfoRequest",
+    "response_type": "PresetInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "preset_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FriendInfoList": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FriendInfoListRequest",
+    "response_type": "FriendInfoListResponse",
+    "request_fields": [
+      "all",
+      "seq"
+    ],
+    "response_fields": [
+      "friend_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MonsterHuntUserInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "MonsterHuntUserInfoRequest",
+    "response_type": "MonsterHuntUserInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "monster_hunt_user_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CharInfoRequest",
+    "response_type": "CharInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "char_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GuildInitInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "GuildInitInfoRequest",
+    "response_type": "GuildInitInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "action_info",
+      "is_reward",
+      "raid_play_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FishingInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "FishingInfoRequest",
+    "response_type": "FishingInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "fish_info",
+      "map_id",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PassInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "PassInfoRequest",
+    "response_type": "PassInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "pass_info",
+      "pass_reward_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DatingInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "DatingInfoRequest",
+    "response_type": "DatingInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "episode_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CafeteriaInfo": {
+    "session_ids": [
+      6229,
+      6273,
+      7237
+    ],
+    "message_pairs": 3,
+    "request_type": "CafeteriaInfoRequest",
+    "response_type": "CafeteriaInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "cafeteria_info",
+      "facility_info",
+      "part_time_manager_info"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleUserInfo": {
+    "session_ids": [
+      6229,
+      7435
+    ],
+    "message_pairs": 2,
+    "request_type": "PvpBattleUserInfoRequest",
+    "response_type": "PvpBattleUserInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "base_info",
+      "engine_type",
+      "pvp_table_change_season"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharScoutInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CharScoutInfoRequest",
+    "response_type": "CharScoutInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "appear_char_id",
+      "next_auto_reset_time",
+      "scout_complete_char_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MailInfo": {
+    "session_ids": [
+      6229,
+      7494,
+      7498
+    ],
+    "message_pairs": 3,
+    "request_type": "MailInfoRequest",
+    "response_type": "MailInfoResponse",
+    "request_fields": [
+      "select_count",
+      "seq",
+      "start_inven_index"
+    ],
+    "response_fields": [
+      "mail_info",
+      "max_inven_index",
+      "total_count"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-empty": 1,
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharAwakeInfo": {
+    "session_ids": [
+      6229
+    ],
+    "message_pairs": 1,
+    "request_type": "CharAwakeInfoRequest",
+    "response_type": "CharAwakeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "char_awake_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/HuntDispatchInfo": {
+    "session_ids": [
+      6231
+    ],
+    "message_pairs": 1,
+    "request_type": "HuntDispatchInfoRequest",
+    "response_type": "HuntDispatchInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "hunting_ground_min_pack_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EventMissionInfo": {
+    "session_ids": [
+      6234
+    ],
+    "message_pairs": 1,
+    "request_type": "EventMissionInfoRequest",
+    "response_type": "EventMissionInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "mission_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MissionInfo": {
+    "session_ids": [
+      6238
+    ],
+    "message_pairs": 1,
+    "request_type": "MissionInfoRequest",
+    "response_type": "MissionInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "daily_mission_reset_time",
+      "mission_info",
+      "mission_section_reward_info",
+      "weekly_mission_reset_time"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GachaInfo": {
+    "session_ids": [
+      6239
+    ],
+    "message_pairs": 1,
+    "request_type": "GachaInfoRequest",
+    "response_type": "GachaInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "gacha_fixed_info",
+      "gacha_selection_change_count_info",
+      "gacha_selection_info",
+      "gacha_user_info",
+      "schedule_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EventRewardHistory": {
+    "session_ids": [
+      6240
+    ],
+    "message_pairs": 1,
+    "request_type": "EventRewardHistoryRequest",
+    "response_type": "EventRewardHistoryResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "history_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PackEventStoryInfo": {
+    "session_ids": [
+      6241
+    ],
+    "message_pairs": 1,
+    "request_type": "PackEventStoryInfoRequest",
+    "response_type": "PackEventStoryInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PackEventBattleInfo": {
+    "session_ids": [
+      6243
+    ],
+    "message_pairs": 1,
+    "request_type": "PackEventBattleInfoRequest",
+    "response_type": "PackEventBattleInfoResponse",
+    "request_fields": [
+      "event_uid",
+      "seq"
+    ],
+    "response_fields": [
+      "info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MiniGameRouletteInfo": {
+    "session_ids": [
+      6244,
+      7506
+    ],
+    "message_pairs": 2,
+    "request_type": "MiniGameRouletteInfoRequest",
+    "response_type": "MiniGameRouletteInfoResponse",
+    "request_fields": [
+      "event_schedule_id",
+      "seq"
+    ],
+    "response_fields": [
+      "roulette_info"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FishingItemInfo": {
+    "session_ids": [
+      6245
+    ],
+    "message_pairs": 1,
+    "request_type": "FishingItemInfoRequest",
+    "response_type": "FishingItemInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "fish_info",
+      "item_info",
+      "rod_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MonsterHuntDeckInfo": {
+    "session_ids": [
+      6247,
+      7224
+    ],
+    "message_pairs": 2,
+    "request_type": "MonsterHuntDeckInfoRequest",
+    "response_type": "MonsterHuntDeckInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "monster_hunt_deck_info"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PictorialBookInfo": {
+    "session_ids": [
+      6249
+    ],
+    "message_pairs": 1,
+    "request_type": "PictorialBookInfoRequest",
+    "response_type": "PictorialBookInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "pictorialbook_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/Attendance": {
+    "session_ids": [
+      6252
+    ],
+    "message_pairs": 1,
+    "request_type": "AttendanceRequest",
+    "response_type": "AttendanceResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "attendance_always_info",
+      "attendance_event_reward_obtain_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AllCharRefresh": {
+    "session_ids": [
+      6253,
+      6872,
+      7288
+    ],
+    "message_pairs": 3,
+    "request_type": "AllCharRefreshRequest",
+    "response_type": "AllCharRefreshResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "buff_stat_info"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AttendanceInfo": {
+    "session_ids": [
+      6255
+    ],
+    "message_pairs": 1,
+    "request_type": "AttendanceInfoRequest",
+    "response_type": "AttendanceInfoResponse",
+    "request_fields": [
+      "end_date",
+      "seq",
+      "start_date"
+    ],
+    "response_fields": [
+      "attendance_time"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PackPreviewInfo": {
+    "session_ids": [
+      6265,
+      7250,
+      7369
+    ],
+    "message_pairs": 3,
+    "request_type": "PackPreviewInfoRequest",
+    "response_type": "PackPreviewInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "is_pack_event_reward",
+      "quest_title_info"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FieldTrapInfo": {
+    "session_ids": [
+      6267,
+      6877,
+      7234,
+      7253,
+      7373
+    ],
+    "message_pairs": 5,
+    "request_type": "FieldTrapInfoRequest",
+    "response_type": "FieldTrapInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-empty": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SkyWayScheduleInfo": {
+    "session_ids": [
+      6267
+    ],
+    "message_pairs": 1,
+    "request_type": "SkyWayScheduleInfoRequest",
+    "response_type": "SkyWayScheduleInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "schedule_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FieldObjectInfo": {
+    "session_ids": [
+      6267,
+      6877,
+      7234,
+      7253,
+      7373
+    ],
+    "message_pairs": 5,
+    "request_type": "FieldObjectInfoRequest",
+    "response_type": "FieldObjectInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "field_reward_obtain_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-empty": 4,
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DeckInfo": {
+    "session_ids": [
+      6267,
+      6877,
+      7234,
+      7253,
+      7373
+    ],
+    "message_pairs": 5,
+    "request_type": "DeckInfoRequest",
+    "response_type": "DeckInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "deck_info",
+      "talent_slot_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SkyWayInfo": {
+    "session_ids": [
+      6267
+    ],
+    "message_pairs": 1,
+    "request_type": "SkyWayInfoRequest",
+    "response_type": "SkyWayInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "sky_way_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PackInGameInfo": {
+    "session_ids": [
+      6267,
+      6877,
+      7234,
+      7253,
+      7373
+    ],
+    "message_pairs": 5,
+    "request_type": "PackInGameInfoRequest",
+    "response_type": "PackInGameInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "clear_quest_ids",
+      "content_rank_statue_info",
+      "hunting_ground_info",
+      "map_active_info",
+      "position",
+      "reputation_info",
+      "reward_info_bundle",
+      "talent_skill_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MonsterInfo": {
+    "session_ids": [
+      6272,
+      7235,
+      7255
+    ],
+    "message_pairs": 3,
+    "request_type": "MonsterInfoRequest",
+    "response_type": "MonsterInfoResponse",
+    "request_fields": [
+      "group_id",
+      "seq"
+    ],
+    "response_fields": [
+      "monster_info"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CafeteriaRegularCostumeNoteInfo": {
+    "session_ids": [
+      6274,
+      7238
+    ],
+    "message_pairs": 2,
+    "request_type": "CafeteriaRegularCostumeNoteInfoRequest",
+    "response_type": "CafeteriaRegularCostumeNoteInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "regular_costume_info"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SaveTotalBattlePower": {
+    "session_ids": [
+      6276
+    ],
+    "message_pairs": 1,
+    "request_type": "SaveTotalBattlePowerRequest",
+    "response_type": "SaveTotalBattlePowerResponse",
+    "request_fields": [
+      "seq",
+      "total_battle_power"
+    ],
+    "response_fields": [
+      "highest_total_battle_power"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FieldDeckInfo": {
+    "session_ids": [
+      6278,
+      6879,
+      7239,
+      7259,
+      7381
+    ],
+    "message_pairs": 5,
+    "request_type": "FieldDeckInfoRequest",
+    "response_type": "FieldDeckInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "field_deck_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/ServerNowTime": {
+    "session_ids": [
+      6596,
+      7284,
+      7331
+    ],
+    "message_pairs": 3,
+    "request_type": "ServerNowTimeRequest",
+    "response_type": "ServerNowTimeResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "server_time"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CafeteriaRegularCostumeInteractionAllReward": {
+    "session_ids": [
+      6748
+    ],
+    "message_pairs": 1,
+    "request_type": "CafeteriaRegularCostumeInteractionAllRewardRequest",
+    "response_type": "CafeteriaRegularCostumeInteractionAllRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "regular_costume_info",
+      "reward_info",
+      "rewarded_costume_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CafeteriaCumulativeReward": {
+    "session_ids": [
+      6750
+    ],
+    "message_pairs": 1,
+    "request_type": "CafeteriaCumulativeRewardRequest",
+    "response_type": "CafeteriaCumulativeRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "cumulative_reward_info",
+      "reward_receipt_time"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DatingMessageUpdate": {
+    "session_ids": [
+      6760,
+      6761,
+      6763,
+      6764,
+      6765,
+      6766,
+      6768,
+      6769,
+      6770,
+      6771,
+      6780,
+      6785,
+      6787,
+      6788,
+      6791,
+      6792,
+      6793,
+      6796,
+      6800,
+      6801,
+      6802,
+      6803,
+      6805,
+      6806,
+      6811,
+      6815,
+      6816,
+      6818,
+      6819,
+      6820,
+      6821
+    ],
+    "message_pairs": 31,
+    "request_type": "DatingMessageUpdateRequest",
+    "response_type": "DatingMessageUpdateResponse",
+    "request_fields": [
+      "group_id",
+      "id",
+      "seq"
+    ],
+    "response_fields": [
+      "episode_info",
+      "message_choice_info"
+    ],
+    "request_parsed": 31,
+    "response_parsed": 31,
+    "business_codes": {
+      "0": 31
+    },
+    "response_results": {
+      "schema-match-data": 31
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/DatingEpisodeClear": {
+    "session_ids": [
+      6807
+    ],
+    "message_pairs": 1,
+    "request_type": "DatingEpisodeClearRequest",
+    "response_type": "DatingEpisodeClearResponse",
+    "request_fields": [
+      "group_id",
+      "id",
+      "seq"
+    ],
+    "response_fields": [
+      "episode_info",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/HuntingGroundInfoList": {
+    "session_ids": [
+      6830
+    ],
+    "message_pairs": 1,
+    "request_type": "HuntingGroundInfoListRequest",
+    "response_type": "HuntingGroundInfoListResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "hunting_ground_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/LifeHelperRewardInfo": {
+    "session_ids": [
+      6837
+    ],
+    "message_pairs": 1,
+    "request_type": "LifeHelperRewardInfoRequest",
+    "response_type": "LifeHelperRewardInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "reward_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FishingTrapCumulativeReward": {
+    "session_ids": [
+      6839
+    ],
+    "message_pairs": 1,
+    "request_type": "FishingTrapCumulativeRewardRequest",
+    "response_type": "FishingTrapCumulativeRewardResponse",
+    "request_fields": [
+      "is_auto_sell_enabled",
+      "seq"
+    ],
+    "response_fields": [
+      "exp",
+      "level",
+      "reward_info",
+      "total_add_exp",
+      "trap_reward_receipt_time"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GachaBuy": {
+    "session_ids": [
+      6861,
+      6868
+    ],
+    "message_pairs": 2,
+    "request_type": "GachaBuyRequest",
+    "response_type": "GachaBuyResponse",
+    "request_fields": [
+      "buy_type",
+      "char_element_type",
+      "id",
+      "seq",
+      "use_gacha_ticket_info"
+    ],
+    "response_fields": [
+      "gacha_fixed_info",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleEnter": {
+    "session_ids": [
+      6881,
+      6925,
+      6967,
+      6994,
+      7012
+    ],
+    "message_pairs": 5,
+    "request_type": "BattleEnterRequest",
+    "response_type": "BattleEnterResponse",
+    "request_fields": [
+      "battle_deck",
+      "battle_mode",
+      "seq",
+      "stage_magic_group_id",
+      "stage_magic_id"
+    ],
+    "response_fields": [
+      "battle_deck",
+      "buff_stat_info",
+      "engine_type"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SupporterBattleInfo": {
+    "session_ids": [
+      6882,
+      6927,
+      6969,
+      6995,
+      7013
+    ],
+    "message_pairs": 5,
+    "request_type": "SupporterBattleInfoRequest",
+    "response_type": "SupporterBattleInfoResponse",
+    "request_fields": [
+      "battle_mode",
+      "seq"
+    ],
+    "response_fields": [
+      "friend_supporter_info",
+      "recommended_supporter_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleStart": {
+    "session_ids": [
+      6888,
+      6942,
+      6978,
+      6998,
+      7032
+    ],
+    "message_pairs": 5,
+    "request_type": "BattleStartRequest",
+    "response_type": "BattleStartResponse",
+    "request_fields": [
+      "battle_index",
+      "blue_char_info",
+      "red_char_info",
+      "seq"
+    ],
+    "response_fields": [
+      "battle_random_seed",
+      "blue_char_info",
+      "red_char_info"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleVerifyState": {
+    "session_ids": [
+      6906,
+      6958,
+      6988,
+      7007,
+      7040,
+      7424
+    ],
+    "message_pairs": 6,
+    "request_type": "BattleVerifyStateRequest",
+    "response_type": "BattleVerifyStateResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "blue_char_info",
+      "red_char_info",
+      "state",
+      "team_type"
+    ],
+    "request_parsed": 6,
+    "response_parsed": 6,
+    "business_codes": {
+      "0": 6
+    },
+    "response_results": {
+      "schema-match-data": 6
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleEnd": {
+    "session_ids": [
+      6907,
+      6959,
+      6989,
+      7008,
+      7041
+    ],
+    "message_pairs": 5,
+    "request_type": "BattleEndRequest",
+    "response_type": "BattleEndResponse",
+    "request_fields": [
+      "achieve_index",
+      "battle_result",
+      "battle_statistics_info",
+      "char_info",
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "battle_result",
+      "bonus_reward_bundle",
+      "char_info",
+      "evil_castle_info",
+      "evil_castle_total_info",
+      "evil_castle_tower_info",
+      "guild_raid_score_info",
+      "monster_hunt_daily_reward_bundle",
+      "monster_hunt_reward_bundle",
+      "pack_event_battle_info",
+      "reward_bundle"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleExit": {
+    "session_ids": [
+      7219,
+      7434
+    ],
+    "message_pairs": 2,
+    "request_type": "BattleExitRequest",
+    "response_type": "BattleExitResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-empty": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MonsterHuntPresetInfo": {
+    "session_ids": [
+      7223
+    ],
+    "message_pairs": 1,
+    "request_type": "MonsterHuntPresetInfoRequest",
+    "response_type": "MonsterHuntPresetInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/BattleRecordInfo": {
+    "session_ids": [
+      7225
+    ],
+    "message_pairs": 1,
+    "request_type": "BattleRecordInfoRequest",
+    "response_type": "BattleRecordInfoResponse",
+    "request_fields": [
+      "battle_mode",
+      "content_id",
+      "seq"
+    ],
+    "response_fields": [
+      "battle_mode",
+      "content_id"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MissionClear": {
+    "session_ids": [
+      7244,
+      7304,
+      7311,
+      7353,
+      7356,
+      7361,
+      7448,
+      7505
+    ],
+    "message_pairs": 8,
+    "request_type": "MissionClearRequest",
+    "response_type": "MissionClearResponse",
+    "request_fields": [
+      "event_id",
+      "group_id",
+      "group_type",
+      "is_all",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 8,
+    "response_parsed": 8,
+    "business_codes": {
+      "0": 8
+    },
+    "response_results": {
+      "schema-match-data": 8
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PassReward": {
+    "session_ids": [
+      7245,
+      7354,
+      7358,
+      7362
+    ],
+    "message_pairs": 4,
+    "request_type": "PassRewardRequest",
+    "response_type": "PassRewardResponse",
+    "request_fields": [
+      "is_all",
+      "pass_id",
+      "seq"
+    ],
+    "response_fields": [
+      "newbie_pass_step",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 4,
+    "response_parsed": 4,
+    "business_codes": {
+      "0": 4
+    },
+    "response_results": {
+      "schema-match-data": 4
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/TodayQuestInfo": {
+    "session_ids": [
+      7256,
+      7376
+    ],
+    "message_pairs": 2,
+    "request_type": "TodayQuestInfoRequest",
+    "response_type": "TodayQuestInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "today_end_time",
+      "today_quest_id"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/WaypointInfo": {
+    "session_ids": [
+      7258,
+      7382
+    ],
+    "message_pairs": 2,
+    "request_type": "WaypointInfoRequest",
+    "response_type": "WaypointInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-empty": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SquareRewardInfo": {
+    "session_ids": [
+      7261
+    ],
+    "message_pairs": 1,
+    "request_type": "SquareRewardInfoRequest",
+    "response_type": "SquareRewardInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "is_obtainable_daily_reward"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/StatueHitInfo": {
+    "session_ids": [
+      7262
+    ],
+    "message_pairs": 1,
+    "request_type": "StatueHitInfoRequest",
+    "response_type": "StatueHitInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "id_count"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SquareReward": {
+    "session_ids": [
+      7265
+    ],
+    "message_pairs": 1,
+    "request_type": "SquareRewardRequest",
+    "response_type": "SquareRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "id",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/TotalWarReward": {
+    "session_ids": [
+      7269
+    ],
+    "message_pairs": 1,
+    "request_type": "TotalWarRewardRequest",
+    "response_type": "TotalWarRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EvilCastleDailyReward": {
+    "session_ids": [
+      7272
+    ],
+    "message_pairs": 1,
+    "request_type": "EvilCastleDailyRewardRequest",
+    "response_type": "EvilCastleDailyRewardResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharSpecialScoutBuy": {
+    "session_ids": [
+      7287
+    ],
+    "message_pairs": 1,
+    "request_type": "CharSpecialScoutBuyRequest",
+    "response_type": "CharSpecialScoutBuyResponse",
+    "request_fields": [
+      "id",
+      "item_info",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/HuntingGroundInfo": {
+    "session_ids": [
+      7290
+    ],
+    "message_pairs": 1,
+    "request_type": "HuntingGroundInfoRequest",
+    "response_type": "HuntingGroundInfoResponse",
+    "request_fields": [
+      "pack_id",
+      "seq"
+    ],
+    "response_fields": [
+      "hunting_ground_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/HuntDispatch": {
+    "session_ids": [
+      7292,
+      7297,
+      7299
+    ],
+    "message_pairs": 3,
+    "request_type": "HuntDispatchRequest",
+    "response_type": "HuntDispatchResponse",
+    "request_fields": [
+      "count",
+      "hunt_dispatch_group_id",
+      "hunt_dispatch_id",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 3,
+    "response_parsed": 3,
+    "business_codes": {
+      "0": 3
+    },
+    "response_results": {
+      "schema-match-data": 3
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/SaveUserPosition": {
+    "session_ids": [
+      7302,
+      7372
+    ],
+    "message_pairs": 2,
+    "request_type": "SaveUserPositionRequest",
+    "response_type": "SaveUserPositionResponse",
+    "request_fields": [
+      "pack_id",
+      "pack_position",
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-empty": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MissionSectionReward": {
+    "session_ids": [
+      7306,
+      7449
+    ],
+    "message_pairs": 2,
+    "request_type": "MissionSectionRewardRequest",
+    "response_type": "MissionSectionRewardResponse",
+    "request_fields": [
+      "group_type",
+      "is_all",
+      "seq"
+    ],
+    "response_fields": [
+      "item_info"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MyRoomUserInfo": {
+    "session_ids": [
+      7307
+    ],
+    "message_pairs": 1,
+    "request_type": "MyRoomUserInfoRequest",
+    "response_type": "MyRoomUserInfoResponse",
+    "request_fields": [
+      "all",
+      "seq",
+      "target_owner_index"
+    ],
+    "response_fields": [
+      "room_info",
+      "sync_use_count"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/AchievementClear": {
+    "session_ids": [
+      7314
+    ],
+    "message_pairs": 1,
+    "request_type": "AchievementClearRequest",
+    "response_type": "AchievementClearResponse",
+    "request_fields": [
+      "clear_info",
+      "contents_group",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipBreak": {
+    "session_ids": [
+      7334
+    ],
+    "message_pairs": 1,
+    "request_type": "EquipBreakRequest",
+    "response_type": "EquipBreakResponse",
+    "request_fields": [
+      "inven_index",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": true,
+    "project_response_schema_present": true,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipUpgradeToBreakAuto": {
+    "session_ids": [
+      7343
+    ],
+    "message_pairs": 1,
+    "request_type": "EquipUpgradeToBreakAutoRequest",
+    "response_type": "EquipUpgradeToBreakAutoResponse",
+    "request_fields": [
+      "equip_inven_index",
+      "seq",
+      "upgrade_target_level"
+    ],
+    "response_fields": [
+      "equip_info",
+      "result_type",
+      "reward_info_bundle",
+      "try_count",
+      "upgrade_used_gold"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleHistory": {
+    "session_ids": [
+      7370,
+      7437
+    ],
+    "message_pairs": 2,
+    "request_type": "PvpBattleHistoryRequest",
+    "response_type": "PvpBattleHistoryResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "attack_history_info",
+      "deck_season_attack_lose_count",
+      "deck_season_attack_reset_date",
+      "deck_season_attack_win_count",
+      "deck_season_defense_lose_count",
+      "deck_season_defense_reset_date",
+      "deck_season_defense_win_count",
+      "defense_history_info",
+      "prev_season_defense_lose_count",
+      "prev_season_defense_win_count",
+      "season_attack_win_count",
+      "season_defense_win_count"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleDeckInfo": {
+    "session_ids": [
+      7378
+    ],
+    "message_pairs": 1,
+    "request_type": "PvpBattleDeckInfoRequest",
+    "response_type": "PvpBattleDeckInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "attack_deck_info",
+      "attack_deck_item_info",
+      "defense_deck_info",
+      "defense_deck_item_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleOnceRewardInfo": {
+    "session_ids": [
+      7380
+    ],
+    "message_pairs": 1,
+    "request_type": "PvpBattleOnceRewardInfoRequest",
+    "response_type": "PvpBattleOnceRewardInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "once_reward_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/StatueObjectReward": {
+    "session_ids": [
+      7388
+    ],
+    "message_pairs": 1,
+    "request_type": "StatueObjectRewardRequest",
+    "response_type": "StatueObjectRewardResponse",
+    "request_fields": [
+      "id",
+      "seq"
+    ],
+    "response_fields": [
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleMatching": {
+    "session_ids": [
+      7391
+    ],
+    "message_pairs": 1,
+    "request_type": "PvpBattleMatchingRequest",
+    "response_type": "PvpBattleMatchingResponse",
+    "request_fields": [
+      "boost_pvp_ticket",
+      "seq"
+    ],
+    "response_fields": [
+      "battle_random_seed",
+      "enemy_awake_info",
+      "enemy_buff_stat_info",
+      "enemy_char_info",
+      "enemy_costume_info",
+      "enemy_deck_info",
+      "enemy_equip_info",
+      "enemy_exp",
+      "enemy_guild_base_info",
+      "enemy_owner_index",
+      "enemy_portrait_costume_id",
+      "enemy_user_id",
+      "enemy_vp",
+      "user_buff_stat_info",
+      "user_vp"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PvpBattleEnd": {
+    "session_ids": [
+      7425
+    ],
+    "message_pairs": 1,
+    "request_type": "PvpBattleEndRequest",
+    "response_type": "PvpBattleEndResponse",
+    "request_fields": [
+      "battle_result",
+      "end_inven_index",
+      "seq"
+    ],
+    "response_fields": [
+      "battle_result",
+      "battle_statistics_info",
+      "change_vp",
+      "item_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/PresetUse": {
+    "session_ids": [
+      7439
+    ],
+    "message_pairs": 1,
+    "request_type": "PresetUseRequest",
+    "response_type": "PresetUseResponse",
+    "request_fields": [
+      "deck_power",
+      "seq"
+    ],
+    "response_fields": [
+      "char_equip_info",
+      "char_info",
+      "deck_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CharGrowth": {
+    "session_ids": [
+      7456
+    ],
+    "message_pairs": 1,
+    "request_type": "CharGrowthRequest",
+    "response_type": "CharGrowthResponse",
+    "request_fields": [
+      "inven_index",
+      "item_info",
+      "seq"
+    ],
+    "response_fields": [
+      "char_info",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/CostumeNodeActivation": {
+    "session_ids": [
+      7461,
+      7462
+    ],
+    "message_pairs": 2,
+    "request_type": "CostumeNodeActivationRequest",
+    "response_type": "CostumeNodeActivationResponse",
+    "request_fields": [
+      "char_inven_index",
+      "costume_inven_index",
+      "id",
+      "item_info",
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-empty": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipBatchUse": {
+    "session_ids": [
+      7465
+    ],
+    "message_pairs": 1,
+    "request_type": "EquipBatchUseRequest",
+    "response_type": "EquipBatchUseResponse",
+    "request_fields": [
+      "equip_batch_info",
+      "seq"
+    ],
+    "response_fields": [
+      "char_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/EquipSequenceSmelting": {
+    "session_ids": [
+      7475,
+      7476,
+      7477,
+      7478,
+      7479
+    ],
+    "message_pairs": 5,
+    "request_type": "EquipSequenceSmeltingRequest",
+    "response_type": "EquipSequenceSmeltingResponse",
+    "request_fields": [
+      "inven_index",
+      "seq",
+      "smelting_count"
+    ],
+    "response_fields": [
+      "consume_item_info",
+      "equip_info",
+      "equip_mileage_exchange_gage",
+      "reward_info_bundle",
+      "try_count"
+    ],
+    "request_parsed": 5,
+    "response_parsed": 5,
+    "business_codes": {
+      "0": 5
+    },
+    "response_results": {
+      "schema-match-data": 5
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/FriendshipCounseling": {
+    "session_ids": [
+      7487
+    ],
+    "message_pairs": 1,
+    "request_type": "FriendshipCounselingRequest",
+    "response_type": "FriendshipCounselingResponse",
+    "request_fields": [
+      "costume_id",
+      "seq",
+      "session_id"
+    ],
+    "response_fields": [
+      "friendship_info",
+      "gained_exp",
+      "is_correct",
+      "reward_info_bundle"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GuildInfo": {
+    "session_ids": [
+      7491
+    ],
+    "message_pairs": 1,
+    "request_type": "GuildInfoRequest",
+    "response_type": "GuildInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [
+      "action_info",
+      "guild_info",
+      "is_attendance",
+      "member_info",
+      "raid_play_info"
+    ],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-data": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/GuildNoticeInfo": {
+    "session_ids": [
+      7492
+    ],
+    "message_pairs": 1,
+    "request_type": "GuildNoticeInfoRequest",
+    "response_type": "GuildNoticeInfoResponse",
+    "request_fields": [
+      "seq"
+    ],
+    "response_fields": [],
+    "request_parsed": 1,
+    "response_parsed": 1,
+    "business_codes": {
+      "0": 1
+    },
+    "response_results": {
+      "schema-match-empty": 1
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MailHistoryInfo": {
+    "session_ids": [
+      7496,
+      7500
+    ],
+    "message_pairs": 2,
+    "request_type": "MailHistoryInfoRequest",
+    "response_type": "MailHistoryInfoResponse",
+    "request_fields": [
+      "select_count",
+      "seq",
+      "start_inven_index"
+    ],
+    "response_fields": [
+      "mail_info",
+      "total_count"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  },
+  "/MiniGameRouletteDraw": {
+    "session_ids": [
+      7507,
+      7513
+    ],
+    "message_pairs": 2,
+    "request_type": "MiniGameRouletteDrawRequest",
+    "response_type": "MiniGameRouletteDrawResponse",
+    "request_fields": [
+      "consume_item",
+      "draw_count",
+      "draw_type",
+      "event_schedule_id",
+      "seq"
+    ],
+    "response_fields": [
+      "roulette_accumulated_reward",
+      "roulette_info",
+      "roulette_reward",
+      "roulette_reward_info"
+    ],
+    "request_parsed": 2,
+    "response_parsed": 2,
+    "business_codes": {
+      "0": 2
+    },
+    "response_results": {
+      "schema-match-data": 2
+    },
+    "wire_issues": [],
+    "client_observed": true,
+    "capture_payload_verified": true,
+    "python_implementation_completed_by_this_capture": false,
+    "project_request_schema_present": false,
+    "project_response_schema_present": false,
+    "evidence": "local-validation/2026-11-15/capture-audit/capture-audit.json"
+  }
+}

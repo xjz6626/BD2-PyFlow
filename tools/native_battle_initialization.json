@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "source_client_sha256": "35d67a3f7c420d8975a49a84ab08b35ff055e91ccaec20c797d9e5eb7c4afe50",
+  "native_proof": {
+    "contract": "original_playing_005E5_before_BMT_NORMAL_v1",
+    "is_battle_playing": true,
+    "getter_il": "027B0E0500042A",
+    "setter_il": "02037D0E0500042A"
+  },
+  "source_order": [
+    "005E5(true)",
+    "BMT_NORMAL",
+    "InitBattle"
+  ],
+  "source_chains": {
+    "field_towers_event": "EBDF/D2DA->1C74->5039->53B8",
+    "roguelike": "53B2",
+    "monster_hunt": [
+      "534C",
+      "5352"
+    ]
+  },
+  "scripts": {
+    "native_pve_rounds.ps1": "a27909181fad06c17f3a8e56a0a04d710af473ec3b90cb6876e56c82ed6798bd",
+    "native_permanent_rounds.ps1": "91220731460b0d81836980a14577d684fda1c00ac321a001bf499b62256d7956",
+    "native_roguelike_rounds.ps1": "5c744d348e7e88b395e4b9fc30971ef370fc1bbe04f3117b7418a7b3fa51ab2e"
+  }
+}

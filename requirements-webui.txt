@@ -1,0 +1,8 @@
+# WebUI runtime only; no developer Python, GUI automation or decompiler needed.
+Flask==3.1.2
+requests>=2.32.3,<3
+pycryptodome>=3.21,<4
+protobuf>=7.35.1,<8
+numpy>=2.2,<3
+Pillow>=11.3,<13
+UnityPy==1.24.2

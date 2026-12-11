@@ -1,0 +1,320 @@
+{
+  "source": "Original IL 13A8/13AC/137F from client 2.38.11, row getter injected; no account data",
+  "cases": [
+    {
+      "subtype": 0,
+      "count_type": 0,
+      "turns": 4,
+      "value": 0.7,
+      "magic": 0.2,
+      "steps": [
+        {
+          "elapsed": 0,
+          "op": "inspect",
+          "expired": false,
+          "rate": 0.7
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.49999999999999994
+        },
+        {
+          "elapsed": 0,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.49999999999999994
+        },
+        {
+          "elapsed": 1,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.49999999999999994
+        },
+        {
+          "elapsed": 1,
+          "op": "success",
+          "expired": false,
+          "rate": 0.29999999999999993
+        },
+        {
+          "elapsed": 1,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.29999999999999993
+        },
+        {
+          "elapsed": 1,
+          "op": "success",
+          "expired": false,
+          "rate": 0.09999999999999987
+        },
+        {
+          "elapsed": 1,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.09999999999999987
+        },
+        {
+          "elapsed": 2,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.09999999999999987
+        }
+      ]
+    },
+    {
+      "subtype": 0,
+      "count_type": 1,
+      "turns": 3,
+      "value": 1,
+      "magic": 0.5,
+      "steps": [
+        {
+          "elapsed": 0,
+          "op": "inspect",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.5
+        },
+        {
+          "elapsed": 0,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.5
+        },
+        {
+          "elapsed": 0,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.5
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 0,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 0,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 0,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.0
+        }
+      ]
+    },
+    {
+      "subtype": 1,
+      "count_type": 1,
+      "turns": 2,
+      "value": 0.8,
+      "magic": 0,
+      "steps": [
+        {
+          "elapsed": 0,
+          "op": "inspect",
+          "expired": false,
+          "rate": 0.8
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.8
+        },
+        {
+          "elapsed": 1,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.8
+        },
+        {
+          "elapsed": 1,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.8
+        },
+        {
+          "elapsed": 1,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 2,
+          "op": "processed",
+          "expired": true,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 2,
+          "op": "success",
+          "expired": true,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 3,
+          "op": "processed",
+          "expired": true,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 3,
+          "op": "tick",
+          "expired": true,
+          "rate": 0.0
+        }
+      ]
+    },
+    {
+      "subtype": 1,
+      "count_type": 0,
+      "turns": 3,
+      "value": 1,
+      "magic": 0,
+      "steps": [
+        {
+          "elapsed": 0,
+          "op": "inspect",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 1,
+          "op": "processed",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 2,
+          "op": "tick",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 2,
+          "op": "success",
+          "expired": false,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 3,
+          "op": "processed",
+          "expired": true,
+          "rate": 1.0
+        },
+        {
+          "elapsed": 3,
+          "op": "success",
+          "expired": true,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 4,
+          "op": "processed",
+          "expired": true,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 5,
+          "op": "tick",
+          "expired": true,
+          "rate": 0.0
+        }
+      ]
+    },
+    {
+      "subtype": 1,
+      "count_type": 2,
+      "turns": 0,
+      "value": 1,
+      "magic": 0,
+      "steps": [
+        {
+          "elapsed": 0,
+          "op": "inspect",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 0,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 1,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 2,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 2,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 3,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 3,
+          "op": "success",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 4,
+          "op": "processed",
+          "expired": false,
+          "rate": 0.0
+        },
+        {
+          "elapsed": 5,
+          "op": "tick",
+          "expired": false,
+          "rate": 0.0
+        }
+      ]
+    }
+  ]
+}

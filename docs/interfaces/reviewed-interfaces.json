@@ -1,0 +1,411 @@
+{
+  "/ItemInfo": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x06019332",
+      "callback_token": "0x06019333",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F batches ItemInfo -> CostumeInfo -> CharInfo (other requests interleaved)",
+      "IntroUI callbacks 0x0601086E/0x06010871 request EquipInfo afterward"
+    ],
+    "resource_effect": "query only; no intentional asset change",
+    "implementation_scope": "callable query and inventory workflow",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:49:46.854380+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:53:23.051665+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:54.176991+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:56.512335+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      }
+    ]
+  },
+  "/CharInfo": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x060192C5",
+      "callback_token": "0x060192C6",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F batches ItemInfo -> CostumeInfo -> CharInfo (other requests interleaved)",
+      "IntroUI callbacks 0x0601086E/0x06010871 request EquipInfo afterward"
+    ],
+    "resource_effect": "query only; no intentional asset change",
+    "implementation_scope": "callable query and inventory workflow",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:49:46.854380+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:53:23.051665+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:54.176991+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:56.512335+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      }
+    ]
+  },
+  "/CostumeInfo": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x06006F25",
+      "callback_token": "0x06006F26",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F batches ItemInfo -> CostumeInfo -> CharInfo (other requests interleaved)",
+      "IntroUI callbacks 0x0601086E/0x06010871 request EquipInfo afterward"
+    ],
+    "resource_effect": "query only; no intentional asset change",
+    "implementation_scope": "callable query and inventory workflow",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:49:46.854380+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:53:23.051665+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:54.176991+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:56.512335+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      }
+    ]
+  },
+  "/EquipInfo": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x06007094",
+      "callback_token": "0x06007095",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session"
+    ],
+    "call_order": [
+      "IntroUI.SetData 0x0601082F batches ItemInfo -> CostumeInfo -> CharInfo (other requests interleaved)",
+      "IntroUI callbacks 0x0601086E/0x06010871 request EquipInfo afterward"
+    ],
+    "resource_effect": "query only; no intentional asset change",
+    "implementation_scope": "callable query and inventory workflow",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:49:46.854380+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T01:53:23.051665+08:00",
+        "evidence": "local-validation/2026-11-15/client-audit/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:54.176991+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-results.json",
+        "flow": "sequential-queries",
+        "error_type": 0
+      },
+      {
+        "kind": "online",
+        "result": "business success and parsed nonempty inventory",
+        "checked_at": "2026-11-15T10:03:56.512335+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/inventory-batch-results.json",
+        "flow": "client-inventory-subset",
+        "error_type": 0
+      }
+    ]
+  },
+  "/EquipLock": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x060070B7",
+      "callback_token": "0x060070B8",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session",
+      "fresh owned inventory snapshot",
+      "explicit action selection"
+    ],
+    "call_order": [
+      "refresh inventory",
+      "construct offline plan",
+      "obtain specific authorization before removing assets",
+      "execution and post-state reconciliation remain pending"
+    ],
+    "resource_effect": "EquipBreak removes selected equipment; lock operations change flags",
+    "implementation_scope": "callable lock wrapper; online lock/read/restore/read verified",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "not executed",
+        "reason": "offline scope this run; no new asset-removal authorization"
+      },
+      {
+        "kind": "online",
+        "result": "flag transition and restoration verified",
+        "checked_at": "2026-11-15T10:05:28.877079+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/lock-roundtrip.private.json",
+        "observed_locked_flag": 1,
+        "restored": true,
+        "consuming_actions": []
+      }
+    ],
+    "business_details": {
+      "parameters": "inven_index int64 field 2; lock_flag int32 field 3 = bool ? 1 : 0"
+    }
+  },
+  "/ItemLock": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x060077E5",
+      "callback_token": "0x060077EE",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session",
+      "fresh owned inventory snapshot",
+      "explicit action selection"
+    ],
+    "call_order": [
+      "refresh inventory",
+      "construct offline plan",
+      "obtain specific authorization before removing assets",
+      "execution and post-state reconciliation remain pending"
+    ],
+    "resource_effect": "EquipBreak removes selected equipment; lock operations change flags",
+    "implementation_scope": "callable lock wrapper; online lock/read/restore/read verified",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": true
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "not executed",
+        "reason": "offline scope this run; no new asset-removal authorization"
+      },
+      {
+        "kind": "online",
+        "result": "flag transition and restoration verified",
+        "checked_at": "2026-11-15T10:05:28.877079+08:00",
+        "evidence": "local-validation/2026-11-15/fresh-login-validation/lock-roundtrip.private.json",
+        "observed_locked_flag": 1,
+        "restored": true,
+        "consuming_actions": []
+      }
+    ],
+    "business_details": {
+      "parameters": "repeated ItemLockInfo field 2; keep_flag = old == 0 ? 1 : 0; actual inventory IDs"
+    }
+  },
+  "/EquipBreak": {
+    "response_mapping": "reviewed client callback and/or successful decoded query",
+    "review_evidence": {
+      "builder_token": "0x060070B9",
+      "callback_token": "0x060070BA",
+      "local_source_directory": "local-validation/2026-11-15/client-audit"
+    },
+    "auth_encryption": "valid session cookie + dynamic user key; base64(protobuf) -> AES-CBC/PKCS7/zero-IV -> base64; PUT",
+    "preconditions": [
+      "successful LoginUser session",
+      "fresh owned inventory snapshot",
+      "explicit action selection"
+    ],
+    "call_order": [
+      "refresh inventory",
+      "construct offline plan",
+      "obtain specific authorization before removing assets",
+      "execution and post-state reconciliation remain pending"
+    ],
+    "resource_effect": "EquipBreak removes selected equipment; lock operations change flags",
+    "implementation_scope": "offline request/plan only; no execution wrapper",
+    "status": {
+      "discovered": true,
+      "reversed": true,
+      "implemented": true,
+      "offline_verified": true,
+      "online_success_this_run": false
+    },
+    "validation": [
+      {
+        "kind": "offline",
+        "result": "passed",
+        "evidence": "backend/tests/test_account_inventory.py"
+      },
+      {
+        "kind": "online",
+        "result": "not executed",
+        "reason": "offline scope this run; no new asset-removal authorization"
+      }
+    ],
+    "business_details": {
+      "chunk_size": 100,
+      "parameters": "repeated int64 inven_index field 2; seq field 1 allocated only at send time",
+      "local_selection_checks": "positive unique owned indices; reject use_char/keep_flag/lock_flag nonzero (conservative Python checks)",
+      "not_completed": "client UI eligibility, server conditions and reward reconciliation; no delete success claimed"
+    }
+  }
+}

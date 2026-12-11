@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="bd2-csrf" content="{{ csrf }}">
+  <meta name="referrer" content="no-referrer">
+  <title>登录游戏账号 · BD2 PyFlow</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/web-login.css">
+  <script src="/static/web-login.js" defer></script>
+</head>
+<body class="web-login">
+  <main class="auth-shell">
+    <header class="auth-header">
+      <a class="brand" href="/" aria-label="返回控制台"><span class="brand-icon">B²</span><span>BD2 PyFlow<small>本地控制台</small></span></a>
+      <a class="button secondary" href="/setup">环境与版本</a><a class="button secondary" href="/">返回控制台</a>
+    </header>
+    <div class="auth-content">
+      <div class="page-title">
+        <div><div class="eyebrow">GAME ACCOUNT</div><h1>登录你的游戏账号</h1><p>在网页完成授权，无需先安装或启动游戏。确认账号身份后，再连接到控制台。</p></div>
+        <span id="auth-badge" class="badge" role="status">正在检查登录环境</span>
+      </div>
+      <div id="auth-notice" class="auth-notice hidden" role="alert"></div>
+      <div id="auth-origin" class="auth-note hidden"></div>
+      <div class="auth-grid">
+        <section class="panel auth-methods" aria-labelledby="auth-methods-title">
+          <div class="panel-heading"><h2 id="auth-methods-title">选择原账号绑定的登录方式</h2><button id="auth-reload" class="button small" type="button">重新检查</button></div>
+          <div id="auth-providers" class="auth-provider-list" aria-live="polite"><p class="help">正在读取登录方式……</p></div>
+          <form id="auth-email-form" class="auth-email hidden">
+            <label class="form-label" for="auth-email">账号绑定邮箱<input id="auth-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required placeholder="请输入游戏账号绑定的邮箱"></label>
+            <p class="help">点击后由官方发送验证码。请使用原账号绑定的邮箱；验证码不会显示在操作历史中。</p>
+            <div class="auth-buttons"><button id="auth-email-send" class="button primary" type="submit">发送验证码</button><button id="auth-email-edit" class="button secondary hidden" type="button">更换邮箱</button></div>
+            <div id="auth-email-code-section" class="hidden">
+              <label class="form-label" for="auth-email-code">邮件中的六位验证码<input id="auth-email-code" name="code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" placeholder="六位数字"></label>
+              <div class="auth-buttons"><button id="auth-email-verify" class="button primary" type="button" disabled>验证账号</button><span id="auth-email-countdown" class="muted" aria-live="polite"></span></div>
+            </div>
+          </form>
+          <div id="auth-guest-section" class="auth-guest hidden">
+            <h3>创建新的访客授权</h3>
+            <p>新访客授权不能找回另一台设备或之前客户端里的访客账号。已有角色请优先使用绑定的 Google、Apple 或邮箱登录。</p>
+            <label class="auth-checkbox"><input id="auth-guest-confirm" type="checkbox"><span>我知道这是新的访客身份，不能用于恢复已有访客账号。</span></label>
+            <button id="auth-guest-start" class="button secondary" type="button" disabled>继续新访客授权</button>
+            <p class="help">本入口仅验证授权，不自动调用角色注册或创建角色。</p>
+          </div>
+        </section>
+        <aside class="auth-sidebar">
+          <section class="panel auth-connection" aria-labelledby="auth-connected-title">
+            <h2 id="auth-connected-title">游戏连接状态</h2>
+            <div id="auth-connected" class="auth-account"><p>正在检查……</p></div>
+            <p id="auth-session-status" class="help">正在读取本机保存的账号授权与游戏会话。</p>
+            <button id="auth-game-login" class="button primary" type="button" disabled>登录游戏</button>
+            <p class="help">账号授权只需保存一次。游戏会话过期后可直接登录游戏；仅当官方授权被撤销或失效时才需更新账号授权。登录游戏不会自动签到、领奖或运行日常。</p>
+          </section>
+          <section id="auth-progress-section" class="panel auth-progress hidden" aria-labelledby="auth-progress-title" aria-live="polite">
+            <h2 id="auth-progress-title">授权进度</h2>
+            <p id="auth-phase"></p>
+            <p id="auth-status"></p>
+            <div class="auth-buttons"><button id="auth-poll-retry" class="button secondary hidden" type="button">重新查询结果</button><button id="auth-cancel" class="button secondary" type="button">取消本次授权</button></div>
+          </section>
+          <section id="auth-role-section" class="panel auth-role hidden" aria-labelledby="auth-role-title">
+            <span class="badge amber">尚无已有游戏角色</span><h2 id="auth-role-title">请先完成官方首次注册</h2>
+            <p id="auth-role-message"></p>
+            <p>此身份没有已有游戏角色。首次注册还包含地区与年龄验证，目前需要在官方客户端完成，再返回此页面授权。这里不会自动注册角色或跳过验证，也不会执行日常、签到或领奖。</p>
+            <p class="help">如果你原本有账号，请取消本次授权并改用原账号绑定的身份；新身份不能找回原来的角色。</p>
+            <button id="auth-role-cancel" class="button secondary" type="button">取消并重新选择登录身份</button>
+          </section>
+          <section id="auth-verified-section" class="panel auth-verified hidden" aria-labelledby="auth-verified-title">
+            <div class="eyebrow">IDENTITY VERIFIED</div><h2 id="auth-verified-title">请确认要使用的账号</h2>
+            <div id="auth-verified" class="auth-account"></div>
+            <p class="help">身份验证已完成。点击下方按钮才会连接此账号；不会自动执行签到、领奖或日常。</p>
+            <div class="auth-buttons"><button id="auth-activate" class="button primary" type="button">使用此账号</button></div>
+          </section>
+          <section id="auth-success-section" class="panel auth-success hidden" aria-live="polite">
+            <span class="badge green">已连接</span><h2>账号已连接到控制台</h2><p id="auth-success-message">可以返回控制台查看账号状态。</p><a class="button primary" href="/">进入控制台</a>
+          </section>
+        </aside>
+      </div>
+      <section class="panel auth-saved" aria-labelledby="auth-saved-title">
+        <div class="panel-heading"><div><h2 id="auth-saved-title">已保存账号</h2><p class="help">本机保存的授权可再次验证和连接。每次切换都需要确认账号，不会自动执行游戏操作。</p></div><button id="auth-accounts-refresh" class="button small" type="button">刷新账号</button></div>
+        <div class="auth-account-state" aria-live="polite">
+          <div><h3>当前选中的账号</h3><div id="auth-selected" class="auth-account"><p>正在检查……</p></div><p id="auth-selected-status" class="help"></p></div>
+          <div><h3>当前实际连接的账号</h3><div id="auth-actual" class="auth-account"><p>正在检查……</p></div></div>
+        </div>
+        <div id="auth-accounts-notice" class="auth-notice hidden" role="status"></div>
+        <div id="auth-accounts-list" class="auth-saved-list" aria-live="polite"><p class="help">正在读取本机已保存账号……</p></div>
+        <p class="help auth-saved-help">新增账号或更新授权，请使用上方登录入口。同一游戏账号会更新原记录。移除仅删除本机授权记录，不会注销或删除官方游戏账号。已有访客授权若没有角色，不会自动为其注册角色。</p>
+      </section>
+      <section class="panel auth-logs" aria-labelledby="auth-logs-title">
+        <div class="panel-heading"><div><h2 id="auth-logs-title">授权诊断日志</h2><p class="help">按诊断编号记录授权阶段、接口、HTTP 状态和官方错误码。错误后自动刷新；日志在服务重启后保留。</p></div><div class="auth-buttons"><button id="auth-logs-refresh" class="button small secondary" type="button">刷新日志</button><button id="auth-logs-export" class="button small secondary" type="button">导出脱敏日志</button></div></div>
+        <p id="auth-logs-status" class="help" role="status">正在读取日志……</p>
+        <ol id="auth-logs-list" class="auth-logs-list" aria-label="最近授权日志"></ol>
+        <p class="help auth-logs-help">不记录令牌、Cookie、邮箱、验证码、账号标识、请求正文或原始异常。本机日志位置：%LOCALAPPDATA%\BD2-PyFlow\logs\authorization.jsonl；自动轮转，最多两份，每份 512 KiB。不要分享账号目录或抓包文件。</p>
+      </section>
+      <p class="auth-footer">Google 与 Apple 授权在身份提供方页面完成。授权凭据仅用于本机服务，不保存到浏览器本地存储；游戏数据与功能兼容性由控制台另行检查。</p>
+      <noscript><div class="auth-notice">请启用 JavaScript 后重新打开登录页面。</div></noscript>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,1521 @@
+{
+  "current_client_version": "2.38.11",
+  "seed": 13631,
+  "blue_actors": 5,
+  "red_actors": 5,
+  "costume_skill_profiles": 15,
+  "required_primary_effects": {
+    "StatBuff": 6,
+    "DotDamage": 13,
+    "BloodBlessing": 2,
+    "SkillPointBuff": 2,
+    "EnhancedDamage": 2,
+    "Heal": 2,
+    "Barrier": 1,
+    "BuffGroupCancel": 1,
+    "BuffParent": 1
+  },
+  "executed_full_battles": 5,
+  "game_requests_sent": 70,
+  "settlement_packets_read": 6,
+  "complete_pvp_resolver": false,
+  "implemented": [
+    "client PRNG",
+    "numeric conversions/truncation",
+    "design-table reader",
+    "base attributes",
+    "equipment/potential/collection/awakening contributions",
+    "pre-match input reference validation",
+    "critical decision and ordered normal-damage calculation",
+    "ordinary PvP full turn executor and winner detection",
+    "normal costume queue, SP and cooldown execution",
+    "runtime stats, critical overflow, focused/taunted targets",
+    "primary effect classes with explicit supported subtype checks",
+    "potential and breakthrough effect parameters; chain-condition replacements",
+    "PythonPvpResultProvider and optional automatic PvpFlow integration",
+    "Transformation current-costume SP/CD bypass and repeat lifecycle subset",
+    "BattleAreaBuff StatBuff/maker5 lifecycle subset",
+    "main/sub target condition subset",
+    "durable same-match resume with current-state verification and settlement single-send protection",
+    "Dodge type0/type1 probability/lifecycle subset, ignore gate and per-segment ordering",
+    "WoundedAddBuff subtype0/magicValue0/no AddBuff single-attacker counter subset",
+    "same-match resume postchecks for ticket, VP, wins, losses and final idle state",
+    "ordinary PvP DeathTime registration, ordered end-turn growth and normal/pure damage bonus subset",
+    "zero-valued WoundedAddBuff skips damage and critical RNG",
+    "static pre-match validation of actual own active team and queued costumes, potentials, bursts and effect programs",
+    "SkillTable target lookup consistently uses selected CostumeTable.skillGroupId",
+    "all 0..36 targeting shapes and all 16 BuffCondition fields with original-IL differentials",
+    "nested AddBuff/conditional graphs and inserted potential/breakthrough programs with per-creator modifier context",
+    "current per-costume breakthrough state, dynamic SP/cooldown, remaining-SP reservation, stun/silence cancellation and live-cost refund",
+    "knockback geometry, collisions, deferred object-death programs, summon actions and caster-death cleanup",
+    "revival, instant death, self destruction and death zones with outer death-settlement ordering",
+    "Aura, group-condition children, per-repeat ChainAdd children and hit-reactive damage aggregated before shields",
+    "chain gain/limit/bonus/keeper, buff immunity/purge, Pressure and duration changes",
+    "physical/magic damage immunity, parent-marker exclusion, expanded DotDamage/Vampire and WoundedAddBuff variants",
+    "recipient range-count snapshots for nested damage and parent/current costume context per native child constructor",
+    "Original1080 interrupted repeats preserve reservation/cooldown/critical tail state while1260 performs action cleanup.",
+    "Active1046 preserves existing reservations; machine11EB/12C7 charges both teams with current dynamic and breakthrough costs.",
+    "Empty PvP costume queue uses burst0, not owned maximum; explicit queues retain requested breakthrough.",
+    "Each confirmed corpse visit resets chain and resequences all action units;1317 resets only living units at turn start."
+  ],
+  "still_required": [
+    "Broader original-client comparisons across distinct teams,equipment,positions,seeds and unobserved intra-action events; five inputs do not prove arbitrary-input equality.",
+    "A new real long DeathTime match remains unobserved; no game consumption was used for this expansion.",
+    "Non-guaranteed Unity skill-use random/nonzero elemental dodge and other-mode scaling retain explicit boundaries."
+  ],
+  "source_tokens": {
+    "random": [
+      "0x06019E9C",
+      "0x06019EA1"
+    ],
+    "numeric_truncation": "0x06019C31",
+    "base_attributes": "0x06002F8B",
+    "equipment_option": "0x060031F0",
+    "potential": "0x0600147D",
+    "collection": "0x0600147E",
+    "awakening": "0x06002F09",
+    "normal_damage": "0x0600108E",
+    "critical": "0x06001092",
+    "main_turn_entry": "0x060011E4",
+    "end_check": "0x060011F2",
+    "v2_turn_entry": "0x0600125C",
+    "normal_costume_queue": [
+      "0x06001046",
+      "0x06001118"
+    ],
+    "empty_queue_burst": "0x06000ED6",
+    "survivor_settlement": [
+      "0x06007BCB",
+      "0x06007C0C"
+    ],
+    "effect_counters": [
+      "0x0600134E",
+      "0x06001377",
+      "0x0600137C",
+      "0x0600137D",
+      "0x0600137F",
+      "0x06001384",
+      "0x06001385"
+    ],
+    "energy_guard": [
+      "0x060013F2",
+      "0x060013F5",
+      "0x060013F7",
+      "0x060013F8",
+      "0x06000EDA"
+    ],
+    "vulnerable": [
+      "0x06000E98",
+      "0x06001094"
+    ],
+    "condition_replace": "0x06001076",
+    "transformation": [
+      "0x0600141C",
+      "0x0600141D",
+      "0x06001070",
+      "0x06001140"
+    ],
+    "area_buff": [
+      "0x06001454",
+      "0x06001232",
+      "0x06001237",
+      "0x06001238",
+      "0x06001239",
+      "0x060012F5",
+      "0x060012FE",
+      "0x06000E91",
+      "0x06000E92"
+    ],
+    "main_sub_target": [
+      "0x06001076",
+      "0x0600109E"
+    ],
+    "dodge": [
+      "0x060013A8",
+      "0x060013AC",
+      "0x06000E9C",
+      "0x06000E9D",
+      "0x0600107B",
+      "0x0600115D"
+    ],
+    "wounded_counter": [
+      "0x06001403",
+      "0x06001404",
+      "0x060010AE",
+      "0x06000F49"
+    ],
+    "death_time": [
+      "0x06001167",
+      "0x06001231",
+      "0x06001082",
+      "0x06001256",
+      "0x060013E1",
+      "0x060013E2",
+      "0x060013E3",
+      "0x060013E4",
+      "0x060013E5",
+      "0x060013E6",
+      "0x0600125F",
+      "0x0600123C",
+      "0x06000E92",
+      "0x06000E94",
+      "0x06000E5D",
+      "0x06000F2F",
+      "0x0600108E",
+      "0x0600108F",
+      "0x06001090"
+    ]
+  },
+  "skills": [
+    {
+      "team": "blue",
+      "costume_id": 103,
+      "costume_level": 5,
+      "skill_group": 103,
+      "skill_level": 5,
+      "sp": 1,
+      "cooldown": 5,
+      "repeat_count": 1,
+      "attack_range": 6,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        103501,
+        103502
+      ],
+      "effect_classes": [
+        "StatBuff",
+        "StatBuff"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 105,
+      "costume_level": 5,
+      "skill_group": 105,
+      "skill_level": 5,
+      "sp": 2,
+      "cooldown": 5,
+      "repeat_count": 1,
+      "attack_range": 0,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        105501,
+        105502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "BloodBlessing"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 106,
+      "costume_level": 0,
+      "skill_group": 106,
+      "skill_level": 0,
+      "sp": 4,
+      "cooldown": 3,
+      "repeat_count": 3,
+      "attack_range": 2,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        106001,
+        106002
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "BloodBlessing"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 3801,
+      "costume_level": 5,
+      "skill_group": 3801,
+      "skill_level": 5,
+      "sp": 2,
+      "cooldown": 3,
+      "repeat_count": 1,
+      "attack_range": 6,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        3801501,
+        3801502,
+        3801503
+      ],
+      "effect_classes": [
+        "StatBuff",
+        "StatBuff",
+        "SkillPointBuff"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 3802,
+      "costume_level": 5,
+      "skill_group": 3802,
+      "skill_level": 5,
+      "sp": 2,
+      "cooldown": 5,
+      "repeat_count": 1,
+      "attack_range": 6,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        3802501,
+        3802502
+      ],
+      "effect_classes": [
+        "EnhancedDamage",
+        "Heal"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 203,
+      "costume_level": 4,
+      "skill_group": 203,
+      "skill_level": 4,
+      "sp": 2,
+      "cooldown": 7,
+      "repeat_count": 1,
+      "attack_range": 4,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        203401,
+        203402,
+        203403
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "StatBuff",
+        "Heal"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 201,
+      "costume_level": 0,
+      "skill_group": 201,
+      "skill_level": 0,
+      "sp": 4,
+      "cooldown": 5,
+      "repeat_count": 3,
+      "attack_range": 2,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        201001
+      ],
+      "effect_classes": [
+        "DotDamage"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 20601,
+      "costume_level": 5,
+      "skill_group": 20601,
+      "skill_level": 5,
+      "sp": 4,
+      "cooldown": 1,
+      "repeat_count": 2,
+      "attack_range": 25,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        20601501,
+        20601502,
+        20601503
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "Barrier",
+        "SkillPointBuff"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 61101,
+      "costume_level": 5,
+      "skill_group": 61101,
+      "skill_level": 5,
+      "sp": 2,
+      "cooldown": 5,
+      "repeat_count": 3,
+      "attack_range": 13,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        61101501,
+        61101502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "BuffGroupCancel"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "blue",
+      "costume_id": 61102,
+      "costume_level": 5,
+      "skill_group": 61102,
+      "skill_level": 5,
+      "sp": 4,
+      "cooldown": 3,
+      "repeat_count": 3,
+      "attack_range": 4,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        61102501,
+        61102502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "BuffParent"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "red",
+      "costume_id": 21001,
+      "costume_level": 5,
+      "skill_group": 21001,
+      "skill_level": 5,
+      "sp": 5,
+      "cooldown": 3,
+      "repeat_count": 6,
+      "attack_range": 13,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        21001501,
+        21001502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "StatBuff"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "red",
+      "costume_id": 20301,
+      "costume_level": 5,
+      "skill_group": 20301,
+      "skill_level": 5,
+      "sp": 4,
+      "cooldown": 3,
+      "repeat_count": 3,
+      "attack_range": 13,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        20301501,
+        20301502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "EnhancedDamage"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "red",
+      "costume_id": 20501,
+      "costume_level": 5,
+      "skill_group": 20501,
+      "skill_level": 5,
+      "sp": 4,
+      "cooldown": 1,
+      "repeat_count": 12,
+      "attack_range": 0,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        20501501
+      ],
+      "effect_classes": [
+        "DotDamage"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "red",
+      "costume_id": 20201,
+      "costume_level": 5,
+      "skill_group": 20201,
+      "skill_level": 5,
+      "sp": 7,
+      "cooldown": 3,
+      "repeat_count": 4,
+      "attack_range": 12,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        20201501
+      ],
+      "effect_classes": [
+        "DotDamage"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    },
+    {
+      "team": "red",
+      "costume_id": 20401,
+      "costume_level": 5,
+      "skill_group": 20401,
+      "skill_level": 5,
+      "sp": 4,
+      "cooldown": 1,
+      "repeat_count": 5,
+      "attack_range": 1,
+      "target_type": 0,
+      "main_target_type": 0,
+      "buff_ids": [
+        20401501,
+        20401502
+      ],
+      "effect_classes": [
+        "DotDamage",
+        "DotDamage"
+      ],
+      "configured_effect_program_supported": true,
+      "every_effect_client_parity_verified": false
+    }
+  ],
+  "random-parity": {
+    "cases": 60,
+    "comparisons": 30720
+  },
+  "math-parity": {
+    "cases": 7077,
+    "failure_count": 0
+  },
+  "base-stat-parity": {
+    "profiles": 6834,
+    "comparisons": 61506,
+    "failure_count": 0
+  },
+  "equipment-parity": {
+    "cases": 22704,
+    "failure_count": 0
+  },
+  "execution_primitives": {
+    "modules": [
+      "targeting.py",
+      "actions.py",
+      "skills.py",
+      "effects.py",
+      "combatant.py",
+      "conditions.py",
+      "runtime.py",
+      "provider.py"
+    ],
+    "implemented": [
+      "ordered eligible actor selection",
+      "front/skip target with hidden fallback",
+      "resolved range shapes 0..13 and 25, retaining visit order",
+      "normal queue position selection; priority ordering only for SAT_PRIORITY_USE",
+      "status/SP/cooldown readiness",
+      "SP reserve/flush and cooldown turn history",
+      "potential/burst SP, cooldown, range and repeat configuration",
+      "ordinary PvP DeathTime registration and separate red/blue end-turn pass after ordinary effects",
+      "static own-team and queue preflight without opponent, RNG, combatants, stats or battle execution",
+      "skill target selection keyed by CostumeTable.skillGroupId"
+    ],
+    "source_tokens": [
+      "0x0600108B",
+      "0x0600109D",
+      "0x060010A1",
+      "0x060010A4",
+      "0x060010A5",
+      "0x060010A6",
+      "0x060010A7",
+      "0x0600104F",
+      "0x060012C1",
+      "0x06000EAB",
+      "0x060011F4",
+      "0x060011F5",
+      "0x06003EF2",
+      "0x06003EF5",
+      "0x06003F09",
+      "0x060030D5"
+    ],
+    "integrated_full_turn": true,
+    "not_implemented": [
+      "real DeathTime long-match settlement and original client event-by-event differential coverage",
+      "knockback, summons and death-trigger effects",
+      "additional/nested AddBuff graphs and breakthrough inserted programs",
+      "conditional predicates beyond supported chain thresholds and sub-target conditions",
+      "range shapes outside 0..13 and 25",
+      "non-guaranteed skill-use Unity random stream and nonzero elemental dodge",
+      "broader match and individual mechanism differential coverage"
+    ]
+  },
+  "targeting-source-parity": {
+    "validation_kind": "decompiled-source differential, not original IL",
+    "cases": 720,
+    "failure_count": 0
+  },
+  "action-input-validation": {
+    "kind": "real pre-match configuration and geometry probes; no effects or full battle",
+    "profiles": 15,
+    "full_battles": 0,
+    "game_requests": 0,
+    "settlement_packets_read": 0
+  },
+  "effect-counter-original-il-parity": {
+    "kind": "original effect counter IL, database getter explicitly injected",
+    "sequences": 648,
+    "comparisons": 84240,
+    "failure_count": 0
+  },
+  "unit-tests": {
+    "kind": "unittest regression suite; no live game requests",
+    "run_at": "2026-11-15T07:03:21.047948+00:00",
+    "testsRun": 112,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s backend/tests -q"
+  },
+  "historical-full-battle-parity": {
+    "kind": "full frozen real-match final-result/statistics differential",
+    "seed": 13631,
+    "client_settlement_session": 464,
+    "event_by_event_parity": false,
+    "turn_count_parity": false,
+    "limitation": "Client end packets have no per-event trace or turn count. This turn-one sample does not exercise all configured effects or multi-turn lifecycle.",
+    "passed": true
+  },
+  "live_full_settlements": [
+    {
+      "kind": "current live full match: independent Python computation, accepted end, exit and post-state verification",
+      "passed": true,
+      "calculation_sha256": "e47ce4878729a6dd6e47bd40c465cefd1e4e4759f2641841901da372404869d6",
+      "seed": 5521,
+      "calculated_action_turns": 3,
+      "event_count": 130,
+      "blue_survivors": 5,
+      "python_attack_damage": {
+        "105": 126241,
+        "201": 10861,
+        "203": 134800,
+        "20601": 5049,
+        "61102": 35579
+      },
+      "server_attack_damage": {
+        "105": 126241,
+        "201": 10861,
+        "203": 134800,
+        "20601": 5049,
+        "61102": 35579
+      },
+      "python_received_damage": {
+        "3801": 9306
+      },
+      "server_received_damage": {
+        "3801": 9306
+      },
+      "vp_before": 1696,
+      "vp_after": 1712,
+      "change_vp": 16,
+      "wins_before": 6,
+      "wins_after": 7,
+      "ticket_boost": 1,
+      "journaled_authenticated_calls": 14,
+      "not_proven": [
+        "per-event client trace parity",
+        "client final HP parity",
+        "all ordinary PvP mechanisms"
+      ],
+      "game_requests_sent_by_this_verifier": 0
+    },
+    {
+      "kind": "current live match accepted through durable resume; final code offline audit",
+      "passed": true,
+      "checks": {
+        "one_matching": true,
+        "no_original_end": true,
+        "no_resume_matching": true,
+        "one_end": true,
+        "one_exit": true,
+        "all_resume_requests_succeeded": true,
+        "byte_identical_recomputation": true,
+        "state_unchanged_before_settlement": true,
+        "computed_request_winner": true,
+        "accepted_winner": true,
+        "computed_survivors": true,
+        "attack_statistics": true,
+        "received_statistics": true,
+        "final_idle": true,
+        "vp_delta": true,
+        "wins_delta": true
+      },
+      "seed": 15531,
+      "calculation_sha256": "7e0eece61a5798889e7d734c19e6cab6cdeca473c895534b5d9343acc7230a49",
+      "calculated_action_turns": 1,
+      "event_count": 51,
+      "blue_survivors": 5,
+      "python_attack_damage": {
+        "203": 76302,
+        "20601": 32285,
+        "61102": 53578
+      },
+      "server_attack_damage": {
+        "203": 76302,
+        "20601": 32285,
+        "61102": 53578
+      },
+      "python_received_damage": {},
+      "server_received_damage": {},
+      "vp_before": 1600,
+      "vp_after": 1616,
+      "change_vp": 16,
+      "wins_before": 0,
+      "wins_after": 1,
+      "game_requests_sent_by_this_verifier": 0,
+      "not_proven": [
+        "per-event client trace parity",
+        "client final HP parity",
+        "all PvP mechanisms"
+      ],
+      "journaled_authenticated_calls": 15,
+      "source_directory": "local-validation/2026-11-16/webui/live/20261116-111708-384069-587dabcb0c6a3235",
+      "settlement_directory": "local-validation/2026-11-16/webui/live/20261116-113742-833272-4c46be59304d4d29"
+    },
+    {
+      "kind": "completed resumed match: offline deterministic recomputation and settlement audit",
+      "passed": true,
+      "checks": {
+        "one_matching": true,
+        "no_original_end": true,
+        "no_resume_matching": true,
+        "one_end": true,
+        "one_exit": true,
+        "all_resume_requests_succeeded": true,
+        "byte_identical_recomputation": true,
+        "state_unchanged_before_settlement": true,
+        "computed_request_winner": true,
+        "accepted_winner": true,
+        "computed_survivors": true,
+        "attack_statistics": true,
+        "received_statistics": true,
+        "final_idle": true,
+        "vp_delta": true,
+        "wins_delta": true
+      },
+      "seed": 4372,
+      "calculation_sha256": "bbae4ebc790e067cd6f8a7326233386dfef64a42f0ce680c9da049e387fdc433",
+      "calculated_action_turns": 3,
+      "event_count": 119,
+      "blue_survivors": 5,
+      "python_attack_damage": {
+        "105": 81498,
+        "201": 17067,
+        "203": 50868,
+        "20601": 85509,
+        "61102": 35591
+      },
+      "server_attack_damage": {
+        "105": 81498,
+        "201": 17067,
+        "203": 50868,
+        "20601": 85509,
+        "61102": 35591
+      },
+      "python_received_damage": {
+        "201": 1941
+      },
+      "server_received_damage": {
+        "201": 1941
+      },
+      "vp_before": 1616,
+      "vp_after": 1632,
+      "change_vp": 16,
+      "wins_before": 1,
+      "wins_after": 2,
+      "game_requests_sent_by_this_verifier": 0,
+      "not_proven": [
+        "per-event client trace parity",
+        "client final HP parity",
+        "all PvP mechanisms"
+      ],
+      "source_directory": "local-validation/2026-11-16/webui/live/20261116-125740-185394-a51dce7c40ba0c25",
+      "settlement_directory": "local-validation/2026-11-16/webui/live/20261116-130839-849733-21998ec21de5dc5f",
+      "journaled_authenticated_calls": 16,
+      "ticket_before": 52,
+      "ticket_after": 51,
+      "ticket_boost": 1,
+      "counter_events": 3,
+      "dodge_roll_events": 0
+    },
+    {
+      "kind": "completed resumed match: offline deterministic recomputation and settlement audit",
+      "passed": true,
+      "checks": {
+        "one_matching": true,
+        "no_original_end": true,
+        "no_resume_matching": true,
+        "one_end": true,
+        "one_exit": true,
+        "all_resume_requests_succeeded": true,
+        "byte_identical_recomputation": true,
+        "state_unchanged_before_settlement": true,
+        "computed_request_winner": true,
+        "accepted_winner": true,
+        "computed_survivors": true,
+        "attack_statistics": true,
+        "received_statistics": true,
+        "final_idle": true,
+        "vp_delta": true,
+        "wins_delta": true
+      },
+      "seed": 3603,
+      "calculation_sha256": "6978021beb40a7bbaecd3020b00ff2c874b3970ed036bca8940245915dc0ed45",
+      "calculated_action_turns": 1,
+      "event_count": 51,
+      "blue_survivors": 5,
+      "python_attack_damage": {
+        "203": 185668,
+        "20601": 14619,
+        "61102": 13338
+      },
+      "server_attack_damage": {
+        "203": 185668,
+        "20601": 14619,
+        "61102": 13338
+      },
+      "python_received_damage": {},
+      "server_received_damage": {},
+      "vp_before": 1632,
+      "vp_after": 1648,
+      "change_vp": 16,
+      "wins_before": 2,
+      "wins_after": 3,
+      "game_requests_sent_by_this_verifier": 0,
+      "not_proven": [
+        "per-event client trace parity",
+        "client final HP parity",
+        "all PvP mechanisms"
+      ],
+      "source_directory": "local-validation/2026-11-16/webui/live/20261116-155856-327977-e9289e9dcdae8da7",
+      "settlement_directory": "local-validation/2026-11-16/webui/live/20261116-160834-846688-4e69f26bdee2400e",
+      "journaled_authenticated_calls": 17,
+      "ticket_before": 51,
+      "ticket_after": 50,
+      "ticket_boost": 1,
+      "random_draws": 3,
+      "losses_before": 0,
+      "losses_after": 0,
+      "six_business_postconditions": {
+        "terminal_result": true,
+        "idle": true,
+        "tickets": true,
+        "vp": true,
+        "wins": true,
+        "losses": true
+      },
+      "independent_offline_trace_and_outcome_equal": true,
+      "independent_audit_wrapper_sha256": "888d689f81f64a0811670498a36bc0b98018071036b124c7e5b4339f82829d0d"
+    }
+  ],
+  "online_complete_matches": 4,
+  "one_match_python_online_complete": true,
+  "final_code_live_snapshot_recomputations": [
+    {
+      "seed": 5521,
+      "deterministic_repeat": true,
+      "outcome_identical": false,
+      "trace_identical": false,
+      "damage_events_identical": false,
+      "finish_identical": true,
+      "original_native_phase_comparison_passed": true,
+      "original_native_final_hp_identical": true,
+      "calculation_sha256": "478a9665fb61bf6a06995f9c6d00ce63a6fb7da6c070edb5b5ee3daa34c3ac6c",
+      "scope": "Current offline replay compared independently to native machine and legacy Python; no new online settlement.",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/frozen/machine-migration.private.json",
+      "game_requests": 0
+    },
+    {
+      "seed": 15531,
+      "deterministic_repeat": true,
+      "outcome_identical": false,
+      "trace_identical": false,
+      "damage_events_identical": true,
+      "finish_identical": true,
+      "original_native_phase_comparison_passed": true,
+      "original_native_final_hp_identical": true,
+      "calculation_sha256": "fb7f8490da03d316453edd74cb4cb9f8e33d8df8cd1ab42ee2912b57d38bfc23",
+      "scope": "Current offline replay compared independently to native machine and legacy Python; no new online settlement.",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/frozen/machine-migration.private.json",
+      "game_requests": 0
+    },
+    {
+      "seed": 4372,
+      "deterministic_repeat": true,
+      "outcome_identical": false,
+      "trace_identical": false,
+      "damage_events_identical": true,
+      "finish_identical": true,
+      "original_native_phase_comparison_passed": true,
+      "original_native_final_hp_identical": true,
+      "calculation_sha256": "9b632223a46a07546078a522568949dcb5741d0f56827d5bad6796995619ae10",
+      "scope": "Current offline replay compared independently to native machine and legacy Python; no new online settlement.",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/frozen/machine-migration.private.json",
+      "game_requests": 0
+    },
+    {
+      "seed": 3603,
+      "deterministic_repeat": true,
+      "outcome_identical": false,
+      "trace_identical": false,
+      "damage_events_identical": true,
+      "finish_identical": true,
+      "original_native_phase_comparison_passed": true,
+      "original_native_final_hp_identical": true,
+      "calculation_sha256": "d07da3984810e93429e1d1ea5f7d6f4603b1b6383db3fef3858c5ba8969d8d50",
+      "scope": "Current offline replay compared independently to native machine and legacy Python; no new online settlement.",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/frozen/machine-migration.private.json",
+      "game_requests": 0
+    }
+  ],
+  "request_accounting": {
+    "scope": "durably journaled calls in live-pvp; excludes the earlier single failed cache preflight (-6)",
+    "authenticated_calls": 21,
+    "login_refresh_calls": 1,
+    "earlier_failed_cache_preflight": 1,
+    "including_earlier_preflight": 23
+  },
+  "settlement_packets_read_definition": "two historical captured end packets, plus one live server end response per completed match; computed requests are not outcome inputs",
+  "executed_full_battles_definition": "distinct real pre-match snapshots run to terminal; repeated regression executions are not counted again",
+  "historical_game_requests_sent_2026_11_15": 22,
+  "updated_at": "2026-11-16T21:05:01.552272+08:00",
+  "game_requests_sent_scope": "37 previously reported scoped calls plus 16 journaled calls of seed4372 original/resume directories; excludes other UI queries and earlier rejected attempts. All-round accounting: assistant-progress.json.; plus 17 journaled calls in seed3603 original/resume directories. Excludes unrelated page synchronizations.",
+  "latest_validation_document": "docs/interfaces/arena-mechanisms-2026-11-16.md",
+  "latest_unit_tests": {
+    "count": 576,
+    "passed": true,
+    "scope": "All backend/tests; existing battle tests are a subset. No new real ticket consumption.",
+    "evidence": "local-validation/2026-11-16/arena-complete/arena-batch-tests.private.txt",
+    "game_requests": 0
+  },
+  "new_original_il_differential_comparisons_2026_11_16": 45,
+  "latest_mechanism_limitations": [
+    "Current ordinary reachable programs are connected, but unrestricted whole-client or arbitrary-input equality is not established.",
+    "Five real pre-battle inputs passed original-machine phase/final-HP comparison (36 actions,9 boundaries,19492 comparisons); all equipment,teams,positions,seeds and internal events are not exhaustively enumerated.",
+    "Offline native display projection preserves its controller-only queue cursor and isolates mutable graphs; it is not Unity UI event replay.",
+    "Non-guaranteed Unity skill-use random and nonzero elemental dodge remain explicit rejection paths; other-mode summon scaling is not fabricated.",
+    "Artificial mirror stress cases retain25 watchdog outcomes; a watchdog never assigns a winner.",
+    "This expansion sent zero game requests or mutations and did not start a new long live match."
+  ],
+  "dodge-original-il-parity": {
+    "vectors": 5,
+    "steps": 45,
+    "passed": true,
+    "method_tokens": [
+      "0x060013A8",
+      "0x060013AC"
+    ],
+    "game_requests": 0
+  },
+  "reference_seed_note": "Legacy seed/primary-effect counters describe the original fixture. Latest completed live seed is 3603; see latest_live_seed and live_full_settlements.",
+  "latest_live_seed": 3603,
+  "death-time-original-il-parity": {
+    "kind": "original client 13E2/13E5 and stat accumulator CE6; design getter injected, initial level/parity explicit",
+    "vectors": 24,
+    "steps": 312,
+    "comparisons": 1560,
+    "failure_count": 0,
+    "passed": true,
+    "unmodified_oracle_method_tokens": [
+      "0x060013E2",
+      "0x060013E5",
+      "0x06000CE6"
+    ],
+    "full_battle_original_il_parity": false,
+    "real_long_match_settlement": false,
+    "game_requests": 0,
+    "evidence": "local-validation/2026-11-16/webui-logic-replan/arena-engine/death-time-parity.private.json"
+  },
+  "energy-guard-original-il-parity": {
+    "vectors": 28,
+    "passed": true,
+    "method_token": "0x060013F8",
+    "scope": "supported ordinary EnergyGuard absorption boundaries only",
+    "game_requests": 0
+  },
+  "zero-counter-original-il-parity": {
+    "method_token": "0x06001403",
+    "zero_counter_returns_without_attacker_or_context": true,
+    "passed": true,
+    "scope": "zero-valued WoundedAddBuff early return only",
+    "game_requests": 0
+  },
+  "own-team-static-preflight": {
+    "entry_point": "PythonPvpResultProvider.capture -> validate_own_team",
+    "summary_attribute": "provider.preflight",
+    "scope": "actual attack deck, selected equipment references, selected/queued normal geometry and queued skill/potential/burst/effect configuration",
+    "unrelated_inventory_skills_checked": false,
+    "opponent_created": false,
+    "rng_created": false,
+    "combatants_created": false,
+    "full_stats_computed": false,
+    "battle_executed": false,
+    "guarantees_full_battle_support": false,
+    "not_checked": [
+      "unknown opponent",
+      "matching collection buffs and full stats",
+      "runtime opponent interactions"
+    ],
+    "calculation_report_schema_changed": false
+  },
+  "latest_battle_unit_tests": {
+    "testsRun": 223,
+    "passed": true,
+    "errors": 0,
+    "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s backend/tests -p test_battle*.py -q",
+    "evidence": "local-validation/2026-11-16/arena-complete/native-parity/battle_tests-final.private.log",
+    "game_requests": 0
+  },
+  "latest_engine_update_scope": "Added multiplier/payment/batch/rank/recovery integration; core combat calculation preserved. Core feature build is running; latest final UI/recovery refinements remain on disk because automatic review rejected final restart.",
+  "new_original_il_differential_comparisons_2026_11_16_scope": "Legacy value 45 covers Dodge steps only; DeathTime 1560 comparisons are reported separately.",
+  "historical_counters_before_seed3603": {
+    "executed_full_battles": 4,
+    "online_complete_matches": 3,
+    "game_requests_sent": 53,
+    "settlement_packets_read": 5
+  },
+  "completed_match_offline_calculations": [
+    {
+      "seed": 3603,
+      "status": "independent_offline_calculation_then_live_same_match_settlement_verified",
+      "source_directory": "local-validation\\2026-11-16\\webui\\live\\20261116-155856-327977-e9289e9dcdae8da7",
+      "evidence": "local-validation/2026-11-16/webui-logic-replan/arena-engine/current-match-155856/offline-calculation.private.json",
+      "input_scope": "five current pre-match own responses and this matching response only",
+      "winner": "blue",
+      "blue_survivors": 5,
+      "final_turn": 1,
+      "event_count": 51,
+      "random_draws": 3,
+      "unsupported_mechanisms_encountered": false,
+      "server_settlement_accepted": true,
+      "server_settlement_status": "accepted and six business postconditions passed",
+      "state_gate_verified": true,
+      "game_requests": 0,
+      "settlement_packets_read": 0,
+      "historical_results_read": 0,
+      "offline_game_requests": 0,
+      "live_evidence": "local-validation/2026-11-16/webui/live/20261116-160834-846688-4e69f26bdee2400e",
+      "standard_calculation_sha256": "6978021beb40a7bbaecd3020b00ff2c874b3970ed036bca8940245915dc0ed45"
+    }
+  ],
+  "pending_match_offline_calculations": [],
+  "latest_integrated_regression": {
+    "tests": 576,
+    "passed": true,
+    "offline_dom_checks": 305,
+    "offline_dom_synthetic_cases": 33,
+    "browser_visual_qa": false,
+    "evidence_root": "local-validation/2026-11-16/arena-complete",
+    "offline_dom_scope": "Latest source offline DOM contracts, no browser visual acceptance"
+  },
+  "historical_validation_before_arena_complete_2026_11_16": {
+    "updated_at": "2026-11-16T16:22:11.195760+08:00",
+    "latest_unit_tests": {
+      "testsRun": 271,
+      "passed": true,
+      "errors": 0,
+      "validation_kind": "Python offline unit regression, no live requests",
+      "run_at": "2026-11-16T13:46:18.668514+08:00"
+    },
+    "latest_mechanism_limitations": [
+      "DeathTime: 24 original-IL vectors, 312 steps and 1560 comparisons passed; full entry/order verified from source and offline integration, no real long-match settlement or per-event client differential yet.",
+      "Static own-team preflight covers the actual active deck and queued skill configurations only; unknown opponents, matching collection buffs/full stats and runtime interactions remain unverified.",
+      "Dodge: original IL rate/lifecycle differential 5 vectors/45 steps; no Dodge roll occurred in seed4372.",
+      "WoundedAddBuff only subtype0 magicValue0 no AddBuff, single attacker target; zero-value early return verified against original IL; other variants fail.",
+      "Unknown mechanisms retain same match without matching or settlement retry.",
+      "Original per-event client traces and final HP differential not proven."
+    ],
+    "latest_battle_unit_tests": {
+      "testsRun": 87,
+      "passed": true,
+      "errors": 0,
+      "validation_kind": "offline test_battle*.py suite; 9 DeathTime/counter and 11 preflight/skill-group tests added",
+      "validated_on": "2026-11-16",
+      "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s backend/tests -p 'test_battle*.py' -q",
+      "game_requests": 0
+    },
+    "latest_integrated_regression": {
+      "tests": 380,
+      "passed": true,
+      "offline_dom_checks": 294,
+      "browser_visual_qa": false
+    },
+    "latest_engine_update_scope": "Ordinary DeathTime, counter fix and static preflight verified offline; seed3603 independently computed, accepted by server, exited and postchecked. Still not a complete PvP resolver or a real DeathTime long battle."
+  },
+  "ordinary_pvp_current_design_mechanisms_implemented": true,
+  "complete_pvp_resolver_definition": "Unrestricted future-data/mode/random-stream support and complete-client parity are not established; current installed ordinary PvP reachable design mechanisms are implemented and exercised separately below.",
+  "arena_complete_expansion": {
+    "game_requests": 0,
+    "game_mutations": 0,
+    "original_client_dll_modified": false,
+    "static_designs": 203,
+    "static_skill_levels": 1153,
+    "static_effect_ids": 2603,
+    "static_child_edges": 292,
+    "static_configurations_including_summons": 2317,
+    "static_errors": 0,
+    "table_class_count": 39,
+    "ordinary_reachable_class_count": 30,
+    "runtime_classes_exercised_including_death_time": 31,
+    "synthetic_all_levels": {
+      "attempted": 2306,
+      "terminal": 2306,
+      "error_count": 0,
+      "effects_exercised": 2353,
+      "five_distinct_characters_per_team": true,
+      "explicit_breakthrough_queue": true
+    },
+    "ordinary_summon_rows": 29,
+    "summon_programs_executed": 24,
+    "frozen_semantic_regression_passed": true,
+    "frozen_trace_identical_seeds": [],
+    "frozen_outcome_damage_identical_seeds": [],
+    "original_evidence_overwritten": false,
+    "configuration_original_il_cases": 3459,
+    "configuration_original_il_comparisons": 328605,
+    "target_geometry_original_il_cases": 5328,
+    "conditions_original_il_cases": 3600,
+    "selector_original_il_cases": 256,
+    "next_owner_original_il_cases": 256,
+    "knockback_geometry_original_il_cases": 480,
+    "passive_extracted_source_cases": 11200,
+    "passive_extracted_source_comparisons": 12688,
+    "advanced_extracted_source_cases": 6344,
+    "advanced_extracted_source_event_comparisons": 11466,
+    "proofs_are_separately_scoped": true,
+    "delivery_build": "6173d4f2a8515f10",
+    "local_delivery_observed_at": "2026-11-16T20:19:29.116635+08:00",
+    "service_address": "http://127.0.0.1:8772",
+    "listener_pid": 10760,
+    "launcher_pid": 852,
+    "source_changed": false,
+    "cancellation_business_prefix_original_il_cases": 18,
+    "cooldown_business_prefix_original_il_cases": 180,
+    "business_prefix_il_scope": "E68 0000..004A (32 original instructions), 1450 0000..0056 (29 original instructions), presentation tails omitted and explicit dependencies injected; not full-method/EC1/full-battle IL parity.",
+    "original_machine_full_battle": {
+      "passed": true,
+      "seeds": [
+        13631,
+        5521,
+        15531,
+        4372,
+        3603
+      ],
+      "frozen_inputs": 5,
+      "actions": 36,
+      "turn_boundaries": 9,
+      "comparisons": 19492,
+      "differences": 0,
+      "original_business_methods_verified": 2230,
+      "original_client_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/cases/matrix-parity.private.json",
+      "scope": "Original1046 selection and125C machine-controlled full battles; selected phase fields and final HP/SP/PRNG; external offline cache/display/logging boundaries audited. Not all intra-action events or arbitrary-input equivalence.",
+      "game_requests": 0,
+      "settlement_inputs": 0,
+      "arbitrary_input_equivalence_proven": false
+    },
+    "retained_reservation_original_il_vectors": 88,
+    "retained_reservation_original_il_comparisons": 925,
+    "retained_reservation_original_methods": 23,
+    "existing_reservation_manager_vectors": 40,
+    "existing_reservation_manager_comparisons": 188,
+    "frozen_migration_passed": true,
+    "legacy_outcome_identical": false,
+    "legacy_trace_identical": false,
+    "legacy_turns": {
+      "5521": [
+        3,
+        4
+      ],
+      "15531": [
+        1,
+        2
+      ],
+      "4372": [
+        3,
+        4
+      ],
+      "3603": [
+        1,
+        2
+      ]
+    },
+    "legacy_hp_correction": {
+      "seed": 5521,
+      "team": "blue",
+      "character": 384,
+      "previous": 1608,
+      "current": 4556,
+      "reason": "Original1118 empty queue uses burst0 rather than owned maximum3; current value matches native output."
+    },
+    "normal_initialized_phase_fields": 380,
+    "disk_build_id": "6173d4f2a8515f10",
+    "deployment_applied": true,
+    "deployment_block_reason": null
+  },
+  "historical_final_code_live_snapshot_recomputations_before_arena_complete": [
+    {
+      "kind": "current code and static own-team preflight; frozen reports read only after recomputation",
+      "seed": 5521,
+      "byte_identical": true,
+      "calculation_sha256": "e47ce4878729a6dd6e47bd40c465cefd1e4e4759f2641841901da372404869d6",
+      "event_count": 130,
+      "random_draws": 10,
+      "final_turn": 3,
+      "own_preflight_actor_count": 5,
+      "own_preflight_queued_costume_count": 10,
+      "preserved_legacy_error_null": true,
+      "game_requests": 0
+    },
+    {
+      "kind": "current code and static own-team preflight; frozen reports read only after recomputation",
+      "seed": 15531,
+      "byte_identical": true,
+      "calculation_sha256": "7e0eece61a5798889e7d734c19e6cab6cdeca473c895534b5d9343acc7230a49",
+      "event_count": 51,
+      "random_draws": 3,
+      "final_turn": 1,
+      "own_preflight_actor_count": 5,
+      "own_preflight_queued_costume_count": 10,
+      "preserved_legacy_error_null": false,
+      "game_requests": 0
+    },
+    {
+      "kind": "current code and static own-team preflight; frozen reports read only after recomputation",
+      "seed": 4372,
+      "byte_identical": true,
+      "calculation_sha256": "bbae4ebc790e067cd6f8a7326233386dfef64a42f0ce680c9da049e387fdc433",
+      "event_count": 119,
+      "random_draws": 8,
+      "final_turn": 3,
+      "own_preflight_actor_count": 5,
+      "own_preflight_queued_costume_count": 10,
+      "preserved_legacy_error_null": false,
+      "game_requests": 0
+    }
+  ],
+  "historical_before_native_machine_audit_2026_11_16": {
+    "updated_at": "2026-11-16T17:46:17.773938+08:00",
+    "latest_unit_tests": {
+      "count": 490,
+      "passed": true,
+      "scope": "all backend/tests via unittest discover; 185 test_battle cases are a subset, not extra tests",
+      "evidence": "local-validation/2026-11-16/arena-complete/unit-tests.private.log",
+      "game_requests": 0
+    },
+    "latest_battle_unit_tests": {
+      "testsRun": 185,
+      "passed": true,
+      "errors": 0,
+      "validation_kind": "offline test_battle*.py suite plus separately counted arena integration/recovery tests in full suite",
+      "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s backend/tests -q",
+      "game_requests": 0
+    },
+    "latest_integrated_regression": {
+      "tests": 490,
+      "passed": true,
+      "offline_dom_checks": 294,
+      "browser_visual_qa": false,
+      "evidence_root": "local-validation/2026-11-16/arena-complete"
+    },
+    "latest_engine_update_scope": "Current installed ordinary PvP reachable mechanics are implemented; 2306 all-level distinct-character synthetic battles and four frozen real-input regressions pass. Complete-client per-event/final-HP parity is not implied.",
+    "latest_mechanism_limitations": [
+      "All current ordinary reachable class programs are connected; this is not an unrestricted whole-client parity claim.",
+      "203 type=0 designs include 13 story NPC/helper designs; this is not an obtainable/released-costume census.",
+      "2306 distinct-character synthetic battles exercise every skill level in base/full-enhancement profiles; all equipment, node subsets, teams, positions and random seeds are not exhaustively enumerated.",
+      "Mirror stress cases retain 25 watchdog outcomes (20 NPC/helper, 5 supported sustain/dodge loops); watchdog never assigns a winner.",
+      "PvpDefault battleEndTurn50 is a presentation skip threshold with a verified result, not evidence to invent a local draw or winner.",
+      "Unknown/random-stream/other-mode input failures preserve the same match; no automatic rematching or settlement replay.",
+      "No new game requests, live matches, per-event client trace or final HP comparison were performed in this mechanism expansion."
+    ],
+    "arena_complete_expansion": {
+      "game_requests": 0,
+      "game_mutations": 0,
+      "original_client_dll_modified": false,
+      "static_designs": 203,
+      "static_skill_levels": 1153,
+      "static_effect_ids": 2603,
+      "static_child_edges": 292,
+      "static_configurations_including_summons": 2317,
+      "static_errors": 0,
+      "table_class_count": 39,
+      "ordinary_reachable_class_count": 30,
+      "runtime_classes_exercised_including_death_time": 31,
+      "synthetic_all_levels": {
+        "attempted": 2306,
+        "terminal": 2306,
+        "error_count": 0,
+        "effects_exercised": 2353,
+        "five_distinct_characters_per_team": true
+      },
+      "ordinary_summon_rows": 29,
+      "summon_programs_executed": 24,
+      "frozen_semantic_regression_passed": true,
+      "frozen_trace_identical_seeds": [
+        15531,
+        3603
+      ],
+      "frozen_outcome_damage_identical_seeds": [
+        5521,
+        15531,
+        4372,
+        3603
+      ],
+      "original_evidence_overwritten": false,
+      "configuration_original_il_cases": 3459,
+      "configuration_original_il_comparisons": 328605,
+      "target_geometry_original_il_cases": 5328,
+      "conditions_original_il_cases": 3600,
+      "selector_original_il_cases": 256,
+      "next_owner_original_il_cases": 256,
+      "knockback_geometry_original_il_cases": 480,
+      "passive_extracted_source_cases": 11200,
+      "passive_extracted_source_comparisons": 12688,
+      "advanced_extracted_source_cases": 6344,
+      "advanced_extracted_source_event_comparisons": 11466,
+      "proofs_are_separately_scoped": true,
+      "delivery_build": "8fdd100a645a4dbb",
+      "local_delivery_observed_at": "2026-11-16T17:46:17.773938+08:00",
+      "service_address": "http://127.0.0.1:8772",
+      "listener_pid": 21560,
+      "launcher_pid": 34224,
+      "source_changed": false,
+      "cancellation_business_prefix_original_il_cases": 18,
+      "cooldown_business_prefix_original_il_cases": 180,
+      "business_prefix_il_scope": "E68 0000..004A (32 original instructions), 1450 0000..0056 (29 original instructions), presentation tails omitted and explicit dependencies injected; not full-method/EC1/full-battle IL parity."
+    },
+    "final_code_live_snapshot_recomputations": [
+      {
+        "seed": 5521,
+        "deterministic_repeat": true,
+        "outcome_identical": true,
+        "damage_events_identical": true,
+        "finish_identical": true,
+        "trace_identical": false,
+        "calculation_sha256": "5961274caa79e8fa5c8bf2f39c6e3b6f7beb916e4cce2b1c96847e8d6ee70cb3",
+        "game_requests": 0,
+        "evidence": "local-validation/2026-11-16/arena-complete/frozen/regression.private.json"
+      },
+      {
+        "seed": 15531,
+        "deterministic_repeat": true,
+        "outcome_identical": true,
+        "damage_events_identical": true,
+        "finish_identical": true,
+        "trace_identical": true,
+        "calculation_sha256": "7e0eece61a5798889e7d734c19e6cab6cdeca473c895534b5d9343acc7230a49",
+        "game_requests": 0,
+        "evidence": "local-validation/2026-11-16/arena-complete/frozen/regression.private.json"
+      },
+      {
+        "seed": 4372,
+        "deterministic_repeat": true,
+        "outcome_identical": true,
+        "damage_events_identical": true,
+        "finish_identical": true,
+        "trace_identical": false,
+        "calculation_sha256": "1a8b37ba9a00684c4670dfec13b2241701b2e336a4a4e8686381e64c86fdde05",
+        "game_requests": 0,
+        "evidence": "local-validation/2026-11-16/arena-complete/frozen/regression.private.json"
+      },
+      {
+        "seed": 3603,
+        "deterministic_repeat": true,
+        "outcome_identical": true,
+        "damage_events_identical": true,
+        "finish_identical": true,
+        "trace_identical": true,
+        "calculation_sha256": "6978021beb40a7bbaecd3020b00ff2c874b3970ed036bca8940245915dc0ed45",
+        "game_requests": 0,
+        "evidence": "local-validation/2026-11-16/arena-complete/frozen/regression.private.json"
+      }
+    ]
+  },
+  "historical_service_before_successful_start_2026_11_16": {
+    "updated_at": "2026-11-16T19:26:27.611036+08:00"
+  },
+  "historical_before_arena_multiplier_batch_2026_11_16": {
+    "updated_at": "2026-11-16T20:19:29.116635+08:00",
+    "latest_unit_tests": {
+      "count": 528,
+      "passed": true,
+      "scope": "All backend/tests;223 test_battle*.py cases are a subset, not extra tests.",
+      "evidence": "local-validation/2026-11-16/arena-complete/native-parity/backend_tests-final.private.log",
+      "game_requests": 0
+    },
+    "latest_integrated_regression": {
+      "tests": 528,
+      "passed": true,
+      "offline_dom_checks": 294,
+      "browser_visual_qa": false,
+      "evidence_root": "local-validation/2026-11-16/arena-complete",
+      "offline_dom_scope": "Historical previous-build check; no new browser visual acceptance."
+    },
+    "latest_engine_update_scope": "Current ordinary PvP mechanics connected; five original-machine full-battle phase/final-HP comparisons pass with19492 comparisons and0 differences. Tested source is loaded in the local service."
+  },
+  "arena_multiplier_batch": {
+    "checked_at": "2026-11-16T21:05:01.552272+08:00",
+    "url": "http://127.0.0.1:8772",
+    "http_status": 200,
+    "running_build_id": "3fce6a3a24c63620",
+    "disk_build_id": "14e91010d99f7933",
+    "source_changed": true,
+    "authenticated": true,
+    "active": null,
+    "background_active": null,
+    "reconciliation_required": false,
+    "arena_pending": false,
+    "latest_validation": {
+      "backend_tests": 576,
+      "backend_tests_passed": true,
+      "offline_dom_checks": 305,
+      "offline_dom_synthetic_cases": 33,
+      "offline_dom_errors": 0,
+      "rank_original_il_comparisons": 25461,
+      "rank_original_il_differences": 0
+    },
+    "live_readonly_check": {
+      "state": "succeeded",
+      "request_count": 6,
+      "paths": [
+        "/ChargeCostInfo",
+        "/PvpBattleUserInfo",
+        "/PvpBattleDeckInfo",
+        "/PvpBattleHistory",
+        "/BattleVerifyState",
+        "/ServerNowTime"
+      ],
+      "free_tickets": 49,
+      "rank_label": "白金III · 下一段 白金II：1700 VP（还差 34 分）"
+    },
+    "actual_ticket_consuming_tests": 0,
+    "browser_visual_qa": {
+      "completed": false,
+      "reason": "Computer Use stopped: current browser URL could not be determined confidently"
+    },
+    "final_restart": {
+      "applied": false,
+      "reason": "Automatic approval review rejected the final restart command: blocked by policy",
+      "running_core_features": [
+        "multipliers_1_to_40",
+        "fixed_multiplier_batch",
+        "persistent_ticket_budget",
+        "per_match_evidence_and_recovery",
+        "rank_progress"
+      ],
+      "pending_refinements": [
+        "batch_failure_summary",
+        "batch_recovery_history_label",
+        "pre_match_missing_request_diagnostic",
+        "background_wallet_refresh_capability_metadata"
+      ]
+    },
+    "static_assets": {
+      "latest_assistant_js_served": true,
+      "sha256": "507d7a035fe89eeaf9c3772acaa06a994d4b87559b9eda63c55524945288630d",
+      "browser_refresh_required": true
+    }
+  },
+  "event_combat_2026_11_17": {
+    "checked_at": "2026-11-17T11:08:34.667909+08:00",
+    "status": "implemented_offline_verified_not_deployed",
+    "document": "docs/interfaces/event-combat-2026-11-17.md",
+    "modes": [
+      "event_normal_challenge",
+      "monster_hunt_formal",
+      "monster_hunt_practice"
+    ],
+    "production_entrypoints": [
+      "event_battle",
+      "monster_hunt",
+      "combat_check",
+      "combat_resume"
+    ],
+    "disk": {
+      "build_id": "44668c1bd5b1bd9c",
+      "feature_pages": 13,
+      "bindings": 174
+    },
+    "running_service": {
+      "port": 8772,
+      "pid": 9932,
+      "build_id": "d793f5c8fc135d95",
+      "features": 12,
+      "routes": 162,
+      "has_event_combat": false,
+      "source_changed": true,
+      "authenticated": true,
+      "active": null,
+      "reconciliation_required": false
+    },
+    "verification": {
+      "backend_tests": 755,
+      "backend_passed": true,
+      "current_dom": 395,
+      "previous_dom": 336,
+      "daily_dom": 27,
+      "dom_errors": 0,
+      "native_driver_cases": 6,
+      "native_same_session_resume_cases": 2,
+      "live_game_acceptance": false,
+      "browser_visual_qa": false
+    },
+    "game_requests_sent": 0,
+    "resource_mutations": 0,
+    "evidence_root": "local-validation/2026-11-17/event-combat",
+    "remaining": [
+      "Load disk code after authorized service restart",
+      "Bounded current-season live game verification and resource postchecks",
+      "Browser interaction and visual acceptance"
+    ],
+    "boundaries": [
+      "Saved in-game squads; one battle per operation",
+      "Practice uses current user level",
+      "No paid AP substitution",
+      "Current client/host fingerprint required",
+      "Non-guaranteed Unity auto-skill probability remains guarded"
+    ]
+  }
+}

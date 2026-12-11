@@ -1,0 +1,1156 @@
+{
+  "capture": "fish.saz",
+  "descriptor_sha256": "84af9dc30b28f8a972d4aa090771067d32f2f9216524bd68401189926bb7a9cf",
+  "routes": [
+    {
+      "name": "FishingBoatSkinBuy",
+      "path": "/FishingBoatSkinBuy",
+      "method": "PUT",
+      "python_method": "fishing_boat_skin_buy",
+      "module": "fishing",
+      "request": "FishingBoatSkinBuyRequest",
+      "response": "FishingBoatSkinBuyResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "skin_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15496
+      ]
+    },
+    {
+      "name": "FishingBoatSkinSet",
+      "path": "/FishingBoatSkinSet",
+      "method": "PUT",
+      "python_method": "fishing_boat_skin_set",
+      "module": "fishing",
+      "request": "FishingBoatSkinSetRequest",
+      "response": "FishingBoatSkinSetResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "skin_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15508
+      ]
+    },
+    {
+      "name": "FishingShopBuyInfo",
+      "path": "/FishingShopBuyInfo",
+      "method": "PUT",
+      "python_method": "fishing_shop_buy_info",
+      "module": "fishing",
+      "request": "FishingShopBuyInfoRequest",
+      "response": "FishingShopBuyInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "buy_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.FishingShopBuyDBInfo"
+        },
+        {
+          "name": "daily_reset_time",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "weekly_reset_time",
+          "number": 3,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "monthly_reset_time",
+          "number": 4,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15517,
+        15599,
+        15634,
+        15789
+      ]
+    },
+    {
+      "name": "FishingShopSell",
+      "path": "/FishingShopSell",
+      "method": "PUT",
+      "python_method": "fishing_shop_sell",
+      "module": "fishing",
+      "request": "FishingShopSellRequest",
+      "response": "FishingShopSellResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "sell_item_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.FishingShopSellItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15531
+      ]
+    },
+    {
+      "name": "FishingShopBuy",
+      "path": "/FishingShopBuy",
+      "method": "PUT",
+      "python_method": "fishing_shop_buy",
+      "module": "fishing",
+      "request": "FishingShopBuyRequest",
+      "response": "FishingShopBuyResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "group_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "buy_count",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "use_item_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15543,
+        15650
+      ]
+    },
+    {
+      "name": "FishingVoyageStart",
+      "path": "/FishingVoyageStart",
+      "method": "PUT",
+      "python_method": "fishing_voyage_start",
+      "module": "fishing",
+      "request": "FishingVoyageStartRequest",
+      "response": "FishingVoyageStartResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "map_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "is_multi_host",
+          "number": 1,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15561,
+        15809
+      ]
+    },
+    {
+      "name": "FishingVoyageEnd",
+      "path": "/FishingVoyageEnd",
+      "method": "PUT",
+      "python_method": "fishing_voyage_end",
+      "module": "fishing",
+      "request": "FishingVoyageEndRequest",
+      "response": "FishingVoyageEndResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15629,
+        15900
+      ]
+    },
+    {
+      "name": "FishingRodSet",
+      "path": "/FishingRodSet",
+      "method": "PUT",
+      "python_method": "fishing_rod_set",
+      "module": "fishing",
+      "request": "FishingRodSetRequest",
+      "response": "FishingRodSetResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "rod_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "equipped_rod_inven_index",
+          "number": 1,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15796
+      ]
+    },
+    {
+      "name": "FishingCasting",
+      "path": "/FishingCasting",
+      "method": "PUT",
+      "python_method": "fishing_casting",
+      "module": "fishing",
+      "request": "FishingCastingRequest",
+      "response": "FishingCastingResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "casting_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15813,
+        15860,
+        15892,
+        15896
+      ]
+    },
+    {
+      "name": "FishingBiteStart",
+      "path": "/FishingBiteStart",
+      "method": "PUT",
+      "python_method": "fishing_bite_start",
+      "module": "fishing",
+      "request": "FishingBiteStartRequest",
+      "response": "FishingBiteStartResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "fish_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.FishingGameFishInfo"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15822,
+        15871
+      ]
+    },
+    {
+      "name": "FishingBiteFishStaminaUpdate",
+      "path": "/FishingBiteFishStaminaUpdate",
+      "method": "PUT",
+      "python_method": "fishing_bite_fish_stamina_update",
+      "module": "fishing",
+      "request": "FishingBiteFishStaminaUpdateRequest",
+      "response": "FishingBiteFishStaminaUpdateResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "stamina",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "stamina",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15825,
+        15832,
+        15834,
+        15846,
+        15875,
+        15883,
+        15885,
+        15888
+      ]
+    },
+    {
+      "name": "FishingBiteEnd",
+      "path": "/FishingBiteEnd",
+      "method": "PUT",
+      "python_method": "fishing_bite_end",
+      "module": "fishing",
+      "request": "FishingBiteEndRequest",
+      "response": "FishingBiteEndResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "collection_fish_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.FishingCollectionDBInfo"
+        },
+        {
+          "name": "level",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "exp",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15847,
+        15889
+      ]
+    },
+    {
+      "name": "LifeInfo",
+      "path": "/LifeInfo",
+      "method": "PUT",
+      "python_method": "life_info",
+      "module": "life",
+      "request": "LifeInfoRequest",
+      "response": "LifeInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "object_place_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeWorldObjectPlaceDBInfo"
+        },
+        {
+          "name": "life_user_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.LifeUserDBInfo"
+        },
+        {
+          "name": "life_item_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "life_furnishings_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "life_tool_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeToolDBInfo"
+        },
+        {
+          "name": "life_duration_buff_info",
+          "number": 6,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeEatFoodDBInfo"
+        },
+        {
+          "name": "life_citizen_list",
+          "number": 7,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeCitizenDBInfo"
+        },
+        {
+          "name": "life_collection_id",
+          "number": 8,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "helper_info",
+          "number": 9,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeHelperDBInfo"
+        },
+        {
+          "name": "helper_gacha_info",
+          "number": 10,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeHelperGachaDBInfo"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15677,
+        15687,
+        15706
+      ]
+    },
+    {
+      "name": "LifeShopBuyInfo",
+      "path": "/LifeShopBuyInfo",
+      "method": "PUT",
+      "python_method": "life_shop_buy_info",
+      "module": "life",
+      "request": "LifeShopBuyInfoRequest",
+      "response": "LifeShopBuyInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "buy_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.LifeShopBuyDBInfo"
+        },
+        {
+          "name": "daily_reset_time",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "weekly_reset_time",
+          "number": 3,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "monthly_reset_time",
+          "number": 4,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15689
+      ]
+    },
+    {
+      "name": "LifeWorldChoice",
+      "path": "/LifeWorldChoice",
+      "method": "PUT",
+      "python_method": "life_world_choice",
+      "module": "life",
+      "request": "LifeWorldChoiceRequest",
+      "response": "LifeWorldChoiceResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "world_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "chunk_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15703
+      ]
+    },
+    {
+      "name": "SpineInteractionRewardInfo",
+      "path": "/SpineInteractionRewardInfo",
+      "method": "PUT",
+      "python_method": "spine_interaction_reward_info",
+      "module": "life",
+      "request": "SpineInteractionRewardInfoRequest",
+      "response": "SpineInteractionRewardInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "spine_reward_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.SpineInteractionRewardDBInfo"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15223
+      ]
+    },
+    {
+      "name": "SpineInteractionAchievementSave",
+      "path": "/SpineInteractionAchievementSave",
+      "method": "PUT",
+      "python_method": "spine_interaction_achievement_save",
+      "module": "life",
+      "request": "SpineInteractionAchievementSaveRequest",
+      "response": "SpineInteractionAchievementSaveResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "spine_interaction_achievement_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.SpineInteractionAchievementDBInfo"
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15229
+      ]
+    },
+    {
+      "name": "MiniGameBoardInfo",
+      "path": "/MiniGameBoardInfo",
+      "method": "PUT",
+      "python_method": "mini_game_board_info",
+      "module": "minigames",
+      "request": "MiniGameBoardInfoRequest",
+      "response": "MiniGameBoardInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "mini_game_board_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniGameBoardDBInfo"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15234
+      ]
+    },
+    {
+      "name": "MiniGameBoardPlay",
+      "path": "/MiniGameBoardPlay",
+      "method": "PUT",
+      "python_method": "mini_game_board_play",
+      "module": "minigames",
+      "request": "MiniGameBoardPlayRequest",
+      "response": "MiniGameBoardPlayResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "consume_item",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "mini_game_board_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniGameBoardDBInfo"
+        },
+        {
+          "name": "mini_game_controller_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniGameMoveControllerInfo"
+        },
+        {
+          "name": "complete_reward",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "scaffold_reward",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15235,
+        15240
+      ]
+    },
+    {
+      "name": "EquipSmelting",
+      "path": "/EquipSmelting",
+      "method": "PUT",
+      "python_method": "equip_smelting",
+      "module": "equipment",
+      "request": "EquipSmeltingRequest",
+      "response": "EquipSmeltingResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "item_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "equip_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "char_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.CharDBInfo"
+        },
+        {
+          "name": "result_type",
+          "number": 3,
+          "wire_type": "TYPE_ENUM",
+          "repeated": false,
+          "type_name": ".proto.net.Define_EquipUpgradeResultType"
+        },
+        {
+          "name": "result_grade",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "equip_mileage_exchange_gage",
+          "number": 5,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "reward_info_bundle",
+          "number": 6,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15384
+      ]
+    },
+    {
+      "name": "CostumeAllRounderUpgrade",
+      "path": "/CostumeAllRounderUpgrade",
+      "method": "PUT",
+      "python_method": "costume_all_rounder_upgrade",
+      "module": "characters",
+      "request": "CostumeAllRounderUpgradeRequest",
+      "response": "CostumeAllRounderUpgradeResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "costume_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "product_group_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "product_id",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "use_item_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15988
+      ]
+    },
+    {
+      "name": "UseRandomBox",
+      "path": "/UseRandomBox",
+      "method": "PUT",
+      "python_method": "use_random_box",
+      "module": "items",
+      "request": "UseRandomBoxRequest",
+      "response": "UseRandomBoxResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "use_count",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        16252
+      ]
+    },
+    {
+      "name": "UseResourceItem",
+      "path": "/UseResourceItem",
+      "method": "PUT",
+      "python_method": "use_resource_item",
+      "module": "items",
+      "request": "UseResourceItemRequest",
+      "response": "UseResourceItemResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "use_count",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "select_value",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "first_auto_revive_set_char_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        16561,
+        16571
+      ]
+    },
+    {
+      "name": "TutorialClear",
+      "path": "/TutorialClear",
+      "method": "PUT",
+      "python_method": "tutorial_clear",
+      "module": "session",
+      "request": "TutorialClearRequest",
+      "response": "TutorialClearResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "clear_tutorial_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "observed_direct": true,
+      "observed_in_batch": false,
+      "session_ids": [
+        15750
+      ]
+    }
+  ]
+}

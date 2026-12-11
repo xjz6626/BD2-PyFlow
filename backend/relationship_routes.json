@@ -1,0 +1,533 @@
+{
+  "client_version": "2.38.11",
+  "assembly_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+  "scope": "additional source-reversed relationship routes; capture coverage is separate",
+  "routes": [
+    {
+      "name": "FriendshipGift",
+      "path": "/FriendshipGift",
+      "method": "PUT",
+      "python_method": "friendship_gift",
+      "module": "dating",
+      "request": "FriendshipGiftRequest",
+      "response": "FriendshipGiftResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "costume_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "item_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "friendship_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.FriendshipDBInfo"
+        },
+        {
+          "name": "gained_exp",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007431"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὭὤὬὨὦὥὢὢὩὡὡ",
+          "token": "0x06007431",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.FriendshipGiftRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.FriendshipGiftRequest::set_CostumeId(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007431",
+              "type": "FriendshipManageUI",
+              "method": "ὪὫὯὬὮὩὥὩὨὦὢ",
+              "token": "0x0600F8A4",
+              "il_offset": 881
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FriendshipSpecialEpisodeClear",
+      "path": "/FriendshipSpecialEpisodeClear",
+      "method": "PUT",
+      "python_method": "friendship_special_episode_clear",
+      "module": "dating",
+      "request": "FriendshipSpecialEpisodeClearRequest",
+      "response": "FriendshipSpecialEpisodeClearResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "group_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "clear_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.FriendshipSpecialEpisodeDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007435"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὠὤὪὠὦὢὡὬὠὢὤ",
+          "token": "0x06007435",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.FriendshipSpecialEpisodeClearRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.FriendshipSpecialEpisodeClearRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.FriendshipSpecialEpisodeClearRequest::set_Id(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007435",
+              "type": "EventStoryUI/ὢὦὢὤὧὫὨὢὨὭὬ",
+              "method": "ὬὫὮὪὯὭὤὦὨὭὡ",
+              "token": "0x0600E618",
+              "il_offset": 77
+            },
+            {
+              "builder_token": "0x06007435",
+              "type": "FriendshipStoryPopupUI/ὩὦὧὠὬὪὨὭὡὠὩ",
+              "method": "ὡὮὯὭὣὠὥὡὨὥὣ",
+              "token": "0x0600F931",
+              "il_offset": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DatingMessageReward",
+      "path": "/DatingMessageReward",
+      "method": "PUT",
+      "python_method": "dating_message_reward",
+      "module": "dating",
+      "request": "DatingMessageRewardRequest",
+      "response": "DatingMessageRewardResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "group_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007055"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὭὬὧὩὫὨὣὭὤὤὠ",
+          "token": "0x06007055",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.DatingMessageRewardRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.DatingMessageRewardRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.DatingMessageRewardRequest::set_Id(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007055",
+              "type": "DatingChatMessage",
+              "method": "ClickDatingGiftMsgReward",
+              "token": "0x0600CFB8",
+              "il_offset": 39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DatingApBuy",
+      "path": "/DatingApBuy",
+      "method": "PUT",
+      "python_method": "dating_ap_buy",
+      "module": "dating",
+      "request": "DatingApBuyRequest",
+      "response": "DatingApBuyResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "buy_count",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "use_item_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "daily_purchase_count",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06007069"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὪὦὢὬὤὩὬὪὪὨὠ",
+          "token": "0x06007069",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.DatingApBuyRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.DatingApBuyRequest::set_BuyCount(System.Int32)",
+            "System.Void Proto.Net.DatingApBuyRequest::set_UseItemInfo(Proto.Net.ItemDBInfo)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06007069",
+              "type": "DatingCountBuyPopupUI",
+              "method": "OnClickUI",
+              "token": "0x0600D048",
+              "il_offset": 255
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CharPartnerReward",
+      "path": "/CharPartnerReward",
+      "method": "PUT",
+      "python_method": "char_partner_reward",
+      "module": "characters",
+      "request": "CharPartnerRewardRequest",
+      "response": "CharPartnerRewardResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "reward_step",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "item_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "reward_char_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CharDBInfo"
+        },
+        {
+          "name": "equip_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "costume_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CostumeDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060192EC"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὣὫὩὬὯὠὭὥὯὧὧ",
+          "token": "0x060192EC",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CharPartnerRewardRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.CharPartnerRewardRequest::set_InvenIndex(System.Int64)",
+            "System.Void Proto.Net.CharPartnerRewardRequest::set_RewardStep(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060192EC",
+              "type": "CharFriendShipUI",
+              "method": "OnClickUI",
+              "token": "0x0600B443",
+              "il_offset": 137
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CharPartnerStoryReward",
+      "path": "/CharPartnerStoryReward",
+      "method": "PUT",
+      "python_method": "char_partner_story_reward",
+      "module": "characters",
+      "request": "CharPartnerStoryRewardRequest",
+      "response": "CharPartnerStoryRewardResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "partner_char_index",
+          "number": 3,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "item_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "reward_char_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CharDBInfo"
+        },
+        {
+          "name": "equip_info",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.EquipDBInfo"
+        },
+        {
+          "name": "costume_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.CostumeDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060192EE"
+      ],
+      "evidence_kind": "installed client request builder and protocol descriptors; not a captured route",
+      "preconditions": [
+        "current server state and design tables; no captured IDs or costs",
+        "single mutation followed by fresh state verification"
+      ],
+      "observed_preceding_paths": [],
+      "source_evidence": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὮὢὠὢὫὬὧὮὬὠὧ",
+          "token": "0x060192EE",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CharPartnerStoryRewardRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.CharPartnerStoryRewardRequest::set_InvenIndex(System.Int64)",
+            "System.Void Proto.Net.CharPartnerStoryRewardRequest::set_PartnerCharIndex(System.Int64)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060192EE",
+              "type": "CharFriendShipUI",
+              "method": "OnClickUI",
+              "token": "0x0600B443",
+              "il_offset": 321
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

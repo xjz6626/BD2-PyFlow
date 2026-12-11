@@ -1,0 +1,2587 @@
+{
+  "checked_at": "2026-11-17T00:40:25.099049+08:00",
+  "live_ui_base_url": "http://127.0.0.1:8772",
+  "server_pid": 9932,
+  "client_version": "2.38.11",
+  "reference": {
+    "repository": "https://github.com/moonheart/mementomori-helper",
+    "commit": "e98fca5ad7fd678c2455b89f339628eae3289f15",
+    "root_license_read": "LGPL-2.1",
+    "copied_code_or_assets": false
+  },
+  "captured_routes": 149,
+  "archived_routes": 7,
+  "source_routes": 6,
+  "total_bindings": 173,
+  "feature_pages": [
+    {
+      "description": "勾选任务，一次执行，逐步查看结果",
+      "icon": "bot",
+      "id": "routine",
+      "label": "自动收菜",
+      "modules": [
+        "mail",
+        "cafeteria"
+      ],
+      "query": true,
+      "routes": [
+        "CafeteriaCumulativeReward",
+        "CafeteriaInfo",
+        "CafeteriaRegularCostumeInteractionAllReward",
+        "CafeteriaRegularCostumeNoteInfo",
+        "CashMailInfo",
+        "MailHistoryInfo",
+        "MailInfo",
+        "MailOpen",
+        "SquareReward",
+        "SquareRewardInfo",
+        "StatueHitInfo",
+        "CafeteriaRegularCostumeNoteAllReward"
+      ]
+    },
+    {
+      "description": "当前卡池、免费单抽与指定抽卡券",
+      "icon": "sparkles",
+      "id": "gacha",
+      "label": "抽卡",
+      "modules": [
+        "gacha"
+      ],
+      "query": true,
+      "routes": [
+        "GachaBuy",
+        "GachaInfo",
+        "GachaLog"
+      ]
+    },
+    {
+      "description": "角色升级、服装潜能与突破进度",
+      "icon": "users",
+      "id": "growth",
+      "label": "角色养成",
+      "modules": [
+        "characters"
+      ],
+      "query": true,
+      "routes": [
+        "AllCharRefresh",
+        "CharAwakeInfo",
+        "CharGrowth",
+        "CharInfo",
+        "CharPartnerInfo",
+        "CharScoutInfo",
+        "CharSpecialScoutBuy",
+        "ChargeCostInfo",
+        "CostumeInfo",
+        "CostumeNodeActivation",
+        "DeckCostumeSettingInfo",
+        "DeckInfo",
+        "DeckSave",
+        "CharPartnerReward",
+        "CharPartnerStoryReward"
+      ]
+    },
+    {
+      "description": "装备库存、锁定、炼制、分解与制作",
+      "icon": "shield",
+      "id": "equipment",
+      "label": "装备工坊",
+      "modules": [
+        "equipment",
+        "crafting"
+      ],
+      "query": true,
+      "routes": [
+        "EquipBatchUse",
+        "EquipBreak",
+        "EquipInfo",
+        "EquipPresetInfo",
+        "EquipSequenceSmelting",
+        "EquipUpgradeToBreakAuto",
+        "PresetInfo",
+        "PresetUse",
+        "AlchemyBatch",
+        "EquipMaking"
+      ]
+    },
+    {
+      "description": "领取已完成派遣，选择天赋角色重新派遣",
+      "icon": "compass",
+      "id": "dispatch",
+      "label": "派遣",
+      "modules": [],
+      "query": true,
+      "routes": [
+        "DispatchInfo",
+        "TalentSkillUse"
+      ]
+    },
+    {
+      "description": "狩猎、金币、经验与属性石扫荡",
+      "icon": "mountain",
+      "id": "adventure",
+      "label": "狩猎与副本",
+      "modules": [
+        "dispatch",
+        "battle",
+        "map"
+      ],
+      "query": true,
+      "routes": [
+        "ActiveMap",
+        "BattleEnd",
+        "BattleEnter",
+        "BattleExit",
+        "BattleRecordInfo",
+        "BattleStart",
+        "BattleVerifyState",
+        "FieldDeckInfo",
+        "FieldObjectInfo",
+        "FieldObjectReward",
+        "FieldTrapInfo",
+        "HuntDispatch",
+        "HuntDispatchInfo",
+        "HuntingGroundInfo",
+        "HuntingGroundInfoList",
+        "MonsterInfo",
+        "PackEventBattleInfo",
+        "PackInGameInfo",
+        "PackInfo",
+        "PackJamEvent",
+        "PackPreviewInfo",
+        "QuestClear",
+        "QuestMaxClearInfo",
+        "QuestUpdate",
+        "SaveUserPosition",
+        "StatueObjectReward",
+        "SupporterBattleInfo",
+        "TodayQuestInfo",
+        "WaypointInfo"
+      ]
+    },
+    {
+      "description": "每日每周、通行证与登录奖励",
+      "icon": "gift",
+      "id": "rewards",
+      "label": "任务与奖励",
+      "modules": [
+        "missions",
+        "account"
+      ],
+      "query": true,
+      "routes": [
+        "AchievementClear",
+        "AchievementInfo",
+        "Attendance",
+        "AttendanceInfo",
+        "CashBonusInfo",
+        "CashShopInfo",
+        "ColosseumUserInfo",
+        "DailyStoryInfo",
+        "FriendInfoList",
+        "ItemInfo",
+        "MasterTitleInfo",
+        "MissionClear",
+        "MissionInfo",
+        "MissionSectionReward",
+        "PassInfo",
+        "PassReward",
+        "PersonalInfo",
+        "RecipeInfo",
+        "RoomChatReportAndBlockInfo",
+        "RootSortIdInfo",
+        "SeasonRewardInfo",
+        "SkyWayInfo",
+        "SkyWayScheduleInfo",
+        "TutorialInfo"
+      ]
+    },
+    {
+      "description": "当期与兑换期活动、剧情、任务、奖励、商店与小游戏",
+      "icon": "sparkles",
+      "id": "activities",
+      "label": "活动中心",
+      "modules": [
+        "events",
+        "minigames"
+      ],
+      "query": true,
+      "routes": [
+        "CommunityRewardInfo",
+        "EventExchangeInfo",
+        "EventHubInfo",
+        "EventMissionInfo",
+        "EventRewardHistory",
+        "EventScheduleInfo",
+        "FireWorksInfo",
+        "MiniEventHubInfo",
+        "MiniGameDefenseInfo",
+        "MiniGameHubInfo",
+        "MiniGameRouletteDraw",
+        "MiniGameRouletteInfo",
+        "PackEventStoryInfo",
+        "MiniGameBingoInfo",
+        "PackEventStoryClear",
+        "EventReward",
+        "CashShopBuy",
+        "CashShopPurchaseCountInfo",
+        "MiniGameBingoPlay",
+        "MiniPuzzleInfo",
+        "MiniPuzzleOpen",
+        "MiniPuzzleAllOpen",
+        "MiniPuzzleRenew"
+      ]
+    },
+    {
+      "description": "当前战队、战绩和 Python 引擎战斗",
+      "icon": "swords",
+      "id": "arena",
+      "label": "竞技场",
+      "modules": [
+        "pvp"
+      ],
+      "query": true,
+      "routes": [
+        "PvpBattleDeckInfo",
+        "PvpBattleEnd",
+        "PvpBattleHistory",
+        "PvpBattleMatching",
+        "PvpBattleOnceRewardInfo",
+        "PvpBattleUserInfo"
+      ]
+    },
+    {
+      "description": "咨询、送礼、剧情与约会进度推进",
+      "icon": "heart",
+      "id": "relationships",
+      "label": "好感与约会",
+      "modules": [
+        "dating"
+      ],
+      "query": false,
+      "routes": [
+        "DatingEpisodeClear",
+        "DatingInfo",
+        "DatingMessageUpdate",
+        "FriendshipCounseling",
+        "FriendshipInfo",
+        "FriendshipSpecialEpisodeInfo",
+        "FriendshipGift",
+        "FriendshipSpecialEpisodeClear",
+        "DatingMessageReward",
+        "DatingApBuy"
+      ]
+    },
+    {
+      "description": "公会、魔兽、恶魔城与讨伐奖励",
+      "icon": "flag",
+      "id": "guild",
+      "label": "公会与讨伐",
+      "modules": [
+        "guild",
+        "raids"
+      ],
+      "query": true,
+      "routes": [
+        "EvilCastleDailyReward",
+        "EvilCastleDailyRewardState",
+        "EvilCastleTowerInfo",
+        "GuildInfo",
+        "GuildInitInfo",
+        "GuildNoticeInfo",
+        "GuildRaidSeasonReward",
+        "MonsterHuntDeckInfo",
+        "MonsterHuntPresetInfo",
+        "MonsterHuntScheduleInfo",
+        "MonsterHuntUserInfo",
+        "TotalWarReward",
+        "TotalWarRewardState"
+      ]
+    },
+    {
+      "description": "钓鱼、小屋与图鉴",
+      "icon": "leaf",
+      "id": "life",
+      "label": "生活与收藏",
+      "modules": [
+        "fishing",
+        "housing",
+        "collection"
+      ],
+      "query": true,
+      "routes": [
+        "AvatarInfo",
+        "AvatarShopWishListInfo",
+        "FishingCollectionInfo",
+        "FishingInfo",
+        "FishingItemInfo",
+        "FishingTrapCumulativeReward",
+        "FishingTrapInfo",
+        "IdCardPresetInfo",
+        "LifeHelperRewardInfo",
+        "LifeUserInfo",
+        "MyLikeInfo",
+        "MyRoomItemInfo",
+        "MyRoomUserInfo",
+        "PictorialBookInfo",
+        "PrestigeSkinInfo",
+        "SpineInteractionAchievementInfo"
+      ]
+    },
+    {
+      "description": "公告、时间、版本和会话查询",
+      "icon": "settings",
+      "id": "system",
+      "label": "账号与系统",
+      "modules": [
+        "session"
+      ],
+      "query": true,
+      "routes": [
+        "BalanceVersionCheck",
+        "LoginEvent",
+        "LoginUser",
+        "NoticeInfo",
+        "SaveTotalBattlePower",
+        "ScheduleInfo",
+        "ServerNowTime",
+        "TimePause",
+        "MaintenanceInfo",
+        "ServerInfo"
+      ]
+    }
+  ],
+  "workflow_labels": {
+    "arena": "完成一场竞技场战斗",
+    "arena_batch": "按门票预算连续竞技场挑战",
+    "attendance": "领取登录奖励",
+    "cafeteria": "领取餐厅收益与熟客奖励",
+    "craft": "按所选配方制作",
+    "daily": "领取每日任务",
+    "daily_dating": "消耗约会次数",
+    "daily_friendship": "消耗好感度咨询次数",
+    "daily_hunt": "消耗免费米饭",
+    "daily_run": "一键执行每日清单",
+    "daily_torch": "消耗免费火炬",
+    "dismantle": "分解所选装备",
+    "dispatch_claim": "领取已完成派遣",
+    "dispatch_start": "使用天赋重新派遣",
+    "equip_lock": "设置装备锁定",
+    "equip_upgrade": "使用所选材料强化装备",
+    "equip_use": "给角色装备所选装备",
+    "event": "领取所选活动任务组",
+    "event_mini": "执行所选活动小游戏操作",
+    "event_shop_buy": "兑换所选活动商品",
+    "event_story": "完成所选活动剧情并领取奖励",
+    "events": "领取当前活动任务",
+    "free_all": "领取当前免费单抽",
+    "gacha_history": "读取更早抽卡记录",
+    "grow": "使用所选材料升级角色",
+    "home": "前往自己的小屋",
+    "hunt": "执行所选副本扫荡",
+    "item_keep": "切换道具保护",
+    "mail": "领取当前邮件附件",
+    "nodes": "激活所选服装潜能",
+    "panel": "刷新功能状态",
+    "pass": "领取所选通行证",
+    "passes": "领取当前通行证奖励",
+    "pull": "执行所选抽卡",
+    "relationship_claim": "领取已读约会聊天礼物",
+    "routine": "执行选中收菜任务",
+    "smelt": "炼制所选装备",
+    "statue": "领取神像许愿奖励",
+    "totalwar": "领取讨伐日常奖励",
+    "tower": "领取傲慢塔每日奖励",
+    "upgrade_break": "升级并分解所选装备",
+    "weekly": "领取每周任务"
+  },
+  "catalog": {
+    "namespaces": 34,
+    "records": 38353,
+    "resolved": 30097,
+    "coverage": [
+      {
+        "kind": "character",
+        "label": "角色形态",
+        "total": 3506,
+        "resolved": 3506,
+        "unresolved": 0
+      },
+      {
+        "kind": "costume",
+        "label": "服装",
+        "total": 4142,
+        "resolved": 4142,
+        "unresolved": 0
+      },
+      {
+        "kind": "equipment",
+        "label": "装备",
+        "total": 1791,
+        "resolved": 1791,
+        "unresolved": 0
+      },
+      {
+        "kind": "resource",
+        "label": "材料",
+        "total": 529,
+        "resolved": 529,
+        "unresolved": 0
+      },
+      {
+        "kind": "food",
+        "label": "料理",
+        "total": 135,
+        "resolved": 135,
+        "unresolved": 0
+      },
+      {
+        "kind": "box",
+        "label": "随机箱",
+        "total": 10389,
+        "resolved": 2374,
+        "unresolved": 8015
+      },
+      {
+        "kind": "use_item",
+        "label": "使用道具",
+        "total": 2,
+        "resolved": 2,
+        "unresolved": 0
+      },
+      {
+        "kind": "collection",
+        "label": "收藏品",
+        "total": 322,
+        "resolved": 322,
+        "unresolved": 0
+      },
+      {
+        "kind": "quest_item",
+        "label": "任务道具",
+        "total": 128,
+        "resolved": 128,
+        "unresolved": 0
+      },
+      {
+        "kind": "ticket",
+        "label": "内容票券",
+        "total": 177,
+        "resolved": 1,
+        "unresolved": 176
+      },
+      {
+        "kind": "title",
+        "label": "称号",
+        "total": 345,
+        "resolved": 345,
+        "unresolved": 0
+      },
+      {
+        "kind": "avatar",
+        "label": "外观",
+        "total": 279,
+        "resolved": 225,
+        "unresolved": 54
+      },
+      {
+        "kind": "room_item",
+        "label": "小屋家具",
+        "total": 353,
+        "resolved": 351,
+        "unresolved": 2
+      },
+      {
+        "kind": "trophy",
+        "label": "小屋奖杯",
+        "total": 312,
+        "resolved": 312,
+        "unresolved": 0
+      },
+      {
+        "kind": "instant",
+        "label": "即时道具",
+        "total": 1,
+        "resolved": 1,
+        "unresolved": 0
+      },
+      {
+        "kind": "fish",
+        "label": "鱼",
+        "total": 84,
+        "resolved": 84,
+        "unresolved": 0
+      },
+      {
+        "kind": "fishing_item",
+        "label": "钓鱼耗材",
+        "total": 1,
+        "resolved": 1,
+        "unresolved": 0
+      },
+      {
+        "kind": "rod",
+        "label": "鱼竿",
+        "total": 15,
+        "resolved": 15,
+        "unresolved": 0
+      },
+      {
+        "kind": "pack",
+        "label": "卡带",
+        "total": 82,
+        "resolved": 82,
+        "unresolved": 0
+      },
+      {
+        "kind": "dispatch",
+        "label": "派遣",
+        "total": 16,
+        "resolved": 16,
+        "unresolved": 0
+      },
+      {
+        "kind": "hunt",
+        "label": "狩猎派遣",
+        "total": 51,
+        "resolved": 51,
+        "unresolved": 0
+      },
+      {
+        "kind": "gacha",
+        "label": "抽卡商品",
+        "total": 603,
+        "resolved": 603,
+        "unresolved": 0
+      },
+      {
+        "kind": "mission",
+        "label": "任务",
+        "total": 5403,
+        "resolved": 5403,
+        "unresolved": 0
+      },
+      {
+        "kind": "achievement",
+        "label": "成就",
+        "total": 5199,
+        "resolved": 5199,
+        "unresolved": 0
+      },
+      {
+        "kind": "dating_episode",
+        "label": "约会章节",
+        "total": 184,
+        "resolved": 184,
+        "unresolved": 0
+      },
+      {
+        "kind": "lobby",
+        "label": "大厅装饰",
+        "total": 563,
+        "resolved": 554,
+        "unresolved": 9
+      },
+      {
+        "kind": "id_card",
+        "label": "名片道具",
+        "total": 1880,
+        "resolved": 1880,
+        "unresolved": 0
+      },
+      {
+        "kind": "equipment_recipe",
+        "label": "装备制作配方",
+        "total": 60,
+        "resolved": 60,
+        "unresolved": 0
+      },
+      {
+        "kind": "gacha_group",
+        "label": "卡池",
+        "total": 371,
+        "resolved": 371,
+        "unresolved": 0
+      },
+      {
+        "kind": "pass",
+        "label": "通行证",
+        "total": 146,
+        "resolved": 146,
+        "unresolved": 0
+      },
+      {
+        "kind": "unique_character",
+        "label": "角色",
+        "total": 1214,
+        "resolved": 1214,
+        "unresolved": 0
+      },
+      {
+        "kind": "friendship",
+        "label": "好感服装",
+        "total": 26,
+        "resolved": 26,
+        "unresolved": 0
+      },
+      {
+        "kind": "dating",
+        "label": "约会对象",
+        "total": 16,
+        "resolved": 16,
+        "unresolved": 0
+      },
+      {
+        "kind": "alchemy",
+        "label": "炼金配方",
+        "total": 28,
+        "resolved": 28,
+        "unresolved": 0
+      }
+    ]
+  },
+  "validation": {
+    "python_tests": 680,
+    "event_tests": 33,
+    "offline_dom_checks": 381,
+    "synthetic_dom_cases": 58,
+    "daily_dom_checks": 27,
+    "legacy_fixture_dom_checks": 336,
+    "feature_pages": 13,
+    "route_forms": 173,
+    "javascript_errors": 0,
+    "real_game_requests": 0,
+    "real_resource_mutations": 0,
+    "browser_visual_qa": false,
+    "live_account_acceptance": false
+  },
+  "real_failures_fixed": [
+    {
+      "mechanism": "CostumeNodeTable.conditionNodeId repeated export",
+      "evidence": "local-validation/2026-11-16/webui/live/20261116-004856-798606-ebf276454e88855c",
+      "final_status": "current growth query and JSON export passed"
+    },
+    {
+      "mechanism": "MyRoomUserInfo requires current target_owner_index",
+      "business_error": -3,
+      "evidence": "local-validation/2026-11-16/webui/live/20261116-005205-231984-9e94adafbf8291ea",
+      "final_status": "current own room query passed"
+    },
+    {
+      "mechanism": "HuntDispatch -18: original server diagnostic specifically identified unrefreshed type32 charge clock",
+      "evidence": "local-validation/2026-11-16/webui/live/20261116-123103-754793-635c233e94fb56b4",
+      "recovery": "55bee2e4eabcadeb: three reads, unchanged original hunt state and prior same-login inventory, no resend",
+      "final_status": "safely recovered; new sweep succeeded once"
+    },
+    {
+      "mechanism": "wrong arena recovery entry for hunt pending",
+      "final_status": "dispatch recovery by actual last mutation; hunt/daily/arena regressions"
+    },
+    {
+      "mechanism": "zero-send validation and ambiguous HTTP submission messages",
+      "final_status": "precise Chinese failure categories, no phantom connection, unknown submission paused until task-state check"
+    },
+    {
+      "mechanism": "background refresh/cache and preflight cache revalidation",
+      "final_status": "version/account-scoped persistence; same executor; query deduplication; mutation-boundary invalidation; no user history or reward popups"
+    },
+    {
+      "mechanism": "dispatch omitted catalyst payment; cafeteria lacked minimum accumulation gate; gacha used local clock",
+      "final_status": "client-derived candidates and catalyst fees; positive-cost start blocked on current and independent post-balance sources; table-driven cafeteria gate and server clock eligibility"
+    },
+    {
+      "mechanism": "BattleVerifyState Success=3 misclassified as idle even with both teams",
+      "final_status": "client enum traced; shared state/team predicates, 380 regressions; seed3603 same-match recovery and six postconditions passed"
+    },
+    {
+      "mechanism": "daily fixed-list replay, partial mutation uncertainty and outer-operation recovery dispatch",
+      "final_status": "dependency plan, durable ledger-bound checkpoints and remaining-step recovery; actual arena/hunt/mission step reconciliation; offline fault coverage"
+    },
+    {
+      "mechanism": "missing balances treated as zero and cache hits relabeled as new observations",
+      "final_status": "shared eligibility and original provenance; payment requires valid current inputs"
+    }
+  ],
+  "limitations": [
+    "Browser click/visual acceptance is incomplete; real HTTP, offline DOM and synthetic states are separately reported.",
+    "162 registered forms are not 162 complete workflows; raw mutation forms remain disabled and coverage records actual proof.",
+    "Positive-cost dispatch still lacks wallet.12.current_balance and wallet.12.post_balance_source. Candidates are reconstructible from character talents and DispatchInfo; no separate scene-unlock blocker remains.",
+    "Login wallet is a dated snapshot, stale after mutations; no independent current full-wallet query was found. No stale snapshot authorizes payment.",
+    "DeathTime ordinary PvP is implemented with 1560 original-IL comparisons; a real long battle and whole-client per-event parity remain unverified.",
+    "New daily DAG, checkpoints and staged recovery passed offline fault/sequence/controller/DOM tests; a new real composite daily run was not performed.",
+    "Growth, paid equipment changes and relationship mutations were not newly live-tested; awakening/burst and other visible gameplay workflows remain partial.",
+    "Free gacha was already used and event/pass rewards were not claimable in current query evidence; no replay to inflate coverage.",
+    "Five original-client machine battles passed19492 phase/final-HP comparisons; arbitrary inputs and every intra-action event remain unproven. Latest tested source is loaded in the local service."
+  ],
+  "process_note": "No new subagents; no game network calls or resource mutations; no service stop/restart; no old daily resume. Only offline fixtures and loopback GET meta/state were used.",
+  "code_sha256": {
+    "backend/assistant_events.py": "8db338336430e629aac9595582806d98627932fb27c07877ecc89fb41a217c1c",
+    "backend/assistant_daily_rewards.py": "c35b4aa1b3bbb8294cf75c043ec91771714ecd2be2c0bd9ccf34bba34d697b0c",
+    "backend/assistant_event_recovery.py": "803db2a616e3f43fc341e48d7c2a19f54901e6598a249444e4ab291fdcc7fffc",
+    "backend/assistant_gacha.py": "db59a6227ad5208b5af7dff9af3ddf5e3a4675b4f8cf4b6f2989672a91c17a3b",
+    "backend/assistant_service.py": "a7a66e3b8418f08fd08f42eca1fbad6e4dd7d8c7acc3bfddd4af0c7f95cfd4c8",
+    "backend/assistant_daily.py": "c6514c89f06174b41d0e6249bc0ae15fe3b153864f32a72492a860ea0772a564",
+    "backend/assistant_cache.py": "b9f3f59d39b0727cf85b1980a451d03432bf0376244416bf0884857330f98efd",
+    "backend/assistant_recovery.py": "6941dd294c9adb8834a5fdff9bb470eba447e4f0ba4ff77b4c53451ed054d9d8",
+    "backend/daily_resources.py": "b1fc96ea0b71844b6b4ae104cf9cd1e73cc45fc3cc1854e94148a90b54354ef8",
+    "backend/captured_api.py": "6131fc580e9b3e0d98ddd0e2fba03ef66685c7d8411eaeb3b9c33eefb3f6a3f5",
+    "backend/game_catalog.py": "2fdfa106f7490054c02d60bff807be03634e334f9f9efdfe5a42c320ff1797c0",
+    "backend/webui.py": "1856418b3455901db54b15094924a7a10b5b9f6ccc6ff3084344e104cf88407c",
+    "backend/protos.proto": "a369756808f907e19ce7c8bd1e92ea690f8e355c153f474264e51903db09a8ab",
+    "backend/protos_pb2.py": "b8ca452c8ceee3a62791d6a6ec24222be8c2c479f5617494cfad28e250c115c5",
+    "backend/static/assistant.js": "c7f9a9f3a2cab562906e8a09c38f9e68d1b1ad209fc8c7f7d6c779bfe07bf4c1",
+    "backend/static/app.js": "6abfba41c5e28ac2f80734b7e1cdbb22e55535e0eadaa36aaf9d52b12dd318a9",
+    "backend/static/assistant.css": "8113b6c6af0708fc0e36eb62ccdff00981ac0684724636e169b0771018dab9c2"
+  },
+  "launcher_pid": 3908,
+  "frontend_polling": {
+    "active_or_background_poll_interval_seconds": 1.8,
+    "idle_state_minimum_interval_seconds": 30,
+    "focus_refresh_after_seconds": 3,
+    "background_page_refresh_after_seconds": 30,
+    "current_data_policy": "TTL/read-through deduplication; operations always make necessary real preflight reads"
+  },
+  "artwork_update": {
+    "checked_at": "2026-11-16T01:33:23.627361+08:00",
+    "source": "Installed client Addressables cache, offline extraction",
+    "game_requests": 0,
+    "resource_mutations": 0,
+    "sprites": 2272,
+    "unique_files": 2257,
+    "entity_mappings": 8056,
+    "python_tests_passed": 206,
+    "dom_checks_passed": 196,
+    "static_http_images_passed": 2257,
+    "account_snapshot_coverage": {
+      "growth.characters": {
+        "total": 91,
+        "mapped": 91,
+        "missing_by_namespace": {}
+      },
+      "growth.costumes": {
+        "total": 185,
+        "mapped": 185,
+        "missing_by_namespace": {}
+      },
+      "growth.items": {
+        "total": 907,
+        "mapped": 500,
+        "missing_by_namespace": {
+          "ticket": 60,
+          "lobby": 101,
+          "title": 126,
+          "room_item": 63,
+          "id_card": 57
+        }
+      },
+      "equipment.characters": {
+        "total": 91,
+        "mapped": 91,
+        "missing_by_namespace": {}
+      },
+      "equipment.costumes": {
+        "total": 185,
+        "mapped": 185,
+        "missing_by_namespace": {}
+      },
+      "equipment.equipment": {
+        "total": 1375,
+        "mapped": 1375,
+        "missing_by_namespace": {}
+      },
+      "equipment.items": {
+        "total": 907,
+        "mapped": 500,
+        "missing_by_namespace": {
+          "ticket": 60,
+          "lobby": 101,
+          "title": 126,
+          "room_item": 63,
+          "id_card": 57
+        }
+      }
+    },
+    "old_template_bootstrap": true,
+    "server_restart": false,
+    "arena_pending_state_preserved": true,
+    "browser_visual_qa": "Not completed: Computer Use stopped because current Chrome URL could not be verified",
+    "evidence": "local-validation/2026-11-16/ui-icons/",
+    "extractor": "tools/extract_ui_icons.py"
+  },
+  "historical_validation_early_2026_11_16": {
+    "python_unit_regression_passed": 204,
+    "new_assistant_tests": 33,
+    "offline_dom_checks_passed": 184,
+    "offline_dom_is_visual_qa": false,
+    "final_current_http_jobs": 12,
+    "final_current_http_succeeded": 12,
+    "final_current_business_read_queries": 41,
+    "final_http_features": [
+      "status",
+      "routine",
+      "gacha",
+      "growth",
+      "equipment",
+      "dispatch",
+      "adventure",
+      "rewards",
+      "arena",
+      "guild",
+      "life",
+      "system"
+    ],
+    "all_session_business_journal_rows": 103,
+    "all_session_resource_mutation_paths": [],
+    "resource_mutations_sent": 0,
+    "login_refreshes_this_ui_task": 1,
+    "browser_visual_qa": {
+      "performed": false,
+      "reason": "Browser host unavailable; Computer Use stopped because the current Chrome URL could not be verified"
+    }
+  },
+  "latest_report": "docs/interfaces/events-adaptation-2026-11-17.md",
+  "ui_behavior": {
+    "explicit_login_only": true,
+    "session_reused": true,
+    "request_preview": false,
+    "actual_reward_dialog": true,
+    "live_request_log": true,
+    "persistent_pending_and_history": true,
+    "full_history_result_loading": "GET /api/jobs/<id> on demand; compact /api/state history",
+    "delivered_unauthenticated_state_bytes": 133332,
+    "dungeon_tabs": [
+      "狩猎",
+      "金币",
+      "经验",
+      "属性石"
+    ],
+    "stone_inventory_types": 5,
+    "equipment_rarities": [
+      "N",
+      "R",
+      "SR",
+      "UR"
+    ],
+    "normal_equipment_stars": "qualityType 0..3",
+    "exclusive_equipment_star": "separate private star",
+    "equipment_ownership": "character shared across costumes, costume selector entry; separate PvP override",
+    "background_sync_user_history": false,
+    "background_sync_rewards": false,
+    "background_sync_login": false,
+    "account_version_scoped_cache": true,
+    "pending_recovery_by_actual_mutation": true,
+    "zero_send_message": true,
+    "stacked_wallet_current": false,
+    "mutation_forms_disabled": true,
+    "unknown_submission_read_check_before_next_submit": true,
+    "shared_backend_eligibility": true,
+    "original_observation_provenance": true,
+    "arena_stage_recovery_labels": true,
+    "daily_remaining_steps_resume": true,
+    "dispatch_candidates_per_character": true
+  },
+  "historical_validation_before_usability_2026_11_16": {
+    "python_unit_regression_passed": 241,
+    "offline_dom_checks_passed": 208,
+    "offline_dom_is_visual_qa": false,
+    "final_current_http_jobs": 11,
+    "final_current_http_succeeded": 11,
+    "final_current_business_read_queries": 46,
+    "login_refreshes_final_queries": 0,
+    "final_http_features": [
+      "arena",
+      "adventure",
+      "equipment",
+      "routine",
+      "rewards",
+      "growth",
+      "gacha",
+      "dispatch",
+      "guild",
+      "life",
+      "system"
+    ],
+    "current_online_completed_matches": 1,
+    "seed": 15531,
+    "arena_offline_audit_checks": 16,
+    "arena_final_code_byte_identical": true,
+    "current_daily_task_claims": "6/6",
+    "current_weekly_task_claims": "1/3; 2 pending",
+    "live_verified_workflows": [
+      "explicit login and attendance",
+      "mail",
+      "cafeteria",
+      "four basic free single pulls",
+      "own room visit",
+      "daily/weekly/event mission rewards",
+      "pass rewards",
+      "totalwar daily reward",
+      "one computed PvP settlement and exit"
+    ],
+    "session_accounting": {
+      "scope": "2026-11-16 webui/live directories >= 20261116-111355; includes intermediate failures and queries; journal rows, not battles or reward counts",
+      "journal_rows": 317,
+      "login_user_rows": 1,
+      "mutation_sends_by_path": {
+        "/Attendance": 1,
+        "/PvpBattleMatching": 2,
+        "/PvpBattleEnd": 1,
+        "/BattleExit": 1,
+        "/MailOpen": 1,
+        "/CafeteriaCumulativeReward": 1,
+        "/GachaBuy": 4,
+        "/MissionClear": 7,
+        "/MissionSectionReward": 1,
+        "/PassReward": 8,
+        "/TotalWarReward": 1
+      },
+      "mutation_business_results": {
+        "0": 25,
+        "-18": 1,
+        "6": 1,
+        "-8": 1
+      },
+      "completed_new_matches": 1,
+      "successful_free_gacha_singles": 4,
+      "paid_gacha_sends": 0
+    },
+    "browser_visual_qa": {
+      "performed": false,
+      "reason": "Prior Computer Use URL verification failure; no alternate browser driver used"
+    }
+  },
+  "running_build_id": "d793f5c8fc135d95",
+  "source_changed": true,
+  "coverage_matrix": "webui-coverage-2026-11-16.md",
+  "next_handoff": "local-validation/2026-11-16/webui-logic-replan/NEXT-HANDOFF.md",
+  "historical_validation_before_logic_replan_2026_11_16": {
+    "python_unit_regression_passed": 271,
+    "offline_dom_checks_passed": 272,
+    "offline_dom_is_visual_qa": false,
+    "webui_real_http": true,
+    "session_accounting": {
+      "scope": "webui/live and webui/sync ledgers since 20261116-125629; excludes 12:31 original failure and previous delivery consumption",
+      "evidence_directories": 39,
+      "journal_rows": 188,
+      "login_user_sends": 0,
+      "attendance_sends": 0,
+      "mutation_sends_by_path": {
+        "/HuntDispatch": 1,
+        "/PvpBattleMatching": 1,
+        "/PvpBattleEnd": 1,
+        "/BattleExit": 1,
+        "/EquipLock": 2,
+        "/MissionClear": 1
+      },
+      "mutation_business_results": {
+        "0": 7
+      },
+      "successful_read_sends": 180,
+      "failed_read_sends": 1,
+      "distinct_readonly_routes_succeeded": 35,
+      "distinct_mutation_routes_postchecked": 6
+    },
+    "current_online_completed_matches": 1,
+    "seed": 4372,
+    "arena_offline_audit_checks": 16,
+    "arena_final_code_byte_identical": true,
+    "current_daily_task_claims": "7/7",
+    "current_weekly_task_claims": "1/4; 3 not yet claimable",
+    "current_pending": null,
+    "current_battle_state": 3,
+    "live_verified_mutation_workflows": [
+      "one torch sweep with exact resource and inventory postchecks",
+      "one independently computed same-match PvP settlement, exit, ticket/VP/win/loss/idle postchecks",
+      "reversible equipment lock then restore original, both postchecked",
+      "newly earned daily mission109, reward receipt and inventory postcheck"
+    ],
+    "cache_http": {
+      "deduplicated": true,
+      "cached_after_success": true,
+      "user_history_unchanged": true
+    },
+    "browser_visual_qa": {
+      "performed": false,
+      "reason": "CUA browser host unavailable; Chrome URL verification failed and computer use stopped for this turn. No alternate driver or input bypass."
+    }
+  },
+  "historical_validation_before_arena_complete_2026_11_16": {
+    "checked_at": "2026-11-16T16:22:11.195760+08:00",
+    "validation": {
+      "python_unit_regression_passed": 490,
+      "offline_dom_checks_passed": 294,
+      "synthetic_dom_cases": 22,
+      "offline_dom_is_visual_qa": false,
+      "webui_real_http": true,
+      "session_accounting": {
+        "scope": "new replan validation since 20261116-155800; earlier proof retained separately",
+        "journal_rows": 69,
+        "login_user_sends": 0,
+        "attendance_sends": 0,
+        "mutation_sends_by_path": {
+          "/PvpBattleMatching": 1,
+          "/PvpBattleEnd": 1,
+          "/BattleExit": 1
+        },
+        "mutation_business_results": {
+          "0": 3
+        },
+        "successful_read_sends": 66,
+        "failed_read_sends": 0
+      },
+      "session_accounting_historical_and_current": {
+        "scope": "webui/live and webui/sync ledgers since 20261116-125629; excludes 12:31 original failure and previous delivery consumption",
+        "evidence_directories": 91,
+        "journal_rows": 515,
+        "login_user_sends": 1,
+        "attendance_sends": 1,
+        "mutation_sends_by_path": {
+          "/HuntDispatch": 3,
+          "/PvpBattleMatching": 2,
+          "/PvpBattleEnd": 2,
+          "/BattleExit": 2,
+          "/EquipLock": 2,
+          "/MissionClear": 1,
+          "/Attendance": 1
+        },
+        "mutation_business_results": {
+          "0": 13
+        },
+        "successful_read_sends": 500,
+        "failed_read_sends": 1,
+        "distinct_readonly_routes_succeeded": 35,
+        "distinct_mutation_routes_postchecked": 6
+      },
+      "current_online_completed_matches": 1,
+      "seed": 3603,
+      "arena_offline_audit_checks": 16,
+      "arena_final_code_byte_identical": true,
+      "arena_postconditions": {
+        "terminal_result": true,
+        "idle": true,
+        "tickets": true,
+        "vp": true,
+        "wins": true,
+        "losses": true
+      },
+      "current_pending": null,
+      "current_battle_state": 3,
+      "current_battle_teams_empty": true,
+      "resource_changes": [
+        {
+          "type": 15,
+          "name": "免费竞技场券",
+          "before": 51,
+          "after": 50,
+          "delta": -1
+        },
+        {
+          "name": "竞技场 VP",
+          "before": 1632,
+          "after": 1648,
+          "delta": 16
+        }
+      ],
+      "cache_http": {
+        "first_started": true,
+        "duplicate_joined_running": true,
+        "cached_after_success": true,
+        "only_three_reads": true,
+        "history_unchanged": true,
+        "login_session_unchanged": true,
+        "no_pending_or_active": true
+      },
+      "daily_plan": "26 plan and 13 controller tests, plus DOM contracts; no new live daily consumption",
+      "browser_visual_qa": {
+        "performed": false,
+        "reason": "CUA host kernel pipe timed out twice; stopped computer use. No actual browser click or visual acceptance."
+      },
+      "arena_mechanism_expansion": {
+        "game_requests": 0,
+        "game_mutations": 0,
+        "original_client_dll_modified": false,
+        "static_designs": 203,
+        "static_skill_levels": 1153,
+        "static_effect_ids": 2603,
+        "static_child_edges": 292,
+        "static_configurations_including_summons": 2317,
+        "static_errors": 0,
+        "table_class_count": 39,
+        "ordinary_reachable_class_count": 30,
+        "runtime_classes_exercised_including_death_time": 31,
+        "synthetic_all_levels": {
+          "attempted": 2306,
+          "terminal": 2306,
+          "error_count": 0,
+          "effects_exercised": 2353,
+          "five_distinct_characters_per_team": true
+        },
+        "ordinary_summon_rows": 29,
+        "summon_programs_executed": 24,
+        "frozen_semantic_regression_passed": true,
+        "frozen_trace_identical_seeds": [
+          15531,
+          3603
+        ],
+        "frozen_outcome_damage_identical_seeds": [
+          5521,
+          15531,
+          4372,
+          3603
+        ],
+        "original_evidence_overwritten": false,
+        "configuration_original_il_cases": 3459,
+        "configuration_original_il_comparisons": 328605,
+        "target_geometry_original_il_cases": 5328,
+        "conditions_original_il_cases": 3600,
+        "selector_original_il_cases": 256,
+        "next_owner_original_il_cases": 256,
+        "knockback_geometry_original_il_cases": 480,
+        "passive_extracted_source_cases": 11200,
+        "passive_extracted_source_comparisons": 12688,
+        "advanced_extracted_source_cases": 6344,
+        "advanced_extracted_source_event_comparisons": 11466,
+        "proofs_are_separately_scoped": true,
+        "delivery_build": "8fdd100a645a4dbb",
+        "local_delivery_observed_at": "2026-11-16T17:46:17.773938+08:00",
+        "service_address": "http://127.0.0.1:8772",
+        "listener_pid": 21560,
+        "launcher_pid": 34224,
+        "source_changed": false
+      }
+    },
+    "server_pid": 21532,
+    "running_build_id": "8fea4210fd47aefa"
+  },
+  "latest_arena_report": "docs/interfaces/arena-multiplier-batch-2026-11-16.md",
+  "historical_before_native_machine_audit_2026_11_16": {
+    "checked_at": "2026-11-16T17:46:17.773938+08:00",
+    "running_build_id": "8fdd100a645a4dbb",
+    "source_changed": false,
+    "validation": {
+      "python_unit_regression_passed": 490,
+      "offline_dom_checks_passed": 294,
+      "synthetic_dom_cases": 22,
+      "offline_dom_is_visual_qa": false,
+      "webui_real_http": true,
+      "session_accounting": {
+        "scope": "new replan validation since 20261116-155800; earlier proof retained separately",
+        "journal_rows": 69,
+        "login_user_sends": 0,
+        "attendance_sends": 0,
+        "mutation_sends_by_path": {
+          "/PvpBattleMatching": 1,
+          "/PvpBattleEnd": 1,
+          "/BattleExit": 1
+        },
+        "mutation_business_results": {
+          "0": 3
+        },
+        "successful_read_sends": 66,
+        "failed_read_sends": 0
+      },
+      "session_accounting_historical_and_current": {
+        "scope": "webui/live and webui/sync ledgers since 20261116-125629; excludes 12:31 original failure and previous delivery consumption",
+        "evidence_directories": 91,
+        "journal_rows": 515,
+        "login_user_sends": 1,
+        "attendance_sends": 1,
+        "mutation_sends_by_path": {
+          "/HuntDispatch": 3,
+          "/PvpBattleMatching": 2,
+          "/PvpBattleEnd": 2,
+          "/BattleExit": 2,
+          "/EquipLock": 2,
+          "/MissionClear": 1,
+          "/Attendance": 1
+        },
+        "mutation_business_results": {
+          "0": 13
+        },
+        "successful_read_sends": 500,
+        "failed_read_sends": 1,
+        "distinct_readonly_routes_succeeded": 35,
+        "distinct_mutation_routes_postchecked": 6
+      },
+      "current_online_completed_matches": 1,
+      "seed": 3603,
+      "arena_offline_audit_checks": 16,
+      "arena_final_code_byte_identical": true,
+      "arena_postconditions": {
+        "terminal_result": true,
+        "idle": true,
+        "tickets": true,
+        "vp": true,
+        "wins": true,
+        "losses": true
+      },
+      "current_pending": null,
+      "current_battle_state": 3,
+      "current_battle_teams_empty": true,
+      "resource_changes": [
+        {
+          "type": 15,
+          "name": "免费竞技场券",
+          "before": 51,
+          "after": 50,
+          "delta": -1
+        },
+        {
+          "name": "竞技场 VP",
+          "before": 1632,
+          "after": 1648,
+          "delta": 16
+        }
+      ],
+      "cache_http": {
+        "first_started": true,
+        "duplicate_joined_running": true,
+        "cached_after_success": true,
+        "only_three_reads": true,
+        "history_unchanged": true,
+        "login_session_unchanged": true,
+        "no_pending_or_active": true
+      },
+      "daily_plan": "26 plan and 13 controller tests, plus DOM contracts; no new live daily consumption",
+      "browser_visual_qa": {
+        "performed": false,
+        "reason": "CUA host kernel pipe timed out twice; stopped computer use. No actual browser click or visual acceptance."
+      },
+      "arena_mechanism_expansion": {
+        "game_requests": 0,
+        "game_mutations": 0,
+        "original_client_dll_modified": false,
+        "static_designs": 203,
+        "static_skill_levels": 1153,
+        "static_effect_ids": 2603,
+        "static_child_edges": 292,
+        "static_configurations_including_summons": 2317,
+        "static_errors": 0,
+        "table_class_count": 39,
+        "ordinary_reachable_class_count": 30,
+        "runtime_classes_exercised_including_death_time": 31,
+        "synthetic_all_levels": {
+          "attempted": 2306,
+          "terminal": 2306,
+          "error_count": 0,
+          "effects_exercised": 2353,
+          "five_distinct_characters_per_team": true
+        },
+        "ordinary_summon_rows": 29,
+        "summon_programs_executed": 24,
+        "frozen_semantic_regression_passed": true,
+        "frozen_trace_identical_seeds": [
+          15531,
+          3603
+        ],
+        "frozen_outcome_damage_identical_seeds": [
+          5521,
+          15531,
+          4372,
+          3603
+        ],
+        "original_evidence_overwritten": false,
+        "configuration_original_il_cases": 3459,
+        "configuration_original_il_comparisons": 328605,
+        "target_geometry_original_il_cases": 5328,
+        "conditions_original_il_cases": 3600,
+        "selector_original_il_cases": 256,
+        "next_owner_original_il_cases": 256,
+        "knockback_geometry_original_il_cases": 480,
+        "passive_extracted_source_cases": 11200,
+        "passive_extracted_source_comparisons": 12688,
+        "advanced_extracted_source_cases": 6344,
+        "advanced_extracted_source_event_comparisons": 11466,
+        "proofs_are_separately_scoped": true,
+        "delivery_build": "8fdd100a645a4dbb",
+        "local_delivery_observed_at": "2026-11-16T17:46:17.773938+08:00",
+        "service_address": "http://127.0.0.1:8772",
+        "listener_pid": 21560,
+        "launcher_pid": 34224,
+        "source_changed": false,
+        "cancellation_business_prefix_original_il_cases": 18,
+        "cooldown_business_prefix_original_il_cases": 180,
+        "business_prefix_il_scope": "E68 0000..004A (32 original instructions), 1450 0000..0056 (29 original instructions), presentation tails omitted and explicit dependencies injected; not full-method/EC1/full-battle IL parity."
+      }
+    },
+    "process_note": "Latest arena-engine code loaded only after local active/background/pending gates were clear. Local listener and disk fingerprints match; authenticated cache retained. No game calls or repeated completed actions during this mechanism expansion.",
+    "code_sha256": {
+      "backend/webui.py": "9508367cb6fa30ba4426a912397b0268895068f5eaa1e158dacc932abc3d0220",
+      "backend/assistant_service.py": "08287d1791a1c3cc9e1f1e7e23f04fd90963747984ce4d0784fb136f42c5e360",
+      "backend/assistant_metadata.py": "5a4f0f60837a31d3bda826244d5481ddbe159cf8c83204511389f80ec756cdfa",
+      "backend/assistant_resources.py": "724a332abaefb1ffd7dc30bf5fc2782b87e55f5d05464593e52eafddad32c254",
+      "backend/assistant_recovery.py": "2fdc7c76f040265d29f4bcbc11f8c4dc00da0a1231bb3ce8c24d676f1065f1ba",
+      "backend/assistant_cache.py": "9076cd9019c16dfb2b8fdf8e923fb1ab6fa0b780ed4cb5e216c19b168a94368e",
+      "backend/webui_support.py": "06119d9c2b15617600bf036e2db323272be4cd8fdc09bbff1cc6461216524bc3",
+      "backend/game_workflows.py": "54ccbae6a6382d5ed68144e3c77fe2ff4419f371337cf84bde1fbe73a167af05",
+      "backend/relationship_module.py": "81fad2822a0a2d3687e1617195af4bc8c2a2d0385d5237f1b73d6ecefc1847d8",
+      "backend/relationship_journal.py": "6e7efd3968c1a5d26700326d7fabb09816618b803e407c5c54de3d3d23cc6bea",
+      "backend/api_client.py": "9b36600f3895614a81ffbf7c336fbbebf39de15b936f5d90f3e7e7f5dfc8ab3f",
+      "backend/battle_engine/resume.py": "d7b5ec5ba5d5d9a9bb37bcf39ca5b817dee5ce1ea7d9cb5cf8dbe79b38ecbda8",
+      "backend/static/app.js": "cc30d7b9f3f38f9a478975fd1c39c741dbf9a5a0249da01fad1f1a4493e105aa",
+      "backend/static/assistant.js": "b2c9fab5dfb815c325ff98c0eb05edfa2bc992a4b9bfebe99d80539d08b57bf1",
+      "backend/assistant_state.py": "e7515fe9e8e698d2d19456c0fa476664f8ca51a5e2ce75b8eb573ee0c6aa165a",
+      "backend/arena_rules.py": "03566a1876f14b99b78bae36c6da97badf6fc0712dda55d65720b08bc33908f5",
+      "backend/assistant_daily.py": "0614a28fabe31ccd76ee890972d3f0c159a89b1c457655cf0b895c63fc8b68da",
+      "backend/assistant_wallet.py": "f7dfeed48c9b744b349180069ce67dc8f691bc774f690a16194c4378a0f02be3",
+      "backend/dispatch_rules.py": "0fce6142d05bac9e2d96a02a3a1738b42b960aa28618e280063dcecc6d3aad44",
+      "backend/battle_engine/runtime.py": "7b9bf22a1b8911c53862f7b80afc19cf7185b396f54304b34fcfb184ce5cecd5",
+      "backend/battle_engine/provider.py": "41c9dc0fca574093536010abdee123aab4d027d6912f68bf39f6a38dcf10bbfb"
+    }
+  },
+  "disk_build_id": "b761c5786d84d2bd",
+  "deployment_applied": false,
+  "deployment_block_reason": "Automatic approval review rejected the final restart command: blocked by policy",
+  "code_sha256_scope": "Current files on disk; running service remains the previous build and source_changed is true.",
+  "historical_service_before_successful_start_2026_11_16": {
+    "checked_at": "2026-11-16T19:26:27.611036+08:00",
+    "running_build_id": "8fdd100a645a4dbb",
+    "disk_build_id": "6173d4f2a8515f10",
+    "source_changed": true,
+    "deployment_applied": false,
+    "deployment_block_reason": "Automatic approval rejected the service restart: blocked by policy.",
+    "process_note": "Latest code and offline checks are saved. Running service remains old build; automatic approval rejected restart. Final readback confirms authenticated/idle/no local arena pending and unchanged session cache. No game requests or mutations in this expansion."
+  },
+  "historical_before_arena_multiplier_batch_2026_11_16": {
+    "checked_at": "2026-11-16T20:19:29.116635+08:00",
+    "running_build_id": "6173d4f2a8515f10",
+    "disk_build_id": "6173d4f2a8515f10",
+    "server_pid": 10760,
+    "launcher_pid": 852,
+    "deployment_applied": true,
+    "deployment_block_reason": null,
+    "validation": {
+      "python_unit_regression_passed": 576,
+      "offline_dom_checks_passed": 305,
+      "synthetic_dom_cases": 33,
+      "offline_dom_is_visual_qa": false,
+      "webui_real_http": true,
+      "session_accounting": {
+        "scope": "new replan validation since 20261116-155800; earlier proof retained separately",
+        "journal_rows": 69,
+        "login_user_sends": 0,
+        "attendance_sends": 0,
+        "mutation_sends_by_path": {
+          "/PvpBattleMatching": 1,
+          "/PvpBattleEnd": 1,
+          "/BattleExit": 1
+        },
+        "mutation_business_results": {
+          "0": 3
+        },
+        "successful_read_sends": 66,
+        "failed_read_sends": 0
+      },
+      "session_accounting_historical_and_current": {
+        "scope": "webui/live and webui/sync ledgers since 20261116-125629; excludes 12:31 original failure and previous delivery consumption",
+        "evidence_directories": 91,
+        "journal_rows": 515,
+        "login_user_sends": 1,
+        "attendance_sends": 1,
+        "mutation_sends_by_path": {
+          "/HuntDispatch": 3,
+          "/PvpBattleMatching": 2,
+          "/PvpBattleEnd": 2,
+          "/BattleExit": 2,
+          "/EquipLock": 2,
+          "/MissionClear": 1,
+          "/Attendance": 1
+        },
+        "mutation_business_results": {
+          "0": 13
+        },
+        "successful_read_sends": 500,
+        "failed_read_sends": 1,
+        "distinct_readonly_routes_succeeded": 35,
+        "distinct_mutation_routes_postchecked": 6
+      },
+      "current_online_completed_matches": 1,
+      "seed": 3603,
+      "arena_offline_audit_checks": 16,
+      "arena_final_code_byte_identical": false,
+      "arena_postconditions": {
+        "terminal_result": true,
+        "idle": true,
+        "tickets": true,
+        "vp": true,
+        "wins": true,
+        "losses": true
+      },
+      "current_pending": null,
+      "current_battle_state": 3,
+      "current_battle_teams_empty": true,
+      "resource_changes": [
+        {
+          "type": 15,
+          "name": "免费竞技场券",
+          "before": 51,
+          "after": 50,
+          "delta": -1
+        },
+        {
+          "name": "竞技场 VP",
+          "before": 1632,
+          "after": 1648,
+          "delta": 16
+        }
+      ],
+      "cache_http": {
+        "first_started": true,
+        "duplicate_joined_running": true,
+        "cached_after_success": true,
+        "only_three_reads": true,
+        "history_unchanged": true,
+        "login_session_unchanged": true,
+        "no_pending_or_active": true
+      },
+      "daily_plan": "26 plan and 13 controller tests, plus DOM contracts; no new live daily consumption",
+      "browser_visual_qa": {
+        "performed": false,
+        "reason": "CUA host kernel pipe timed out twice; stopped computer use. No actual browser click or visual acceptance."
+      },
+      "arena_mechanism_expansion": {
+        "game_requests": 0,
+        "game_mutations": 0,
+        "original_client_dll_modified": false,
+        "static_designs": 203,
+        "static_skill_levels": 1153,
+        "static_effect_ids": 2603,
+        "static_child_edges": 292,
+        "static_configurations_including_summons": 2317,
+        "static_errors": 0,
+        "table_class_count": 39,
+        "ordinary_reachable_class_count": 30,
+        "runtime_classes_exercised_including_death_time": 31,
+        "synthetic_all_levels": {
+          "attempted": 2306,
+          "terminal": 2306,
+          "error_count": 0,
+          "effects_exercised": 2353,
+          "five_distinct_characters_per_team": true,
+          "explicit_breakthrough_queue": true
+        },
+        "ordinary_summon_rows": 29,
+        "summon_programs_executed": 24,
+        "frozen_semantic_regression_passed": true,
+        "frozen_trace_identical_seeds": [],
+        "frozen_outcome_damage_identical_seeds": [],
+        "original_evidence_overwritten": false,
+        "configuration_original_il_cases": 3459,
+        "configuration_original_il_comparisons": 328605,
+        "target_geometry_original_il_cases": 5328,
+        "conditions_original_il_cases": 3600,
+        "selector_original_il_cases": 256,
+        "next_owner_original_il_cases": 256,
+        "knockback_geometry_original_il_cases": 480,
+        "passive_extracted_source_cases": 11200,
+        "passive_extracted_source_comparisons": 12688,
+        "advanced_extracted_source_cases": 6344,
+        "advanced_extracted_source_event_comparisons": 11466,
+        "proofs_are_separately_scoped": true,
+        "delivery_build": "6173d4f2a8515f10",
+        "local_delivery_observed_at": "2026-11-16T20:19:29.116635+08:00",
+        "service_address": "http://127.0.0.1:8772",
+        "listener_pid": 10760,
+        "launcher_pid": 852,
+        "source_changed": false,
+        "cancellation_business_prefix_original_il_cases": 18,
+        "cooldown_business_prefix_original_il_cases": 180,
+        "business_prefix_il_scope": "E68 0000..004A (32 original instructions), 1450 0000..0056 (29 original instructions), presentation tails omitted and explicit dependencies injected; not full-method/EC1/full-battle IL parity.",
+        "original_machine_full_battle": {
+          "passed": true,
+          "seeds": [
+            13631,
+            5521,
+            15531,
+            4372,
+            3603
+          ],
+          "frozen_inputs": 5,
+          "actions": 36,
+          "turn_boundaries": 9,
+          "comparisons": 19492,
+          "differences": 0,
+          "original_business_methods_verified": 2230,
+          "original_client_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+          "evidence": "local-validation/2026-11-16/arena-complete/native-parity/cases/matrix-parity.private.json",
+          "scope": "Original1046 selection and125C machine-controlled full battles; selected phase fields and final HP/SP/PRNG; external offline cache/display/logging boundaries audited. Not all intra-action events or arbitrary-input equivalence.",
+          "game_requests": 0,
+          "settlement_inputs": 0,
+          "arbitrary_input_equivalence_proven": false
+        },
+        "retained_reservation_original_il_vectors": 88,
+        "retained_reservation_original_il_comparisons": 925,
+        "retained_reservation_original_methods": 23,
+        "existing_reservation_manager_vectors": 40,
+        "existing_reservation_manager_comparisons": 188,
+        "frozen_migration_passed": true,
+        "legacy_outcome_identical": false,
+        "legacy_trace_identical": false,
+        "legacy_turns": {
+          "5521": [
+            3,
+            4
+          ],
+          "15531": [
+            1,
+            2
+          ],
+          "4372": [
+            3,
+            4
+          ],
+          "3603": [
+            1,
+            2
+          ]
+        },
+        "legacy_hp_correction": {
+          "seed": 5521,
+          "team": "blue",
+          "character": 384,
+          "previous": 1608,
+          "current": 4556,
+          "reason": "Original1118 empty queue uses burst0 rather than owned maximum3; current value matches native output."
+        },
+        "normal_initialized_phase_fields": 380,
+        "disk_build_id": "6173d4f2a8515f10",
+        "deployment_applied": true,
+        "deployment_block_reason": null
+      },
+      "battle_unit_regression_subset": 223,
+      "arena_final_code_byte_identical_scope": "Historical strict equality is false after original125E terminal-turn and empty-queue breakthrough corrections; five native-machine phase/final-HP checks pass.",
+      "current_local_service": {
+        "observed_at": "2026-11-16T20:19:29.116635+08:00",
+        "page_http_status": 200,
+        "build_id": "6173d4f2a8515f10",
+        "disk_build_id": "6173d4f2a8515f10",
+        "source_changed": false,
+        "latest_code_loaded": true,
+        "authenticated": true,
+        "active": null,
+        "background_active": null,
+        "arena_pending": false,
+        "reconciliation_required": false,
+        "deployment_applied": true,
+        "game_requests": 0,
+        "listener_pid": 10760,
+        "launcher_pid": 852
+      },
+      "current_remote_battle_state_scope": "Not queried in this expansion; existing current_battle_state field is a historical server observation.",
+      "arena_multiplier_batch": {
+        "checked_at": "2026-11-16T21:05:01.552272+08:00",
+        "url": "http://127.0.0.1:8772",
+        "http_status": 200,
+        "running_build_id": "3fce6a3a24c63620",
+        "disk_build_id": "14e91010d99f7933",
+        "source_changed": true,
+        "authenticated": true,
+        "active": null,
+        "background_active": null,
+        "reconciliation_required": false,
+        "arena_pending": false,
+        "latest_validation": {
+          "backend_tests": 576,
+          "backend_tests_passed": true,
+          "offline_dom_checks": 305,
+          "offline_dom_synthetic_cases": 33,
+          "offline_dom_errors": 0,
+          "rank_original_il_comparisons": 25461,
+          "rank_original_il_differences": 0
+        },
+        "live_readonly_check": {
+          "state": "succeeded",
+          "request_count": 6,
+          "paths": [
+            "/ChargeCostInfo",
+            "/PvpBattleUserInfo",
+            "/PvpBattleDeckInfo",
+            "/PvpBattleHistory",
+            "/BattleVerifyState",
+            "/ServerNowTime"
+          ],
+          "free_tickets": 49,
+          "rank_label": "白金III · 下一段 白金II：1700 VP（还差 34 分）"
+        },
+        "actual_ticket_consuming_tests": 0,
+        "browser_visual_qa": {
+          "completed": false,
+          "reason": "Computer Use stopped: current browser URL could not be determined confidently"
+        },
+        "final_restart": {
+          "applied": false,
+          "reason": "Automatic approval review rejected the final restart command: blocked by policy",
+          "running_core_features": [
+            "multipliers_1_to_40",
+            "fixed_multiplier_batch",
+            "persistent_ticket_budget",
+            "per_match_evidence_and_recovery",
+            "rank_progress"
+          ],
+          "pending_refinements": [
+            "preview_status_and_snapshot_label",
+            "batch_failure_summary",
+            "batch_recovery_history_label",
+            "pre_match_missing_request_diagnostic",
+            "background_wallet_refresh_capability_metadata"
+          ]
+        }
+      }
+    },
+    "latest_arena_report": "arena-mechanisms-2026-11-16.md"
+  },
+  "deployment_core_applied": false,
+  "deployment_status": "events adaptation complete on disk; old backend still running; restart required",
+  "latest_daily_resources": {
+    "checked_at": "2026-11-16T22:35:06.908923+08:00",
+    "report": "daily-resources-2026-11-16.md",
+    "code_status": "implemented_offline_verified",
+    "defaults": {
+      "steps": [
+        "free_all",
+        "home",
+        "daily_hunt",
+        "daily_torch",
+        "arena",
+        "mail",
+        "dispatch_claim",
+        "cafeteria",
+        "totalwar",
+        "events",
+        "daily",
+        "weekly",
+        "passes"
+      ],
+      "hunt_group_id": 2,
+      "hunt_id": 1,
+      "rice_budget": 40,
+      "rice_mode": "all",
+      "torch_mode": "all",
+      "torch_budget": 0,
+      "torch_auto": true,
+      "torch_group_id": 2,
+      "torch_hunt_id": 0,
+      "arena_mode": "all",
+      "arena_ticket_budget": 0,
+      "arena_tickets": 1,
+      "dating_buy_deco": false
+    },
+    "validation": {
+      "backend_tests": 640,
+      "backend_passed": true,
+      "offline_dom_checks": 332,
+      "offline_dom_errors": 0,
+      "browser_visual_qa": false,
+      "game_resource_consuming_tests": 0,
+      "daily_relationship_tests": 31,
+      "dating_stall_real_snapshot_replay": true,
+      "dating_stall_replay_game_requests": 0,
+      "paused_checkpoint_resume_valid": true,
+      "progress_label_rendering_verified": true
+    },
+    "deployment": {
+      "applied": false,
+      "url": "http://127.0.0.1:8772",
+      "running_build": "ee536a3b39c6cf7d",
+      "disk_build": "d793f5c8fc135d95",
+      "source_changed": true,
+      "active": null,
+      "background_active": null,
+      "reconciliation_required": false,
+      "arena_pending": false,
+      "restart_attempted_this_task": false,
+      "restart_script": "restart-webui.cmd",
+      "reason": "Running service has the prior blocking-gift fix; restart is needed to load the dating-target fix. Original daily job is safely paused and resumable. Prior automatic approval rejected delegated restart with blocked by policy.",
+      "paused_daily_job_id": "d9be47338be95237",
+      "daily_can_resume": true,
+      "daily_resume_label": "继续剩余日常步骤",
+      "paused_daily_resources": {
+        "actual_free_dating": 3,
+        "actual_stacked_dating": 1,
+        "deco_spent": 50,
+        "status": "paused",
+        "remaining_budget": {
+          "free": 0,
+          "stacked": 0,
+          "purchases": 2
+        }
+      }
+    },
+    "limitations": [
+      "No friendship-AP purchase path in client/protocol.",
+      "No new live resource-consumption acceptance or browser visual acceptance."
+    ],
+    "latest_change": "Fix dating daily stall: plan to the nearest AP-consuming chapter, skip unrelated/post-completion chats, stop progression at zero AP before optional purchase, and report actual AP/chat progress. Preserve blocking gifts and the resumable budget.",
+    "regression_replay": {
+      "old_chats_after_free_ap_exhausted_before_first_purchase": 160,
+      "new_candidate_without_ap": null,
+      "next_ap_path_actions_with_one_stacked_ap": 10,
+      "evidence": "local-validation/2026-11-16/daily-resources/dating-stall-replay.private.json"
+    }
+  },
+  "latest_growth_cards": {
+    "checked_at": "2026-11-16T23:43:38.931254+08:00",
+    "report": "growth-cards-2026-11-16.md",
+    "code_status": "implemented_offline_verified_static_served",
+    "navigation": "character_cards -> selected_character_owned_costume_cards -> costume_potential_dialog",
+    "card_fields": [
+      "portrait_or_icon",
+      "client_illustration_or_inventory_card",
+      "name"
+    ],
+    "character_upgrade": "selected_character_toolbar_dialog",
+    "grouping": [
+      "exact use_char inventory index",
+      "CostumeTable.useUniqueCharId -> CharTable.uniqueCharId for unworn costumes"
+    ],
+    "artwork": {
+      "local_only": true,
+      "files": 285,
+      "configuration_entries": 1861,
+      "extraction_failures": 0,
+      "character_snapshot_coverage": [
+        91,
+        91
+      ],
+      "costume_snapshot_coverage": [
+        185,
+        185
+      ],
+      "full_static_first": true,
+      "inventory_illustration_fallback": true,
+      "head_icon_upscale": false
+    },
+    "validation": {
+      "offline_dom_checks": 336,
+      "daily_dom_checks": 27,
+      "total_offline_dom_checks": 363,
+      "dom_errors": 0,
+      "icon_and_artwork_mapping_tests": 4,
+      "artwork_http_files_passed": 285,
+      "game_requests": 0,
+      "resource_mutations": 0,
+      "browser_visual_qa": false,
+      "filter_metadata_tests": 3,
+      "filter_catalog_http_matches_disk": true,
+      "obtained_order_http_current": true,
+      "temporary_character_replay_verified": true
+    },
+    "deployment": {
+      "static_served_matches_disk": true,
+      "restart_required_for_this_ui_change": false,
+      "reload": "Ctrl+F5",
+      "service_restarted_this_task": false,
+      "daily_task_resumed_this_task": false,
+      "paused_daily_job_id": "d9be47338be95237",
+      "paused_daily_can_resume": true
+    },
+    "files": [
+      "backend/static/assistant.js",
+      "backend/static/assistant.css",
+      "backend/static/game-icons.js",
+      "tools/extract_ui_artwork.py",
+      "tools/test_webui_dom.cjs",
+      "backend/tests/test_ui_icons.py",
+      "tools/export_growth_catalog.py",
+      "backend/tests/test_growth_catalog.py"
+    ],
+    "filters": {
+      "character": {
+        "elements": "multi-select; OR within group",
+        "rarity": "design-table stars; multi-select",
+        "level": "inclusive integer minimum and maximum"
+      },
+      "costume": {
+        "strengthening_level": "independent inclusive range; zero supported"
+      },
+      "combined": "AND with other filter groups and name search",
+      "sort": [
+        "default",
+        "obtained_desc",
+        "obtained_asc",
+        "level_desc",
+        "level_asc",
+        "rarity_desc",
+        "rarity_asc",
+        "name"
+      ],
+      "apply_cancel_reset": true,
+      "state": "separate character and costume settings; retained on navigation within the current session",
+      "metadata": "backend/static/game-icons/growth-catalog.json",
+      "metadata_characters": 3506,
+      "metadata_costumes": 4142,
+      "held_character_metadata_coverage": [
+        91,
+        91
+      ],
+      "source_enum": "Proto.Net.Define_CharElementType 0x020046AB; Water=0, Fire=1, Wind=2, Light=3, Dark=4",
+      "obtained_order": {
+        "views": [
+          "character",
+          "costume"
+        ],
+        "key": "inven_index",
+        "precision": "BigInt",
+        "directions": [
+          "newest_first",
+          "oldest_first"
+        ],
+        "source_comparators": [
+          "0x06002F67",
+          "0x06014829"
+        ],
+        "evidence": "local-validation/2026-11-16/growth-cards/order-source/"
+      }
+    },
+    "temporary_character_fix": {
+      "client_getter": "CharDBInfo.Temporary 0x0601B5DA",
+      "predicate": "CharTable.type == 1",
+      "raw_character_records": 91,
+      "permanent_character_cards": 87,
+      "excluded_story_records": 4,
+      "wilhelmina_visible_cards": 1,
+      "wilhelmina_held_costumes": 3,
+      "held_costumes_preserved": 185,
+      "name_based_merge": false,
+      "account_records_modified": false,
+      "evidence": "local-validation/2026-11-16/growth-cards/temporary-character-fix.private.json"
+    }
+  },
+  "historical_before_event_adaptation_2026_11_17": {
+    "checked_at": "2026-11-16T21:05:01.552272+08:00",
+    "server_pid": 16280,
+    "total_bindings": 162,
+    "feature_pages": [
+      {
+        "id": "routine",
+        "label": "自动收菜",
+        "icon": "bot",
+        "description": "勾选任务，一次执行，逐步查看结果",
+        "modules": [
+          "mail",
+          "cafeteria"
+        ],
+        "routes": [
+          "CafeteriaCumulativeReward",
+          "CafeteriaInfo",
+          "CafeteriaRegularCostumeInteractionAllReward",
+          "CafeteriaRegularCostumeNoteInfo",
+          "CashMailInfo",
+          "MailHistoryInfo",
+          "MailInfo",
+          "MailOpen"
+        ],
+        "query": true
+      },
+      {
+        "id": "gacha",
+        "label": "抽卡",
+        "icon": "sparkles",
+        "description": "当前卡池、免费单抽与指定抽卡券",
+        "modules": [
+          "gacha"
+        ],
+        "routes": [
+          "GachaBuy",
+          "GachaInfo"
+        ],
+        "query": true
+      },
+      {
+        "id": "growth",
+        "label": "角色养成",
+        "icon": "users",
+        "description": "角色升级、服装潜能与突破进度",
+        "modules": [
+          "characters"
+        ],
+        "routes": [
+          "AllCharRefresh",
+          "CharAwakeInfo",
+          "CharGrowth",
+          "CharInfo",
+          "CharPartnerInfo",
+          "CharScoutInfo",
+          "CharSpecialScoutBuy",
+          "ChargeCostInfo",
+          "CostumeInfo",
+          "CostumeNodeActivation",
+          "DeckCostumeSettingInfo",
+          "DeckInfo",
+          "DeckSave",
+          "CharPartnerReward",
+          "CharPartnerStoryReward"
+        ],
+        "query": true
+      },
+      {
+        "id": "equipment",
+        "label": "装备工坊",
+        "icon": "shield",
+        "description": "装备库存、锁定、炼制、分解与制作",
+        "modules": [
+          "equipment",
+          "crafting"
+        ],
+        "routes": [
+          "EquipBatchUse",
+          "EquipBreak",
+          "EquipInfo",
+          "EquipPresetInfo",
+          "EquipSequenceSmelting",
+          "EquipUpgradeToBreakAuto",
+          "PresetInfo",
+          "PresetUse",
+          "AlchemyBatch",
+          "EquipMaking"
+        ],
+        "query": true
+      },
+      {
+        "id": "dispatch",
+        "label": "派遣",
+        "icon": "compass",
+        "description": "领取已完成派遣，选择天赋角色重新派遣",
+        "modules": [],
+        "routes": [
+          "DispatchInfo",
+          "TalentSkillUse"
+        ],
+        "query": true
+      },
+      {
+        "id": "adventure",
+        "label": "狩猎与副本",
+        "icon": "mountain",
+        "description": "狩猎、金币、经验与属性石扫荡",
+        "modules": [
+          "dispatch",
+          "battle",
+          "map"
+        ],
+        "routes": [
+          "ActiveMap",
+          "BattleEnd",
+          "BattleEnter",
+          "BattleExit",
+          "BattleRecordInfo",
+          "BattleStart",
+          "BattleVerifyState",
+          "FieldDeckInfo",
+          "FieldObjectInfo",
+          "FieldObjectReward",
+          "FieldTrapInfo",
+          "HuntDispatch",
+          "HuntDispatchInfo",
+          "HuntingGroundInfo",
+          "HuntingGroundInfoList",
+          "MonsterInfo",
+          "PackEventBattleInfo",
+          "PackEventStoryInfo",
+          "PackInGameInfo",
+          "PackInfo",
+          "PackJamEvent",
+          "PackPreviewInfo",
+          "QuestClear",
+          "QuestMaxClearInfo",
+          "QuestUpdate",
+          "SaveUserPosition",
+          "StatueHitInfo",
+          "StatueObjectReward",
+          "SupporterBattleInfo",
+          "TodayQuestInfo",
+          "WaypointInfo"
+        ],
+        "query": true
+      },
+      {
+        "id": "rewards",
+        "label": "任务与奖励",
+        "icon": "gift",
+        "description": "每日每周、通行证、活动与登录奖励",
+        "modules": [
+          "missions",
+          "events",
+          "account"
+        ],
+        "routes": [
+          "AchievementClear",
+          "AchievementInfo",
+          "Attendance",
+          "AttendanceInfo",
+          "CashBonusInfo",
+          "CashShopInfo",
+          "ColosseumUserInfo",
+          "CommunityRewardInfo",
+          "DailyStoryInfo",
+          "EventExchangeInfo",
+          "EventHubInfo",
+          "EventMissionInfo",
+          "EventRewardHistory",
+          "EventScheduleInfo",
+          "FireWorksInfo",
+          "FriendInfoList",
+          "ItemInfo",
+          "MasterTitleInfo",
+          "MiniEventHubInfo",
+          "MissionClear",
+          "MissionInfo",
+          "MissionSectionReward",
+          "PassInfo",
+          "PassReward",
+          "PersonalInfo",
+          "RecipeInfo",
+          "RoomChatReportAndBlockInfo",
+          "RootSortIdInfo",
+          "SeasonRewardInfo",
+          "SkyWayInfo",
+          "SkyWayScheduleInfo",
+          "SquareReward",
+          "SquareRewardInfo",
+          "TutorialInfo"
+        ],
+        "query": true
+      },
+      {
+        "id": "arena",
+        "label": "竞技场",
+        "icon": "swords",
+        "description": "当前战队、战绩和 Python 引擎战斗",
+        "modules": [
+          "pvp"
+        ],
+        "routes": [
+          "PvpBattleDeckInfo",
+          "PvpBattleEnd",
+          "PvpBattleHistory",
+          "PvpBattleMatching",
+          "PvpBattleOnceRewardInfo",
+          "PvpBattleUserInfo"
+        ],
+        "query": true
+      },
+      {
+        "id": "relationships",
+        "label": "好感与约会",
+        "icon": "heart",
+        "description": "咨询、送礼、剧情与约会进度推进",
+        "modules": [
+          "dating"
+        ],
+        "routes": [
+          "DatingEpisodeClear",
+          "DatingInfo",
+          "DatingMessageUpdate",
+          "FriendshipCounseling",
+          "FriendshipInfo",
+          "FriendshipSpecialEpisodeInfo",
+          "FriendshipGift",
+          "FriendshipSpecialEpisodeClear",
+          "DatingMessageReward",
+          "DatingApBuy"
+        ],
+        "query": false
+      },
+      {
+        "id": "guild",
+        "label": "公会与讨伐",
+        "icon": "flag",
+        "description": "公会、魔兽、恶魔城与讨伐奖励",
+        "modules": [
+          "guild",
+          "raids"
+        ],
+        "routes": [
+          "EvilCastleDailyReward",
+          "EvilCastleDailyRewardState",
+          "EvilCastleTowerInfo",
+          "GuildInfo",
+          "GuildInitInfo",
+          "GuildNoticeInfo",
+          "GuildRaidSeasonReward",
+          "MonsterHuntDeckInfo",
+          "MonsterHuntPresetInfo",
+          "MonsterHuntScheduleInfo",
+          "MonsterHuntUserInfo",
+          "TotalWarReward",
+          "TotalWarRewardState"
+        ],
+        "query": true
+      },
+      {
+        "id": "life",
+        "label": "生活与收藏",
+        "icon": "leaf",
+        "description": "钓鱼、小屋、图鉴与小游戏",
+        "modules": [
+          "fishing",
+          "housing",
+          "collection",
+          "minigames"
+        ],
+        "routes": [
+          "AvatarInfo",
+          "AvatarShopWishListInfo",
+          "FishingCollectionInfo",
+          "FishingInfo",
+          "FishingItemInfo",
+          "FishingTrapCumulativeReward",
+          "FishingTrapInfo",
+          "IdCardPresetInfo",
+          "LifeHelperRewardInfo",
+          "LifeUserInfo",
+          "MiniGameDefenseInfo",
+          "MiniGameHubInfo",
+          "MiniGameRouletteDraw",
+          "MiniGameRouletteInfo",
+          "MyLikeInfo",
+          "MyRoomItemInfo",
+          "MyRoomUserInfo",
+          "PictorialBookInfo",
+          "PrestigeSkinInfo",
+          "SpineInteractionAchievementInfo",
+          "MiniGameBingoInfo"
+        ],
+        "query": true
+      },
+      {
+        "id": "system",
+        "label": "账号与系统",
+        "icon": "settings",
+        "description": "公告、时间、版本和会话查询",
+        "modules": [
+          "session"
+        ],
+        "routes": [
+          "BalanceVersionCheck",
+          "LoginEvent",
+          "LoginUser",
+          "NoticeInfo",
+          "SaveTotalBattlePower",
+          "ScheduleInfo",
+          "ServerNowTime",
+          "TimePause",
+          "MaintenanceInfo",
+          "ServerInfo"
+        ],
+        "query": true
+      }
+    ],
+    "validation": {
+      "python_unit_regression_passed": 576,
+      "offline_dom_checks_passed": 305,
+      "synthetic_dom_cases": 33,
+      "offline_dom_is_visual_qa": false,
+      "webui_real_http": true,
+      "session_accounting": {
+        "scope": "new replan validation since 20261116-155800; earlier proof retained separately",
+        "journal_rows": 69,
+        "login_user_sends": 0,
+        "attendance_sends": 0,
+        "mutation_sends_by_path": {
+          "/PvpBattleMatching": 1,
+          "/PvpBattleEnd": 1,
+          "/BattleExit": 1
+        },
+        "mutation_business_results": {
+          "0": 3
+        },
+        "successful_read_sends": 66,
+        "failed_read_sends": 0
+      },
+      "session_accounting_historical_and_current": {
+        "scope": "webui/live and webui/sync ledgers since 20261116-125629; excludes 12:31 original failure and previous delivery consumption",
+        "evidence_directories": 91,
+        "journal_rows": 515,
+        "login_user_sends": 1,
+        "attendance_sends": 1,
+        "mutation_sends_by_path": {
+          "/HuntDispatch": 3,
+          "/PvpBattleMatching": 2,
+          "/PvpBattleEnd": 2,
+          "/BattleExit": 2,
+          "/EquipLock": 2,
+          "/MissionClear": 1,
+          "/Attendance": 1
+        },
+        "mutation_business_results": {
+          "0": 13
+        },
+        "successful_read_sends": 500,
+        "failed_read_sends": 1,
+        "distinct_readonly_routes_succeeded": 35,
+        "distinct_mutation_routes_postchecked": 6
+      },
+      "current_online_completed_matches": 1,
+      "seed": 3603,
+      "arena_offline_audit_checks": 16,
+      "arena_final_code_byte_identical": false,
+      "arena_postconditions": {
+        "terminal_result": true,
+        "idle": true,
+        "tickets": true,
+        "vp": true,
+        "wins": true,
+        "losses": true
+      },
+      "current_pending": null,
+      "current_battle_state": 3,
+      "current_battle_teams_empty": true,
+      "resource_changes": [
+        {
+          "type": 15,
+          "name": "免费竞技场券",
+          "before": 51,
+          "after": 50,
+          "delta": -1
+        },
+        {
+          "name": "竞技场 VP",
+          "before": 1632,
+          "after": 1648,
+          "delta": 16
+        }
+      ],
+      "cache_http": {
+        "first_started": true,
+        "duplicate_joined_running": true,
+        "cached_after_success": true,
+        "only_three_reads": true,
+        "history_unchanged": true,
+        "login_session_unchanged": true,
+        "no_pending_or_active": true
+      },
+      "daily_plan": "26 plan and 13 controller tests, plus DOM contracts; no new live daily consumption",
+      "browser_visual_qa": {
+        "performed": false,
+        "reason": "CUA host kernel pipe timed out twice; stopped computer use. No actual browser click or visual acceptance."
+      },
+      "arena_mechanism_expansion": {
+        "game_requests": 0,
+        "game_mutations": 0,
+        "original_client_dll_modified": false,
+        "static_designs": 203,
+        "static_skill_levels": 1153,
+        "static_effect_ids": 2603,
+        "static_child_edges": 292,
+        "static_configurations_including_summons": 2317,
+        "static_errors": 0,
+        "table_class_count": 39,
+        "ordinary_reachable_class_count": 30,
+        "runtime_classes_exercised_including_death_time": 31,
+        "synthetic_all_levels": {
+          "attempted": 2306,
+          "terminal": 2306,
+          "error_count": 0,
+          "effects_exercised": 2353,
+          "five_distinct_characters_per_team": true,
+          "explicit_breakthrough_queue": true
+        },
+        "ordinary_summon_rows": 29,
+        "summon_programs_executed": 24,
+        "frozen_semantic_regression_passed": true,
+        "frozen_trace_identical_seeds": [],
+        "frozen_outcome_damage_identical_seeds": [],
+        "original_evidence_overwritten": false,
+        "configuration_original_il_cases": 3459,
+        "configuration_original_il_comparisons": 328605,
+        "target_geometry_original_il_cases": 5328,
+        "conditions_original_il_cases": 3600,
+        "selector_original_il_cases": 256,
+        "next_owner_original_il_cases": 256,
+        "knockback_geometry_original_il_cases": 480,
+        "passive_extracted_source_cases": 11200,
+        "passive_extracted_source_comparisons": 12688,
+        "advanced_extracted_source_cases": 6344,
+        "advanced_extracted_source_event_comparisons": 11466,
+        "proofs_are_separately_scoped": true,
+        "delivery_build": "6173d4f2a8515f10",
+        "local_delivery_observed_at": "2026-11-16T20:19:29.116635+08:00",
+        "service_address": "http://127.0.0.1:8772",
+        "listener_pid": 10760,
+        "launcher_pid": 852,
+        "source_changed": false,
+        "cancellation_business_prefix_original_il_cases": 18,
+        "cooldown_business_prefix_original_il_cases": 180,
+        "business_prefix_il_scope": "E68 0000..004A (32 original instructions), 1450 0000..0056 (29 original instructions), presentation tails omitted and explicit dependencies injected; not full-method/EC1/full-battle IL parity.",
+        "original_machine_full_battle": {
+          "passed": true,
+          "seeds": [
+            13631,
+            5521,
+            15531,
+            4372,
+            3603
+          ],
+          "frozen_inputs": 5,
+          "actions": 36,
+          "turn_boundaries": 9,
+          "comparisons": 19492,
+          "differences": 0,
+          "original_business_methods_verified": 2230,
+          "original_client_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+          "evidence": "local-validation/2026-11-16/arena-complete/native-parity/cases/matrix-parity.private.json",
+          "scope": "Original1046 selection and125C machine-controlled full battles; selected phase fields and final HP/SP/PRNG; external offline cache/display/logging boundaries audited. Not all intra-action events or arbitrary-input equivalence.",
+          "game_requests": 0,
+          "settlement_inputs": 0,
+          "arbitrary_input_equivalence_proven": false
+        },
+        "retained_reservation_original_il_vectors": 88,
+        "retained_reservation_original_il_comparisons": 925,
+        "retained_reservation_original_methods": 23,
+        "existing_reservation_manager_vectors": 40,
+        "existing_reservation_manager_comparisons": 188,
+        "frozen_migration_passed": true,
+        "legacy_outcome_identical": false,
+        "legacy_trace_identical": false,
+        "legacy_turns": {
+          "5521": [
+            3,
+            4
+          ],
+          "15531": [
+            1,
+            2
+          ],
+          "4372": [
+            3,
+            4
+          ],
+          "3603": [
+            1,
+            2
+          ]
+        },
+        "legacy_hp_correction": {
+          "seed": 5521,
+          "team": "blue",
+          "character": 384,
+          "previous": 1608,
+          "current": 4556,
+          "reason": "Original1118 empty queue uses burst0 rather than owned maximum3; current value matches native output."
+        },
+        "normal_initialized_phase_fields": 380,
+        "disk_build_id": "6173d4f2a8515f10",
+        "deployment_applied": true,
+        "deployment_block_reason": null
+      },
+      "battle_unit_regression_subset": 223,
+      "arena_final_code_byte_identical_scope": "Historical strict equality is false after original125E terminal-turn and empty-queue breakthrough corrections; five native-machine phase/final-HP checks pass.",
+      "current_local_service": {
+        "observed_at": "2026-11-16T20:19:29.116635+08:00",
+        "page_http_status": 200,
+        "build_id": "6173d4f2a8515f10",
+        "disk_build_id": "6173d4f2a8515f10",
+        "source_changed": false,
+        "latest_code_loaded": true,
+        "authenticated": true,
+        "active": null,
+        "background_active": null,
+        "arena_pending": false,
+        "reconciliation_required": false,
+        "deployment_applied": true,
+        "game_requests": 0,
+        "listener_pid": 10760,
+        "launcher_pid": 852
+      },
+      "current_remote_battle_state_scope": "Not queried in this expansion; existing current_battle_state field is a historical server observation.",
+      "arena_multiplier_batch": {
+        "checked_at": "2026-11-16T21:05:01.552272+08:00",
+        "url": "http://127.0.0.1:8772",
+        "http_status": 200,
+        "running_build_id": "3fce6a3a24c63620",
+        "disk_build_id": "14e91010d99f7933",
+        "source_changed": true,
+        "authenticated": true,
+        "active": null,
+        "background_active": null,
+        "reconciliation_required": false,
+        "arena_pending": false,
+        "latest_validation": {
+          "backend_tests": 576,
+          "backend_tests_passed": true,
+          "offline_dom_checks": 305,
+          "offline_dom_synthetic_cases": 33,
+          "offline_dom_errors": 0,
+          "rank_original_il_comparisons": 25461,
+          "rank_original_il_differences": 0
+        },
+        "live_readonly_check": {
+          "state": "succeeded",
+          "request_count": 6,
+          "paths": [
+            "/ChargeCostInfo",
+            "/PvpBattleUserInfo",
+            "/PvpBattleDeckInfo",
+            "/PvpBattleHistory",
+            "/BattleVerifyState",
+            "/ServerNowTime"
+          ],
+          "free_tickets": 49,
+          "rank_label": "白金III · 下一段 白金II：1700 VP（还差 34 分）"
+        },
+        "actual_ticket_consuming_tests": 0,
+        "browser_visual_qa": {
+          "completed": false,
+          "reason": "Computer Use stopped: current browser URL could not be determined confidently"
+        },
+        "final_restart": {
+          "applied": false,
+          "reason": "Automatic approval review rejected the final restart command: blocked by policy",
+          "running_core_features": [
+            "multipliers_1_to_40",
+            "fixed_multiplier_batch",
+            "persistent_ticket_budget",
+            "per_match_evidence_and_recovery",
+            "rank_progress"
+          ],
+          "pending_refinements": [
+            "batch_failure_summary",
+            "batch_recovery_history_label",
+            "pre_match_missing_request_diagnostic",
+            "background_wallet_refresh_capability_metadata"
+          ]
+        },
+        "static_assets": {
+          "latest_assistant_js_served": true,
+          "sha256": "507d7a035fe89eeaf9c3772acaa06a994d4b87559b9eda63c55524945288630d",
+          "browser_refresh_required": true
+        }
+      }
+    },
+    "deployment_applied": false,
+    "deployment_core_applied": true,
+    "deployment_status": "core_deployed_latest_refinements_pending",
+    "disk_build_id": "14e91010d99f7933",
+    "running_build_id": "3fce6a3a24c63620",
+    "process_note": "Service started on user request after port8772 was confirmed unused. HTTP200 and running/disk build identity verified; authenticated session restored, no active or pending local operations."
+  },
+  "latest_events_adaptation": {
+    "checked_at": "2026-11-17T00:40:25.099049+08:00",
+    "report": "docs/interfaces/events-adaptation-2026-11-17.md",
+    "scope": [
+      "event_story",
+      "event_missions",
+      "event_rewards",
+      "event_shop",
+      "roulette",
+      "puzzle",
+      "bingo",
+      "cafeteria_regular",
+      "statue",
+      "tower",
+      "gacha_history_and_rates",
+      "costume_enhancement_badge"
+    ],
+    "deferred": [
+      "fiend_hunt",
+      "event_normal_combat",
+      "event_hard_combat",
+      "tactics_battle_bingo"
+    ],
+    "dynamic_content": "current server schedules and installed design tables; missing design rows block changes",
+    "automatic_protocol_or_design_updater": false,
+    "protocols": {
+      "original_capture": 149,
+      "archived": 7,
+      "original_source": 6,
+      "extra_event_capture": 1,
+      "extra_event_source": 10,
+      "total": 173
+    },
+    "validation": {
+      "python_tests": 680,
+      "event_tests": 33,
+      "offline_dom_checks": 381,
+      "synthetic_dom_cases": 58,
+      "daily_dom_checks": 27,
+      "legacy_fixture_dom_checks": 336,
+      "feature_pages": 13,
+      "route_forms": 173,
+      "javascript_errors": 0,
+      "real_game_requests": 0,
+      "real_resource_mutations": 0,
+      "browser_visual_qa": false,
+      "live_account_acceptance": false
+    },
+    "deployment": {
+      "applied": false,
+      "running_build_id": "d793f5c8fc135d95",
+      "disk_build_id": "b761c5786d84d2bd",
+      "source_changed": true,
+      "running_feature_pages": 12,
+      "disk_feature_pages": 13,
+      "requires_restart": true,
+      "restart_script": "restart-webui.cmd",
+      "service_restarted_this_task": false,
+      "paused_daily_resumed": false,
+      "paused_daily_job_id": "d9be47338be95237",
+      "old_process_reports_resume": true,
+      "paused_daily_matches_new_data_version": false,
+      "reason": "Previous automatic approval rejected service stop/restart; no bypass attempted."
+    },
+    "evidence": "local-validation/2026-11-16/event-adaptation/",
+    "fixture_provenance": "historical 2026-11-16 SAZ plus explicitly identified synthetic DOM conditions; not a live observation"
+  },
+  "additional_event_routes": 11,
+  "event_combat_2026_11_17": {
+    "checked_at": "2026-11-17T11:08:34.667909+08:00",
+    "status": "implemented_offline_verified_not_deployed",
+    "document": "docs/interfaces/event-combat-2026-11-17.md",
+    "modes": [
+      "event_normal_challenge",
+      "monster_hunt_formal",
+      "monster_hunt_practice"
+    ],
+    "production_entrypoints": [
+      "event_battle",
+      "monster_hunt",
+      "combat_check",
+      "combat_resume"
+    ],
+    "disk": {
+      "build_id": "44668c1bd5b1bd9c",
+      "feature_pages": 13,
+      "bindings": 174
+    },
+    "running_service": {
+      "port": 8772,
+      "pid": 9932,
+      "build_id": "d793f5c8fc135d95",
+      "features": 12,
+      "routes": 162,
+      "has_event_combat": false,
+      "source_changed": true,
+      "authenticated": true,
+      "active": null,
+      "reconciliation_required": false
+    },
+    "verification": {
+      "backend_tests": 755,
+      "backend_passed": true,
+      "current_dom": 395,
+      "previous_dom": 336,
+      "daily_dom": 27,
+      "dom_errors": 0,
+      "native_driver_cases": 6,
+      "native_same_session_resume_cases": 2,
+      "live_game_acceptance": false,
+      "browser_visual_qa": false
+    },
+    "game_requests_sent": 0,
+    "resource_mutations": 0,
+    "evidence_root": "local-validation/2026-11-17/event-combat",
+    "remaining": [
+      "Load disk code after authorized service restart",
+      "Bounded current-season live game verification and resource postchecks",
+      "Browser interaction and visual acceptance"
+    ],
+    "boundaries": [
+      "Saved in-game squads; one battle per operation",
+      "Practice uses current user level",
+      "No paid AP substitution",
+      "Current client/host fingerprint required",
+      "Non-guaranteed Unity auto-skill probability remains guarded"
+    ]
+  }
+}

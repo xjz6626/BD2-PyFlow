@@ -1,0 +1,1333 @@
+{
+  "client_version": "2.38.11",
+  "assembly_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+  "routes": [
+    {
+      "name": "GachaLog",
+      "path": "/GachaLog",
+      "method": "PUT",
+      "python_method": "gacha_log",
+      "module": "gacha",
+      "request": "GachaLogRequest",
+      "response": "GachaLogResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "last_log_time",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "gacha_log",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.GachaLogDBInfo"
+        },
+        {
+          "name": "gacha_total_count_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.GachaTotalCountInfo"
+        }
+      ],
+      "captured_sessions": [
+        162
+      ],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060074A0"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὡὢὦὩὨὣὫὤὯὦὧ",
+          "method": "ὧὥὥὧὪὮὩὠὩὢὦ",
+          "token": "0x060074A0",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.GachaLogRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.GachaLogRequest::set_LastLogTime(System.Int64)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060074A0",
+              "type": "GachaMainUI",
+              "method": "OnClickUI",
+              "token": "0x0600FC38",
+              "il_offset": 739
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "2026-11-16 SAZ",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "PackEventStoryClear",
+      "path": "/PackEventStoryClear",
+      "method": "PUT",
+      "python_method": "pack_event_story_clear",
+      "module": "events",
+      "request": "PackEventStoryClearRequest",
+      "response": "PackEventStoryClearResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_uid",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "group_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "id",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "clear_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.PackEventStoryDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060195BC"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+          "method": "ὪὩὡὢὩὨὩὣὭὫὮ",
+          "token": "0x060195BC",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.PackEventStoryClearRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.PackEventStoryClearRequest::set_EventUid(System.Int32)",
+            "System.Void Proto.Net.PackEventStoryClearRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.PackEventStoryClearRequest::set_Id(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060195BC",
+              "type": "EventStoryUI",
+              "method": "SetReplayTimeline",
+              "token": "0x0600E5E4",
+              "il_offset": 256
+            },
+            {
+              "builder_token": "0x060195BC",
+              "type": "EventStoryUI",
+              "method": "SetReplayTimeline",
+              "token": "0x0600E5E4",
+              "il_offset": 379
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "EventReward",
+      "path": "/EventReward",
+      "method": "PUT",
+      "python_method": "event_reward",
+      "module": "events",
+      "request": "EventRewardRequest",
+      "response": "EventRewardResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "reward_group_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "reward_id",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06019625"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὩὮὭὭὭὨὨὩὥὩὬ",
+          "method": "ὯὬὯὭὭὯὭὪὬὨὮ",
+          "token": "0x06019625",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.EventRewardRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.EventRewardRequest::set_EventScheduleId(System.Int32)",
+            "System.Void Proto.Net.EventRewardRequest::set_RewardGroupId(System.Int32)",
+            "System.Void Proto.Net.EventRewardRequest::set_RewardId(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06019625",
+              "type": "EventPopupUI",
+              "method": "ὨὤὮὧὭὭὤὡὭὢὧ",
+              "token": "0x0600E91C",
+              "il_offset": 153
+            },
+            {
+              "builder_token": "0x06019625",
+              "type": "EventPopupUI",
+              "method": "ὬὡὤὦὦὫὤὧὩὫὤ",
+              "token": "0x0600E91D",
+              "il_offset": 153
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "CashShopBuy",
+      "path": "/CashShopBuy",
+      "method": "PUT",
+      "python_method": "cash_shop_buy",
+      "module": "events",
+      "request": "CashShopBuyRequest",
+      "response": "CashShopBuyResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "env_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.EnvInfo"
+        },
+        {
+          "name": "group_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "buy_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ProductBuyInfo"
+        },
+        {
+          "name": "use_item_info",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 6,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "billing_info",
+          "number": 7,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.BillingInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "first_auto_revive_set_char_inven_index",
+          "number": 2,
+          "wire_type": "TYPE_INT64",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06006C2F",
+        "0x06006C31",
+        "0x06006C32",
+        "0x06008188"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὭὥὦὢὫὦὭὢὧὪὠ",
+          "token": "0x06006C2F",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CashShopBuyRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_EnvInfo(Proto.Net.EnvInfo)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_BillingInfo(Proto.Net.BillingInfo)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06006C2F",
+              "type": "CashShopChargeScrollItem/ὮὬὬὢὤὨὡὥὣὩὢ",
+              "method": "ὨὢὩὢὤὧὭὬὯὨὦ",
+              "token": "0x0600A2FB",
+              "il_offset": 174
+            },
+            {
+              "builder_token": "0x06006C2F",
+              "type": "PackagePurchaseButton/ὦὧὠὮὬὯὯὡὠὫὡ",
+              "method": "ὨὢὩὢὤὧὭὬὯὨὦ",
+              "token": "0x0600A567",
+              "il_offset": 179
+            },
+            {
+              "builder_token": "0x06006C2F",
+              "type": "GachaMainUI/ὯὣὬὢὯὤὮὫὣὧὦ",
+              "method": "ὨὢὩὢὤὧὭὬὯὨὦ",
+              "token": "0x0600FCA3",
+              "il_offset": 174
+            },
+            {
+              "builder_token": "0x06006C2F",
+              "type": "PassRootUI/ὧὤὪὥὨὬὮὥὢὤὬ",
+              "method": "ὨὢὩὢὤὧὭὬὯὨὦ",
+              "token": "0x060124F3",
+              "il_offset": 174
+            },
+            {
+              "builder_token": "0x06006C2F",
+              "type": "gamfs.Platform.PlatformManager",
+              "method": "ὤὥὩὡὤὬὦὪὧὠὫ",
+              "token": "0x0601A676",
+              "il_offset": 417
+            }
+          ]
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὩὡὩὨὨὪὮὦὧὣὦ",
+          "token": "0x06006C31",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CashShopBuyRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_EventScheduleId(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_BillingInfo(Proto.Net.BillingInfo)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_EnvInfo(Proto.Net.EnvInfo)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06006C31",
+              "type": "CashShopChargeScrollItem",
+              "method": "ὮὤὭὦὣὩὧὥὯὭὣ",
+              "token": "0x0600A2C6",
+              "il_offset": 313
+            },
+            {
+              "builder_token": "0x06006C31",
+              "type": "PackagePurchaseButton",
+              "method": "ὭὥὯὤὣὬὮὨὡὧὨ",
+              "token": "0x0600A545",
+              "il_offset": 96
+            },
+            {
+              "builder_token": "0x06006C31",
+              "type": "EventCoinExchangeShopChargeScrollItem",
+              "method": "ὮὤὭὦὣὩὧὥὯὭὣ",
+              "token": "0x0600D2FB",
+              "il_offset": 257
+            }
+          ]
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὩὬὠὧὥὪὥὨὡὢὪ",
+          "token": "0x06006C32",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CashShopBuyRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_GroupId(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_EventScheduleId(System.Int32)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_BillingInfo(Proto.Net.BillingInfo)",
+            "System.Void Proto.Net.CashShopBuyRequest::set_EnvInfo(Proto.Net.EnvInfo)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06006C32",
+              "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+              "method": "ὣὨὠὠὠὦὪὠὥὨὩ",
+              "token": "0x06006C33",
+              "il_offset": 92
+            },
+            {
+              "builder_token": "0x06006C32",
+              "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+              "method": "ὮὠὥὮὯὥὡὥὣὥὧ",
+              "token": "0x06006C34",
+              "il_offset": 196
+            },
+            {
+              "builder_token": "0x06006C32",
+              "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+              "method": "ὮὠὥὮὯὥὡὥὣὥὧ",
+              "token": "0x06006C34",
+              "il_offset": 237
+            }
+          ]
+        },
+        {
+          "type": "PacketTest",
+          "method": "SendCashShopBuyRequest",
+          "token": "0x06008188",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CashShopBuyRequest::set_Seq(System.Int32)"
+          ],
+          "callers": []
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "CashShopPurchaseCountInfo",
+      "path": "/CashShopPurchaseCountInfo",
+      "method": "PUT",
+      "python_method": "cash_shop_purchase_count_info",
+      "module": "events",
+      "request": "CashShopPurchaseCountInfoRequest",
+      "response": "CashShopPurchaseCountInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "purchase_count_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.PurchaseCountDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06006C3E"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὬὥὤὠὯὨὫὥὬὦὮ",
+          "token": "0x06006C3E",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CashShopPurchaseCountInfoRequest::set_Seq(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06006C3E",
+              "type": "BundleGroupPackageUI",
+              "method": "RefreshPackageUI",
+              "token": "0x0600A424",
+              "il_offset": 75
+            },
+            {
+              "builder_token": "0x06006C3E",
+              "type": "PackagePurchaseButton",
+              "method": "ὯὢὭὢὫὢὨὨὢὭὯ",
+              "token": "0x0600A546",
+              "il_offset": 44
+            },
+            {
+              "builder_token": "0x06006C3E",
+              "type": "PackageUI",
+              "method": "OnClickUI",
+              "token": "0x0600A585",
+              "il_offset": 95
+            },
+            {
+              "builder_token": "0x06006C3E",
+              "type": "PackageUI",
+              "method": "OpenUI",
+              "token": "0x0600A588",
+              "il_offset": 67
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MiniGameBingoPlay",
+      "path": "/MiniGameBingoPlay",
+      "method": "PUT",
+      "python_method": "mini_game_bingo_play",
+      "module": "minigames",
+      "request": "MiniGameBingoPlayRequest",
+      "response": "MiniGameBingoPlayResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "consume_item",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        },
+        {
+          "name": "play_count",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "before_mini_game_bingo_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniGameBingoDBInfo"
+        },
+        {
+          "name": "mini_game_bingo_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniGameBingoDBInfo"
+        },
+        {
+          "name": "open_bingo_index",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        },
+        {
+          "name": "open_line_info",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniGameBingoLineInfo"
+        },
+        {
+          "name": "space_reward",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "line_reward",
+          "number": 6,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "complete_reward",
+          "number": 7,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x0600793C"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὫὫὩὫὠὢὤὫὪὫὫ",
+          "method": "ὫὠὨὬὨὯὠὤὪὮὤ",
+          "token": "0x0600793C",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MiniGameBingoPlayRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MiniGameBingoPlayRequest::set_EventScheduleId(System.Int32)",
+            "System.Void Proto.Net.MiniGameBingoPlayRequest::set_PlayCount(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x0600793C",
+              "type": "MiniGameBingoUI",
+              "method": "OnClickUI",
+              "token": "0x06011918",
+              "il_offset": 210
+            },
+            {
+              "builder_token": "0x0600793C",
+              "type": "MiniGameBingoUI",
+              "method": "OnClickUI",
+              "token": "0x06011918",
+              "il_offset": 482
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MiniPuzzleInfo",
+      "path": "/MiniPuzzleInfo",
+      "method": "PUT",
+      "python_method": "mini_puzzle_info",
+      "module": "minigames",
+      "request": "MiniPuzzleInfoRequest",
+      "response": "MiniPuzzleInfoResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "mini_puzzle_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060079B3"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὫὩὯὯὪὪὩὧὬὭὭ",
+          "method": "ὢὢὭὣὡὡὨὥὥὪὤ",
+          "token": "0x060079B3",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MiniPuzzleInfoRequest::set_Seq(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060079B3",
+              "type": "ὤὦὪὦὠὯὤὬὢὩὩ",
+              "method": "ὦὡὦὡὡὨὨὣὯὯὡ",
+              "token": "0x0600684B",
+              "il_offset": 386
+            },
+            {
+              "builder_token": "0x060079B3",
+              "type": "EventCoinExchangeUI",
+              "method": "OpenEventUI",
+              "token": "0x0600D37D",
+              "il_offset": 284
+            },
+            {
+              "builder_token": "0x060079B3",
+              "type": "EventUI",
+              "method": "OpenEventUI",
+              "token": "0x0600E98E",
+              "il_offset": 277
+            },
+            {
+              "builder_token": "0x060079B3",
+              "type": "LuckyDrawUI",
+              "method": "OpenEventUI",
+              "token": "0x0600E9F7",
+              "il_offset": 277
+            },
+            {
+              "builder_token": "0x060079B3",
+              "type": "ὩὮὭὭὭὨὨὩὥὩὬ",
+              "method": "ὮὧὪὬὥὤὪὧὭὡὬ",
+              "token": "0x060195F8",
+              "il_offset": 212
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MiniPuzzleOpen",
+      "path": "/MiniPuzzleOpen",
+      "method": "PUT",
+      "python_method": "mini_puzzle_open",
+      "module": "minigames",
+      "request": "MiniPuzzleOpenRequest",
+      "response": "MiniPuzzleOpenResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "puzzle_reward_id",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "consume_item",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "before_puzzle_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        },
+        {
+          "name": "mini_puzzle_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        },
+        {
+          "name": "mini_puzzle_word_reward",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleWordReward"
+        },
+        {
+          "name": "open_reward",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "word_complete_reward",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060079B5"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὫὩὯὯὪὪὩὧὬὭὭ",
+          "method": "ὣὨὬὢὫὪὪὫὯὥὯ",
+          "token": "0x060079B5",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MiniPuzzleOpenRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MiniPuzzleOpenRequest::set_EventScheduleId(System.Int32)",
+            "System.Void Proto.Net.MiniPuzzleOpenRequest::set_PuzzleRewardId(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060079B5",
+              "type": "MiniGamePuzzleUI",
+              "method": "OnClickPuzzleItem",
+              "token": "0x06011A89",
+              "il_offset": 71
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MiniPuzzleAllOpen",
+      "path": "/MiniPuzzleAllOpen",
+      "method": "PUT",
+      "python_method": "mini_puzzle_all_open",
+      "module": "minigames",
+      "request": "MiniPuzzleAllOpenRequest",
+      "response": "MiniPuzzleAllOpenResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "consume_item",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.ItemDBInfo"
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "before_puzzle_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        },
+        {
+          "name": "mini_puzzle_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        },
+        {
+          "name": "mini_puzzle_word_reward",
+          "number": 3,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": true,
+          "type_name": ".proto.net.MiniPuzzleWordReward"
+        },
+        {
+          "name": "open_reward",
+          "number": 4,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "word_complete_reward",
+          "number": 5,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060079B6"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὫὩὯὯὪὪὩὧὬὭὭ",
+          "method": "ὠὫὨὮὡὧὯὡὮὤὧ",
+          "token": "0x060079B6",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MiniPuzzleAllOpenRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MiniPuzzleAllOpenRequest::set_EventScheduleId(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060079B6",
+              "type": "MiniGamePuzzleUI",
+              "method": "OnClickUI",
+              "token": "0x06011A88",
+              "il_offset": 267
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MiniPuzzleRenew",
+      "path": "/MiniPuzzleRenew",
+      "method": "PUT",
+      "python_method": "mini_puzzle_renew",
+      "module": "minigames",
+      "request": "MiniPuzzleRenewRequest",
+      "response": "MiniPuzzleRenewResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "event_schedule_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "before_puzzle_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        },
+        {
+          "name": "mini_puzzle_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MiniPuzzleDBInfo"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x060079B4"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὫὩὯὯὪὪὩὧὬὭὭ",
+          "method": "ὥὠὭὠὭὯὮὦὠὮὣ",
+          "token": "0x060079B4",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MiniPuzzleRenewRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MiniPuzzleRenewRequest::set_EventScheduleId(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x060079B4",
+              "type": "MiniGamePuzzleUI",
+              "method": "ὦὯὨὬὣὦὥὤὥὣὫ",
+              "token": "0x06011A9E",
+              "il_offset": 39
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "CafeteriaRegularCostumeNoteAllReward",
+      "path": "/CafeteriaRegularCostumeNoteAllReward",
+      "method": "PUT",
+      "python_method": "cafeteria_regular_costume_note_all_reward",
+      "module": "cafeteria",
+      "request": "CafeteriaRegularCostumeNoteAllRewardRequest",
+      "response": "CafeteriaRegularCostumeNoteAllRewardResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_info",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        },
+        {
+          "name": "reward_received_costume_id",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": true,
+          "type_name": null
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06006BE4"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+          "method": "ὭὩὦὢὡὮὬὭὥὤὠ",
+          "token": "0x06006BE4",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.CafeteriaRegularCostumeNoteAllRewardRequest::set_Seq(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06006BE4",
+              "type": "CafeteriaCustomerNoteUI",
+              "method": "OnClickUI",
+              "token": "0x0600A1D8",
+              "il_offset": 41
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "MonsterHuntChangeTeam",
+      "path": "/MonsterHuntChangeTeam",
+      "method": "PUT",
+      "python_method": "monster_hunt_change_team",
+      "module": "raids",
+      "request": "MonsterHuntChangeTeamRequest",
+      "response": "MonsterHuntChangeTeamResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "monster_hunt_deck_info",
+          "number": 2,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.MonsterHuntDeckDBInfo"
+        },
+        {
+          "name": "is_change_manual",
+          "number": 3,
+          "wire_type": "TYPE_BOOL",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "battle_mode",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x0601977A"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὠὡὦὫὯὭὢὣὫὪὩ",
+          "token": "0x0601977A",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.MonsterHuntChangeTeamRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.MonsterHuntChangeTeamRequest::set_IsChangeManual(System.Boolean)",
+            "System.Void Proto.Net.MonsterHuntChangeTeamRequest::set_BattleMode(System.Int32)",
+            "System.Void Proto.Net.MonsterHuntChangeTeamRequest::set_MonsterHuntDeckInfo(Proto.Net.MonsterHuntDeckDBInfo)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x0601977A",
+              "type": "BattlePlayManager",
+              "method": "OnTeamChange",
+              "token": "0x0600075F",
+              "il_offset": 434
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current schedule, design data and account state",
+        "single send and operation-specific postcheck"
+      ],
+      "observed_preceding_paths": []
+    },
+    {
+      "name": "QuickBattle",
+      "path": "/QuickBattle",
+      "method": "PUT",
+      "python_method": "quick_battle",
+      "module": "events",
+      "request": "QuickBattleRequest",
+      "response": "QuickBattleResponse",
+      "wire": "session-aes",
+      "request_fields": [
+        {
+          "name": "seq",
+          "number": 1,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "battle_mode",
+          "number": 2,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "battle_index",
+          "number": 3,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "stage_magic_group_id",
+          "number": 4,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "stage_magic_id",
+          "number": 5,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        },
+        {
+          "name": "battle_count",
+          "number": 6,
+          "wire_type": "TYPE_INT32",
+          "repeated": false,
+          "type_name": null
+        }
+      ],
+      "response_fields": [
+        {
+          "name": "reward_bundle",
+          "number": 1,
+          "wire_type": "TYPE_MESSAGE",
+          "repeated": false,
+          "type_name": ".proto.net.RewardDBInfoBundle"
+        }
+      ],
+      "captured_sessions": [],
+      "observed_in_batch": false,
+      "builder_tokens": [
+        "0x06019140"
+      ],
+      "source_evidence": [
+        {
+          "type": "ὪὨὨὮὨὯὪὧὡὮὬ",
+          "method": "ὤὪὤὩὭὤὥὥὩὡὬ",
+          "token": "0x06019140",
+          "sends_directly": true,
+          "setters": [
+            "System.Void Proto.Net.QuickBattleRequest::set_Seq(System.Int32)",
+            "System.Void Proto.Net.QuickBattleRequest::set_BattleMode(System.Int32)",
+            "System.Void Proto.Net.QuickBattleRequest::set_BattleIndex(System.Int32)",
+            "System.Void Proto.Net.QuickBattleRequest::set_StageMagicGroupId(System.Int32)",
+            "System.Void Proto.Net.QuickBattleRequest::set_StageMagicId(System.Int32)",
+            "System.Void Proto.Net.QuickBattleRequest::set_BattleCount(System.Int32)"
+          ],
+          "callers": [
+            {
+              "builder_token": "0x06019140",
+              "type": "BattleSkipPopupUI",
+              "method": "ὢὩὬὤὯὥὣὯὩὭὣ",
+              "token": "0x06008FF2",
+              "il_offset": 99
+            },
+            {
+              "builder_token": "0x06019140",
+              "type": "ὪὨὨὮὨὯὪὧὡὮὬ/ὤὮὥὬὠὫὦὬὤὭὠ",
+              "method": "ὩὥὣὡὥὯὫὨὥὣὢ",
+              "token": "0x060191EC",
+              "il_offset": 260
+            }
+          ]
+        }
+      ],
+      "evidence_kind": "installed client source",
+      "preconditions": [
+        "current active event hub and schedule",
+        "QuickBattlePossible=1 and all challenge rewards completed",
+        "only current free event AP; no stacked AP or purchases",
+        "mode 17 and the current battle deck, group and stage",
+        "1–100 runs per request; receipt, AP, progress and reward inventory postchecks"
+      ],
+      "observed_preceding_paths": [],
+      "callback_tokens": [
+        "0x060191EC"
+      ],
+      "rule_tokens": [
+        "0x0600D2A5",
+        "0x060195D6"
+      ]
+    }
+  ]
+}

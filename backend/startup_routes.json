@@ -1,0 +1,1785 @@
+{
+  "client_version": "2.38.11",
+  "assembly_sha256": "35D67A3F7C420D8975A49A84AB08B35FF055E91CCAEC20C797D9E5EB7C4AFE50",
+  "order_evidence": "IntroUI.SetData 0x0601082F relative subset order; AchievementInfo follows EquipInfo callbacks",
+  "routes": [
+    {
+      "name": "PackInfo",
+      "path": "/PackInfo",
+      "request": "PackInfoRequest",
+      "response": "PackInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὣὯὦὢὠὯὮὡὨὫὨ",
+        "token": "0x0601928C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὪὤὢὫὦὠὣὩὯὦ",
+          "token": "0x0601928D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0601928C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 107
+        }
+      ],
+      "intro_il_offset": 107,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "QuestMaxClearInfo",
+      "path": "/QuestMaxClearInfo",
+      "request": "QuestMaxClearInfoRequest",
+      "response": "QuestMaxClearInfoResponse",
+      "builder": {
+        "type": "ὣὮὨὡὥὥὡὮὯὥὮ",
+        "method": "ὠὧὣὠὬὤὢὩὧὠὦ",
+        "token": "0x06007C7B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὮὨὡὥὥὡὮὯὥὮ/<>c",
+          "method": "ὤὪὩὦὢὪὢὥὤὪὫ",
+          "token": "0x06007CBA"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007C7B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 112
+        }
+      ],
+      "intro_il_offset": 112,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "PassInfo",
+      "path": "/PassInfo",
+      "request": "PassInfoRequest",
+      "response": "PassInfoResponse",
+      "builder": {
+        "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+        "method": "ὮὥὦὥὡὨὬὦὭὩὠ",
+        "token": "0x060079F1"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὢὪὣὧὠὩὫὧὠὡ",
+          "method": "ὩὥὤὧὬὡὦὡὩὤὣ",
+          "token": "0x060079F2"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060079F1",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 117
+        }
+      ],
+      "intro_il_offset": 117,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "PvpBattleUserInfo",
+      "path": "/PvpBattleUserInfo",
+      "request": "PvpBattleUserInfoRequest",
+      "response": "PvpBattleUserInfoResponse",
+      "builder": {
+        "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+        "method": "ὪὨὩὪὭὪὢὩὫὤὮ",
+        "token": "0x06007BC3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+          "method": "ὠὥὨὪὯὠὨὪὪὤὡ",
+          "token": "0x06007BC4"
+        },
+        {
+          "type": "ὫὣὤὨὣὤὣὤὯὢὯ",
+          "method": "ὠὥὨὪὯὠὨὪὪὤὡ",
+          "token": "0x06007BC5"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007BC3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 124
+        }
+      ],
+      "intro_il_offset": 124,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "ColosseumUserInfo",
+      "path": "/ColosseumUserInfo",
+      "request": "ColosseumUserInfoRequest",
+      "response": "ColosseumUserInfoResponse",
+      "builder": {
+        "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+        "method": "ὠὭὡὤὫὮὧὪὭὪὣ",
+        "token": "0x06006D49"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+          "method": "ὢὦὯὢὠὦὤὦὨὪὭ",
+          "token": "0x06006D4A"
+        },
+        {
+          "type": "ὬὭὩὩὣὫὬὯὥὥὤ",
+          "method": "ὢὦὯὢὠὦὤὦὨὪὭ",
+          "token": "0x06006D4B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006D49",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 131
+        }
+      ],
+      "intro_il_offset": 131,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CashShopInfo",
+      "path": "/CashShopInfo",
+      "request": "CashShopInfoRequest",
+      "response": "CashShopInfoResponse",
+      "builder": {
+        "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+        "method": "ὨὩὩὨὩὨὧὠὦὥὢ",
+        "token": "0x06006C2C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὠὡὠὫὮὠὫὫὦὩὥ",
+          "token": "0x06006C2D"
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+          "method": "ὠὡὠὫὮὠὫὫὦὩὥ",
+          "token": "0x06006C2E"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006C2C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 153
+        }
+      ],
+      "intro_il_offset": 153,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "TutorialInfo",
+      "path": "/TutorialInfo",
+      "request": "TutorialInfoRequest",
+      "response": "TutorialInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὭὧὣὦὮὬὬὩὢὥὩ",
+        "token": "0x060193A1"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὠὩὦὦὣὧὨὢὭὫὯ",
+          "token": "0x060193A2"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193A1",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 158
+        }
+      ],
+      "intro_il_offset": 158,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CommunityRewardInfo",
+      "path": "/CommunityRewardInfo",
+      "request": "CommunityRewardInfoRequest",
+      "response": "CommunityRewardInfoResponse",
+      "builder": {
+        "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+        "method": "ὬὦὯὦὩὯὨὫὣὤὫ",
+        "token": "0x060197ED"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EE"
+        },
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EF"
+        },
+        {
+          "type": "ὨὮὨὪὮὡὨὥὧὨὦ",
+          "method": "ὪὨὫὤὦὠὢὩὡὪὥ",
+          "token": "0x060197EE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060197ED",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 182
+        }
+      ],
+      "intro_il_offset": 182,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "EventExchangeInfo",
+      "path": "/EventExchangeInfo",
+      "request": "EventExchangeInfoRequest",
+      "response": "EventExchangeInfoResponse",
+      "builder": {
+        "type": "ὩὮὭὭὭὨὨὩὥὩὬ",
+        "method": "ὠὢὫὤὩὩὧὢὬὬὩ",
+        "token": "0x06019626"
+      },
+      "response_callbacks": [
+        {
+          "name": "EventExchangeInfo",
+          "via": "0x06019691",
+          "method": "ὥὣὮὪὤὨὥὧὯὨὯ",
+          "token": "0x06019627"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019626",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 188
+        }
+      ],
+      "intro_il_offset": 188,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; content availability may yield empty branch"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MonsterHuntScheduleInfo",
+      "path": "/MonsterHuntScheduleInfo",
+      "request": "MonsterHuntScheduleInfoRequest",
+      "response": "MonsterHuntScheduleInfoResponse",
+      "builder": {
+        "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+        "method": "ὪὠὢὪὧὨὧὬὪὯὤ",
+        "token": "0x06019769"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὤὮὠὬὠὤὤὯὯὡὫ",
+          "token": "0x0601976A"
+        },
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὤὮὠὬὠὤὤὯὯὡὫ",
+          "token": "0x0601976B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019769",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 195
+        }
+      ],
+      "intro_il_offset": 195,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CharScoutInfo",
+      "path": "/CharScoutInfo",
+      "request": "CharScoutInfoRequest",
+      "response": "CharScoutInfoResponse",
+      "builder": {
+        "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+        "method": "ὡὧὡὦὠὪὪὣὯὪὠ",
+        "token": "0x06007EE6"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+          "method": "ὧὣὨὭὦὤὤὥὦὩὬ",
+          "token": "0x06007EE7"
+        },
+        {
+          "type": "ὮὮὨὫὪὥὡὩὪὥὨ",
+          "method": "ὧὣὨὭὦὤὤὥὦὩὬ",
+          "token": "0x06007EE8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007EE6",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 202
+        }
+      ],
+      "intro_il_offset": 202,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CharPartnerInfo",
+      "path": "/CharPartnerInfo",
+      "request": "CharPartnerInfoRequest",
+      "response": "CharPartnerInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὦὠὣὧὬὦὥὧὣὧὬ",
+        "token": "0x060192E8"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὪὢὤὫὢὦὥὫὬὥ",
+          "token": "0x060192E9"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060192E8",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 208
+        }
+      ],
+      "intro_il_offset": 208,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MonsterHuntUserInfo",
+      "path": "/MonsterHuntUserInfo",
+      "request": "MonsterHuntUserInfoRequest",
+      "response": "MonsterHuntUserInfoResponse",
+      "builder": {
+        "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+        "method": "ὮὠὯὧὢὫὠὦὡὧὣ",
+        "token": "0x0601976C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὠὦὪὡὡὪὣὣὭὤὧ",
+          "token": "0x0601976D"
+        },
+        {
+          "type": "ὡὪὫὪὡὪὬὪὫὦὯ",
+          "method": "ὠὦὪὡὡὪὣὣὭὤὧ",
+          "token": "0x0601976E"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0601976C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 223
+        }
+      ],
+      "intro_il_offset": 223,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "PersonalInfo",
+      "path": "/PersonalInfo",
+      "request": "PersonalInfoRequest",
+      "response": "PersonalInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὨὤὦὪὠὢὠὭὨὬὧ",
+        "token": "0x060193BB"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὯὣὩὧὦὧὨὨὡὧὤ",
+          "token": "0x060193BC"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193BB",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 228
+        }
+      ],
+      "intro_il_offset": 228,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MyLikeInfo",
+      "path": "/MyLikeInfo",
+      "request": "MyLikeInfoRequest",
+      "response": "MyLikeInfoResponse",
+      "builder": {
+        "type": "ὪὫὭὮὮὤὨὡὣὨὨ",
+        "method": "ὩὨὨὭὤὩὯὠὯὫὦ",
+        "token": "0x0600808B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὪὫὭὮὮὤὨὡὣὨὨ",
+          "method": "ὪὩὨὠὨὨὩὤὣὣὯ",
+          "token": "0x0600808C"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600808B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 233
+        }
+      ],
+      "intro_il_offset": 233,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "EventHubInfo",
+      "path": "/EventHubInfo",
+      "request": "EventHubInfoRequest",
+      "response": "EventHubInfoResponse",
+      "builder": {
+        "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+        "method": "ὮὫὤὬὠὠὥὫὠὤὤ",
+        "token": "0x060195B6"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+          "method": "ὡὮὯὬὣὢὬὩὣὧὭ",
+          "token": "0x060195B7"
+        },
+        {
+          "type": "ὩὮὣὥὢὭὮὦὦὩὢ",
+          "method": "ὡὮὯὬὣὢὬὩὣὧὭ",
+          "token": "0x060195B8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060195B6",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 248
+        }
+      ],
+      "intro_il_offset": 248,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MiniGameHubInfo",
+      "path": "/MiniGameHubInfo",
+      "request": "MiniGameHubInfoRequest",
+      "response": "MiniGameHubInfoResponse",
+      "builder": {
+        "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+        "method": "ὤὭὪὤὣὫὧὩὭὢὩ",
+        "token": "0x06007967"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+          "method": "ὧὠὮὩὡὠὥὧὤὪὢ",
+          "token": "0x06007968"
+        },
+        {
+          "type": "ὤὤὮὯὡὨὦὤὯὠὢ",
+          "method": "ὧὠὮὩὡὠὥὧὤὪὢ",
+          "token": "0x06007969"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007967",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 255
+        }
+      ],
+      "intro_il_offset": 255,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "EquipPresetInfo",
+      "path": "/EquipPresetInfo",
+      "request": "EquipPresetInfoRequest",
+      "response": "EquipPresetInfoResponse",
+      "builder": {
+        "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+        "method": "ὫὬὣὧὦὠὠὤὡὠὨ",
+        "token": "0x060070A3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὨὧὫὪὩὯὪὦὯὦὪ",
+          "method": "ὣὣὮὠὨὩὯὪὠὪὣ",
+          "token": "0x060070A4"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060070A3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 260
+        }
+      ],
+      "intro_il_offset": 260,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MyRoomItemInfo",
+      "path": "/MyRoomItemInfo",
+      "request": "MyRoomItemInfoRequest",
+      "response": "MyRoomItemInfoResponse",
+      "builder": {
+        "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+        "method": "ὫὠὢὥὪὤὦὤὩὩὫ",
+        "token": "0x06007A99"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὯὤὫὩὠὫὯὡὢὩὮ",
+          "token": "0x06007A9B"
+        },
+        {
+          "type": "ὭὤὯὩὧὦὡὤὫὥὣ",
+          "method": "ὯὤὫὩὠὫὯὡὢὩὮ",
+          "token": "0x06007A9A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007A99",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 267
+        }
+      ],
+      "intro_il_offset": 267,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "SeasonRewardInfo",
+      "path": "/SeasonRewardInfo",
+      "request": "SeasonRewardInfoRequest",
+      "response": "SeasonRewardInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὥὣὦὥὥὨὦὣὡὤὮ",
+        "token": "0x060193AA"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὭὢὬὩὬὣὦὣὭὧὢ",
+          "token": "0x060193AB"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193AA",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 272
+        }
+      ],
+      "intro_il_offset": 272,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "GuildInitInfo",
+      "path": "/GuildInitInfo",
+      "request": "GuildInitInfoRequest",
+      "response": "GuildInitInfoResponse",
+      "builder": {
+        "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+        "method": "ὣὢὮὠὯὠὠὡὡὪὤ",
+        "token": "0x06007581"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+          "method": "ὬὨὡὬὩὤὭὪὢὠὪ",
+          "token": "0x06007582"
+        },
+        {
+          "type": "ὥὭὣὬὨὬὧὬὡὩὥ",
+          "method": "ὬὨὡὬὩὤὭὪὢὠὪ",
+          "token": "0x06007583"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007581",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 279
+        }
+      ],
+      "intro_il_offset": 279,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CharAwakeInfo",
+      "path": "/CharAwakeInfo",
+      "request": "CharAwakeInfoRequest",
+      "response": "CharAwakeInfoResponse",
+      "builder": {
+        "type": "ὭὪὪὥὬὧὨὫὣὧὢ",
+        "method": "ὭὫὭὦὮὢὯὯὦὧὥ",
+        "token": "0x06006CBC"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὪὪὥὬὧὨὫὣὧὢ",
+          "method": "ὯὢὧὬὣὣὬὨὮὭὢ",
+          "token": "0x06006CBE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006CBC",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 286
+        }
+      ],
+      "intro_il_offset": 286,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "RootSortIdInfo",
+      "path": "/RootSortIdInfo",
+      "request": "RootSortIdInfoRequest",
+      "response": "RootSortIdInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὯὯὫὮὯὮὦὪὧὣὯ",
+        "token": "0x060193AE"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὦὩὨὥὥὠὮὯὤὫ",
+          "token": "0x060193B0"
+        },
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+          "method": "ὦὦὩὨὥὥὠὮὯὤὫ",
+          "token": "0x060193AF"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193AE",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 291
+        }
+      ],
+      "intro_il_offset": 291,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "DatingInfo",
+      "path": "/DatingInfo",
+      "request": "DatingInfoRequest",
+      "response": "DatingInfoResponse",
+      "builder": {
+        "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+        "method": "ὣὭὤὪὤὬὤὧὮὦὮ",
+        "token": "0x0600704F"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὠὫὪὨὣὨὦὯὭὯὠ",
+          "token": "0x06007050"
+        },
+        {
+          "type": "ὤὠὬὨὠὭὬὢὨὠὦ",
+          "method": "ὠὫὪὨὣὨὦὯὭὯὠ",
+          "token": "0x06007051"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600704F",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 298
+        }
+      ],
+      "intro_il_offset": 298,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "EvilCastleTowerInfo",
+      "path": "/EvilCastleTowerInfo",
+      "request": "EvilCastleTowerInfoRequest",
+      "response": "EvilCastleTowerInfoResponse",
+      "builder": {
+        "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+        "method": "ὬὡὧὯὣὠὧὣὠὣὬ",
+        "token": "0x06007171"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+          "method": "ὠὥὪὩὭὭὢὯὪὤὨ",
+          "token": "0x06007172"
+        },
+        {
+          "type": "ὩὥὭὪὧὥὢὡὥὧὧ",
+          "method": "ὠὥὪὩὭὭὢὯὪὤὨ",
+          "token": "0x06007173"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007171",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 312
+        }
+      ],
+      "intro_il_offset": 312,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CafeteriaInfo",
+      "path": "/CafeteriaInfo",
+      "request": "CafeteriaInfoRequest",
+      "response": "CafeteriaInfoResponse",
+      "builder": {
+        "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+        "method": "ὬὠὠὡὡὤὫὠὠὨὦ",
+        "token": "0x06006BD7"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+          "method": "ὯὨὥὠὥὭὧὡὠὩὥ",
+          "token": "0x06006BD8"
+        },
+        {
+          "type": "ὡὧὩὪὡὩὯὤὦὣὦ",
+          "method": "ὯὨὥὠὥὭὧὡὠὩὥ",
+          "token": "0x06006BD9"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006BD7",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 319
+        }
+      ],
+      "intro_il_offset": 319,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MiniGameDefenseInfo",
+      "path": "/MiniGameDefenseInfo",
+      "request": "MiniGameDefenseInfoRequest",
+      "response": "MiniGameDefenseInfoResponse",
+      "builder": {
+        "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+        "method": "ὥὤὠὨὪὩὦὤὦὬὭ",
+        "token": "0x06007957"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+          "method": "ὠὡὧὧὨὢὥὩὬὫὭ",
+          "token": "0x06007958"
+        },
+        {
+          "type": "ὤὬὭὭὬὭὡὫὯὧὫ",
+          "method": "ὠὡὧὧὨὢὥὩὬὫὭ",
+          "token": "0x06007959"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007957",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 326
+        }
+      ],
+      "intro_il_offset": 326,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "DeckCostumeSettingInfo",
+      "path": "/DeckCostumeSettingInfo",
+      "request": "DeckCostumeSettingInfoRequest",
+      "response": "DeckCostumeSettingInfoResponse",
+      "builder": {
+        "type": "ὪὨὨὮὨὯὪὧὡὮὬ",
+        "method": "ὠὫὪὦὯὡὯὭὥὢὧ",
+        "token": "0x06019142"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὪὨὨὮὨὯὪὧὡὮὬ",
+          "method": "ὨὬὦὠὯὮὨὩὣὣὦ",
+          "token": "0x06019144"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019142",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 332
+        }
+      ],
+      "intro_il_offset": 332,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "PrestigeSkinInfo",
+      "path": "/PrestigeSkinInfo",
+      "request": "PrestigeSkinInfoRequest",
+      "response": "PrestigeSkinInfoResponse",
+      "builder": {
+        "type": "ὯὠὡὯὦὤὠὭὫὥὦ",
+        "method": "ὩὯὯὭὮὧὡὤὤὯὣ",
+        "token": "0x06007B7A"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὯὠὡὯὦὤὠὭὫὥὦ",
+          "method": "ὬὦὭὥὩὩὧὨὩὡὫ",
+          "token": "0x06007B7B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007B7A",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 337
+        }
+      ],
+      "intro_il_offset": 337,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "IdCardPresetInfo",
+      "path": "/IdCardPresetInfo",
+      "request": "IdCardPresetInfoRequest",
+      "response": "IdCardPresetInfoResponse",
+      "builder": {
+        "type": "ὩὩὣὠὫὣὪὨὭὠὫ",
+        "method": "ὥὬὬὪὡὥὩὥὢὥὫ",
+        "token": "0x060077A3"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὩὩὣὠὫὣὪὨὭὠὫ/ὨὬὠὦὡὭὧὢὣὨὤ",
+          "method": "ὮὤὤὦὣὢὤὫὥὬὣ",
+          "token": "0x060077AD"
+        },
+        {
+          "type": "ὩὩὣὠὫὣὪὨὭὠὫ/ὨὬὠὦὡὭὧὢὣὨὤ",
+          "method": "ὠὣὫὡὮὤὢὢὫὧὥ",
+          "token": "0x060077AE"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060077A3",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 351
+        }
+      ],
+      "intro_il_offset": 351,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "AvatarInfo",
+      "path": "/AvatarInfo",
+      "request": "AvatarInfoRequest",
+      "response": "AvatarInfoResponse",
+      "builder": {
+        "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+        "method": "ὪὯὥὨὫὢὦὥὧὫὡ",
+        "token": "0x06006B80"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὢὢὦὣὮὡὨὪὤὡὥ",
+          "token": "0x06006B82"
+        },
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὢὢὦὣὮὡὨὪὤὡὥ",
+          "token": "0x06006B81"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B80",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 357
+        }
+      ],
+      "intro_il_offset": 357,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "AvatarShopWishListInfo",
+      "path": "/AvatarShopWishListInfo",
+      "request": "AvatarShopWishListInfoRequest",
+      "response": "AvatarShopWishListInfoResponse",
+      "builder": {
+        "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+        "method": "ὪὤὣὤὭὩὢὫὩὭὥ",
+        "token": "0x06006B83"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὯὧὡὠὤὮὡὪὨὩὬ",
+          "token": "0x06006B85"
+        },
+        {
+          "type": "ὣὥὭὮὪὡὨὢὩὯὩ",
+          "method": "ὯὧὡὠὤὮὡὪὨὩὬ",
+          "token": "0x06006B84"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B83",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 363
+        }
+      ],
+      "intro_il_offset": 363,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FishingInfo",
+      "path": "/FishingInfo",
+      "request": "FishingInfoRequest",
+      "response": "FishingInfoResponse",
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὤὤὢὯὠὬὬὨὯὪὨ",
+        "token": "0x0600733A"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὮὡὦὤὡὡὭὮὡὪὫ",
+          "token": "0x0600733C"
+        },
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὮὡὦὤὡὡὭὮὡὪὫ",
+          "token": "0x0600733B"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600733A",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 370
+        }
+      ],
+      "intro_il_offset": 370,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FishingCollectionInfo",
+      "path": "/FishingCollectionInfo",
+      "request": "FishingCollectionInfoRequest",
+      "response": "FishingCollectionInfoResponse",
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὮὨὬὢὨὢὭὣὠὯὮ",
+        "token": "0x06007340"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὩὧὣὬὬὯὧὣὫὩὠ",
+          "token": "0x06007342"
+        },
+        {
+          "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+          "method": "ὩὧὣὬὬὯὧὣὫὩὠ",
+          "token": "0x06007341"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007340",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 376
+        }
+      ],
+      "intro_il_offset": 376,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FishingTrapInfo",
+      "path": "/FishingTrapInfo",
+      "request": "FishingTrapInfoRequest",
+      "response": "FishingTrapInfoResponse",
+      "builder": {
+        "type": "ὤὢὥὢὬὪὣὡὧὪὤ",
+        "method": "ὫὧὤὦὪὦὯὧὥὧὫ",
+        "token": "0x06007348"
+      },
+      "response_callbacks": [
+        {
+          "name": "FishingTrapInfo",
+          "via": "0x0600739C",
+          "method": "ὡὫὭὧὪὣὦὫὪὢὭ",
+          "token": "0x06007349"
+        },
+        {
+          "name": "FishingTrapInfo",
+          "via": "0x0600739D",
+          "method": "ὡὫὭὧὪὣὦὫὪὢὭ",
+          "token": "0x0600734A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007348",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 383
+        }
+      ],
+      "intro_il_offset": 383,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; content availability may yield empty branch"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "RoomChatReportAndBlockInfo",
+      "path": "/RoomChatReportAndBlockInfo",
+      "request": "RoomChatReportAndBlockInfoRequest",
+      "response": "RoomChatReportAndBlockInfoResponse",
+      "builder": {
+        "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+        "method": "ὬὩὩὠὩὨὤὦὬὢὫ",
+        "token": "0x06006CEC"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+          "method": "ὨὥὣὬὫὡὧὥὡὧὨ",
+          "token": "0x06006CEE"
+        },
+        {
+          "type": "ὯὧὯὩὩὭὭὬὪὬὦ",
+          "method": "ὨὥὣὬὫὡὧὥὡὧὨ",
+          "token": "0x06006CED"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006CEC",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 389
+        }
+      ],
+      "intro_il_offset": 389,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MiniEventHubInfo",
+      "path": "/MiniEventHubInfo",
+      "request": "MiniEventHubInfoRequest",
+      "response": "MiniEventHubInfoResponse",
+      "builder": {
+        "type": "ὡὦὮὭὦὮὫὡὮὬὨ",
+        "method": "ὡὦὦὮὩὨὯὣὠὫὫ",
+        "token": "0x06007910"
+      },
+      "response_callbacks": [
+        {
+          "name": "MiniEventHubInfo",
+          "via": "0x06007924",
+          "method": "ὩὠὨὤὥὯὣὮὪὪὬ",
+          "token": "0x06007911"
+        },
+        {
+          "name": "MiniEventHubInfo",
+          "via": "0x06007925",
+          "method": "ὩὠὨὤὥὯὣὮὪὪὬ",
+          "token": "0x06007912"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007910",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 396
+        }
+      ],
+      "intro_il_offset": 396,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; content availability may yield empty branch"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "DailyStoryInfo",
+      "path": "/DailyStoryInfo",
+      "request": "DailyStoryInfoRequest",
+      "response": "DailyStoryInfoResponse",
+      "builder": {
+        "type": "ὧὬὯὧὮὠὥὠὥὤὮ",
+        "method": "ὤὩὪὮὤὯὨὩὯὥὭ",
+        "token": "0x06019598"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὧὬὯὧὮὠὥὠὥὤὮ",
+          "method": "ὦὭὦὥὧὫὥὫὥὯὦ",
+          "token": "0x0601959A"
+        },
+        {
+          "type": "ὧὬὯὧὮὠὥὠὥὤὮ/ὣὨὩὢὤὡὥὡὦὤὬ",
+          "method": "ὥὡὭὯὥὣὤὮὬὡὢ",
+          "token": "0x060195A5"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06019598",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 403
+        }
+      ],
+      "intro_il_offset": 403,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FireWorksInfo",
+      "path": "/FireWorksInfo",
+      "request": "FireWorksInfoRequest",
+      "response": "FireWorksInfoResponse",
+      "builder": {
+        "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+        "method": "ὬὮὬὧὨὦὡὬὢὡὬ",
+        "token": "0x06007FE7"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+          "method": "ὭὮὯὦὯὨὣὡὧὮὤ",
+          "token": "0x06007FE9"
+        },
+        {
+          "type": "ὫὬὢὮὨὡὥὢὢὭὪ",
+          "method": "ὭὮὯὦὯὨὣὡὧὮὤ",
+          "token": "0x06007FE8"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007FE7",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 409
+        }
+      ],
+      "intro_il_offset": 409,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "SpineInteractionAchievementInfo",
+      "path": "/SpineInteractionAchievementInfo",
+      "request": "SpineInteractionAchievementInfoRequest",
+      "response": "SpineInteractionAchievementInfoResponse",
+      "builder": {
+        "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+        "method": "ὮὯὥὤὠὢὤὢὦὨὠ",
+        "token": "0x06007F89"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+          "method": "ὧὦὥὣὤὡὪὥὮὧὯ",
+          "token": "0x06007F8B"
+        },
+        {
+          "type": "ὤὯὧὩὨὥὬὥὦὭὯ",
+          "method": "ὧὦὥὣὤὡὪὥὮὧὯ",
+          "token": "0x06007F8A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007F89",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 415
+        }
+      ],
+      "intro_il_offset": 415,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "CashBonusInfo",
+      "path": "/CashBonusInfo",
+      "request": "CashBonusInfoRequest",
+      "response": "CashBonusInfoResponse",
+      "builder": {
+        "type": "ὢὬὥὦὡὨὠὣὮὧὯ",
+        "method": "ὢὪὨὬὤὢὪὨὦὯὯ",
+        "token": "0x06006C3F"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ/ὣὮὪὣὫὨὤὠὢὨὫ",
+          "method": "ὠὪὯὠὦὠὬὤὬὭὤ",
+          "token": "0x06006CA9"
+        },
+        {
+          "type": "ὢὬὥὦὡὨὠὣὮὧὯ/ὣὮὪὣὫὨὤὠὢὨὫ",
+          "method": "ὭὬὭὠὭὠὩὥὥὯὡ",
+          "token": "0x06006CAA"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006C3F",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 422
+        }
+      ],
+      "intro_il_offset": 422,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "LifeUserInfo",
+      "path": "/LifeUserInfo",
+      "request": "LifeUserInfoRequest",
+      "response": "LifeUserInfoResponse",
+      "builder": {
+        "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+        "method": "ὡὯὪὪὡὫὫὥὢὠὫ",
+        "token": "0x0600780B"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+          "method": "ὥὭὠὧὭὤὦὩὥὧὣ",
+          "token": "0x0600780D"
+        },
+        {
+          "type": "ὣὫὧὬὣὡὭὦὯὣὨ",
+          "method": "ὥὭὠὧὭὤὦὩὥὧὣ",
+          "token": "0x0600780C"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600780B",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 429
+        }
+      ],
+      "intro_il_offset": 429,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "MasterTitleInfo",
+      "path": "/MasterTitleInfo",
+      "request": "MasterTitleInfoRequest",
+      "response": "MasterTitleInfoResponse",
+      "builder": {
+        "type": "ὦὧὦὠὧὣὡὬὬὨὥ",
+        "method": "ὦὥὣὭὥὦὠὤὫὪὧ",
+        "token": "0x060193C2"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὦὧὦὠὧὣὡὬὬὨὥ/<>c",
+          "method": "ὫὩὪὬὫὤὯὭὯὬὫ",
+          "token": "0x0601942D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x060193C2",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 434
+        }
+      ],
+      "intro_il_offset": 434,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FriendshipInfo",
+      "path": "/FriendshipInfo",
+      "request": "FriendshipInfoRequest",
+      "response": "FriendshipInfoResponse",
+      "builder": {
+        "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+        "method": "ὭὫὡὭὤὬὦὦὭὠὠ",
+        "token": "0x0600742C"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὡὨὬὯὬὩὮὨὣὩὪ",
+          "token": "0x0600742D"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x0600742C",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 439
+        }
+      ],
+      "intro_il_offset": 439,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "FriendshipSpecialEpisodeInfo",
+      "path": "/FriendshipSpecialEpisodeInfo",
+      "request": "FriendshipSpecialEpisodeInfoRequest",
+      "response": "FriendshipSpecialEpisodeInfoResponse",
+      "builder": {
+        "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+        "method": "ὪὬὤὨὮὢὪὮὠὬὮ",
+        "token": "0x06007433"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὭὥὦὦὫὩὧὤὥὯὨ",
+          "method": "ὬὮὭὢὤὫὯὦὭὠὣ",
+          "token": "0x06007434"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06007433",
+          "type": "IntroUI",
+          "method": "SetData",
+          "token": "0x0601082F",
+          "il_offset": 444
+        }
+      ],
+      "intro_il_offset": 444,
+      "phase": "initial-data",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session; account/content conditions may yield empty branches"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    },
+    {
+      "name": "AchievementInfo",
+      "path": "/AchievementInfo",
+      "request": "AchievementInfoRequest",
+      "response": "AchievementInfoResponse",
+      "builder": {
+        "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+        "method": "ὧὤὦὣὭὢὩὬὨὯὥ",
+        "token": "0x06006B49"
+      },
+      "response_callbacks": [
+        {
+          "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+          "method": "ὢὧὮὨὢὨὠὧὧὠὨ",
+          "token": "0x06006B4B"
+        },
+        {
+          "type": "ὫὢὣὣὪὥὡὤὧὦὬ",
+          "method": "ὢὧὮὨὢὨὠὧὧὠὨ",
+          "token": "0x06006B4A"
+        }
+      ],
+      "intro_callers": [
+        {
+          "builder_token": "0x06006B49",
+          "type": "IntroUI",
+          "method": "ὮὦὩὫὫὮὢὩὦὩὮ",
+          "token": "0x0601086F",
+          "il_offset": 13
+        },
+        {
+          "builder_token": "0x06006B49",
+          "type": "IntroUI",
+          "method": "ὭὮὪὫὤὩὭὫὩὫὤ",
+          "token": "0x06010872",
+          "il_offset": 13
+        }
+      ],
+      "intro_il_offset": 99999,
+      "phase": "after-equipment",
+      "parameters": "seq only; allocated by APIClient",
+      "preconditions": [
+        "valid LoginUser session",
+        "EquipInfo success in IntroUI callback chain"
+      ],
+      "effect": "information query; no asset-removal fields",
+      "evidence_directory": "local-validation/2026-11-15/startup-validation"
+    }
+  ]
+}

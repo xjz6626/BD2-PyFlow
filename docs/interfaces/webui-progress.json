@@ -1,0 +1,347 @@
+{
+  "checked_at": "2026-11-15T16:33:13.210590+08:00",
+  "current_window_capture_routes": 149,
+  "additional_archived_routes": 7,
+  "source_only_routes": 6,
+  "total_bindings": 162,
+  "catalog_coverage": [
+    {
+      "kind": "character",
+      "label": "角色形态",
+      "total": 3506,
+      "resolved": 3506,
+      "unresolved": 0
+    },
+    {
+      "kind": "costume",
+      "label": "服装",
+      "total": 4142,
+      "resolved": 4142,
+      "unresolved": 0
+    },
+    {
+      "kind": "equipment",
+      "label": "装备",
+      "total": 1791,
+      "resolved": 1791,
+      "unresolved": 0
+    },
+    {
+      "kind": "resource",
+      "label": "材料",
+      "total": 529,
+      "resolved": 529,
+      "unresolved": 0
+    },
+    {
+      "kind": "food",
+      "label": "料理",
+      "total": 135,
+      "resolved": 135,
+      "unresolved": 0
+    },
+    {
+      "kind": "box",
+      "label": "随机箱",
+      "total": 10389,
+      "resolved": 2374,
+      "unresolved": 8015
+    },
+    {
+      "kind": "use_item",
+      "label": "使用道具",
+      "total": 2,
+      "resolved": 2,
+      "unresolved": 0
+    },
+    {
+      "kind": "collection",
+      "label": "收藏品",
+      "total": 322,
+      "resolved": 322,
+      "unresolved": 0
+    },
+    {
+      "kind": "quest_item",
+      "label": "任务道具",
+      "total": 128,
+      "resolved": 128,
+      "unresolved": 0
+    },
+    {
+      "kind": "ticket",
+      "label": "内容票券",
+      "total": 177,
+      "resolved": 1,
+      "unresolved": 176
+    },
+    {
+      "kind": "title",
+      "label": "称号",
+      "total": 345,
+      "resolved": 345,
+      "unresolved": 0
+    },
+    {
+      "kind": "avatar",
+      "label": "外观",
+      "total": 279,
+      "resolved": 225,
+      "unresolved": 54
+    },
+    {
+      "kind": "room_item",
+      "label": "小屋家具",
+      "total": 353,
+      "resolved": 351,
+      "unresolved": 2
+    },
+    {
+      "kind": "trophy",
+      "label": "小屋奖杯",
+      "total": 312,
+      "resolved": 312,
+      "unresolved": 0
+    },
+    {
+      "kind": "instant",
+      "label": "即时道具",
+      "total": 1,
+      "resolved": 1,
+      "unresolved": 0
+    },
+    {
+      "kind": "fish",
+      "label": "鱼",
+      "total": 84,
+      "resolved": 84,
+      "unresolved": 0
+    },
+    {
+      "kind": "fishing_item",
+      "label": "钓鱼耗材",
+      "total": 1,
+      "resolved": 1,
+      "unresolved": 0
+    },
+    {
+      "kind": "rod",
+      "label": "鱼竿",
+      "total": 15,
+      "resolved": 15,
+      "unresolved": 0
+    },
+    {
+      "kind": "pack",
+      "label": "卡带",
+      "total": 82,
+      "resolved": 82,
+      "unresolved": 0
+    },
+    {
+      "kind": "dispatch",
+      "label": "派遣",
+      "total": 16,
+      "resolved": 16,
+      "unresolved": 0
+    },
+    {
+      "kind": "hunt",
+      "label": "狩猎派遣",
+      "total": 51,
+      "resolved": 51,
+      "unresolved": 0
+    },
+    {
+      "kind": "gacha",
+      "label": "抽卡商品",
+      "total": 603,
+      "resolved": 603,
+      "unresolved": 0
+    },
+    {
+      "kind": "mission",
+      "label": "任务",
+      "total": 5403,
+      "resolved": 5403,
+      "unresolved": 0
+    },
+    {
+      "kind": "achievement",
+      "label": "成就",
+      "total": 5199,
+      "resolved": 5199,
+      "unresolved": 0
+    },
+    {
+      "kind": "dating_episode",
+      "label": "约会章节",
+      "total": 184,
+      "resolved": 184,
+      "unresolved": 0
+    },
+    {
+      "kind": "lobby",
+      "label": "大厅装饰",
+      "total": 563,
+      "resolved": 554,
+      "unresolved": 9
+    },
+    {
+      "kind": "id_card",
+      "label": "名片道具",
+      "total": 1880,
+      "resolved": 1880,
+      "unresolved": 0
+    },
+    {
+      "kind": "equipment_recipe",
+      "label": "装备制作配方",
+      "total": 60,
+      "resolved": 60,
+      "unresolved": 0
+    },
+    {
+      "kind": "unique_character",
+      "label": "角色",
+      "total": 1214,
+      "resolved": 1214,
+      "unresolved": 0
+    },
+    {
+      "kind": "friendship",
+      "label": "好感服装",
+      "total": 26,
+      "resolved": 26,
+      "unresolved": 0
+    },
+    {
+      "kind": "dating",
+      "label": "约会对象",
+      "total": 16,
+      "resolved": 16,
+      "unresolved": 0
+    },
+    {
+      "kind": "alchemy",
+      "label": "炼金配方",
+      "total": 28,
+      "resolved": 28,
+      "unresolved": 0
+    }
+  ],
+  "catalog_rows": 37836,
+  "catalog_resolved": 29580,
+  "browser_visual_qa": {
+    "performed": false,
+    "reason": "Computer Use could not verify the current Chrome URL; app input stopped"
+  },
+  "live_performed": true,
+  "resource_mutations_sent": 0,
+  "live_entities": {
+    "characters": {
+      "total": 91,
+      "resolved": 91
+    },
+    "costumes": {
+      "total": 185,
+      "resolved": 185
+    },
+    "items": {
+      "total": 907,
+      "resolved": 842
+    }
+  },
+  "unresolved_inventory_types": {
+    "19": 59,
+    "25": 6
+  },
+  "live_snapshot_at": "2026-11-15T16:33:24.220023+08:00",
+  "updated_at": "2026-11-16T12:15:58.058148+08:00",
+  "status": "latest 2026-11-16 webui rework delivered; historical validation fields retained below, use latest_assistant_report",
+  "unit_tests_passed": 241,
+  "current_capture_replay": {
+    "routes": 149,
+    "passed": 492,
+    "failed": 0,
+    "batch_count": 12,
+    "batch_children": 158,
+    "game_requests": 0
+  },
+  "archived_capture_replay": {
+    "new_routes": 7,
+    "cases_including_four_logins": 23,
+    "new_route_cases": 19,
+    "failed": 0,
+    "game_requests": 0
+  },
+  "full_archived_audit": {
+    "top_level_sessions": 181,
+    "expanded_pairs": 400,
+    "paths": 99,
+    "wire_compatible": 397,
+    "historical_attendance_differences": 3,
+    "game_requests": 0
+  },
+  "live_information_queries": [
+    {
+      "name": "ServerInfo",
+      "state": "succeeded",
+      "response_fields": [
+        "info_list"
+      ],
+      "list_entries": 1
+    },
+    {
+      "name": "MaintenanceInfo",
+      "state": "succeeded",
+      "response_fields": [
+        "market_info"
+      ],
+      "list_entries": 0
+    },
+    {
+      "name": "EquipInfo",
+      "state": "succeeded",
+      "response_fields": [
+        "equip_info"
+      ],
+      "list_entries": 1375,
+      "equipment_count": 1375,
+      "equipment_names_resolved": 1375
+    },
+    {
+      "name": "GachaInfo",
+      "state": "succeeded",
+      "response_fields": [
+        "gacha_fixed_info",
+        "gacha_selection_change_count_info",
+        "gacha_selection_info",
+        "gacha_user_info",
+        "schedule_info"
+      ],
+      "list_entries": 51
+    }
+  ],
+  "new_business_routes_live_mutations_verified": [],
+  "live_ui_base_url": "http://127.0.0.1:8772",
+  "source_evidence": {
+    "client_version": "2.38.11",
+    "assembly_sha256": "35d67a3f7c420d8975a49a84ab08b35ff055e91ccaec20c797d9e5eb7c4afe50",
+    "protocol_current_messages_checked": 563,
+    "legacy_excluded": 5
+  },
+  "unsupported_or_unverified": [
+    "65 currently owned item records lack localized name text: 59 content tickets, 6 lobby decorations",
+    "New alchemy/equipment-making/talent/pause/bingo bindings have old capture/current descriptor checks, not fresh consumption validation",
+    "Visual browser interaction stopped by Computer Use URL identification failure",
+    "162 HTTP bindings do not cover all 681 client candidates or every business workflow"
+  ],
+  "latest_assistant_report": {
+    "date": "2026-11-16",
+    "path": "assistant-progress.json",
+    "live_ui_base_url": "http://127.0.0.1:8772",
+    "historical_fields_above_are_2026_11_15": true,
+    "detail_path": "webui-rework-2026-11-16.md"
+  }
+}
